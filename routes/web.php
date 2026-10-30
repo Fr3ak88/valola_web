@@ -1,8 +1,11 @@
 <?php
 
 use App\Http\Controllers\Customer\Auth\CentralLoginController;
+use App\Http\Controllers\Otl\OtlChunkController;
+use App\Http\Controllers\Otl\OtlPublicController;
 use App\Http\Controllers\ServiceJobMaterialController;
 use App\Http\Middleware\EnsureUserModule;
+use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -28,6 +31,24 @@ Route::middleware('tenant')->group(function () {
     Route::post('documents/share/{token}', [\App\Http\Controllers\Document\PublicDocumentShareController::class, 'consume'])->middleware('throttle:10,1')->name('documents.share.consume');
     Route::get('otl/share/{token}', [\App\Http\Controllers\OneTimeLink\PublicOneTimeLinkController::class, 'show'])->name('otl.share.show');
     Route::post('otl/share/{token}', [\App\Http\Controllers\OneTimeLink\PublicOneTimeLinkController::class, 'consume'])->middleware('throttle:10,1')->name('otl.share.consume');
+
+    Route::get('otl/public/link/{token}', [OtlPublicController::class, 'link'])->name('otl.public.link');
+    Route::post('otl/public/link/{token}/open', [OtlPublicController::class, 'open'])->middleware('throttle:10,1')->name('otl.public.link.open');
+    Route::post('otl/public/link/{token}/resume', [OtlPublicController::class, 'resume'])->middleware('throttle:10,1')->name('otl.public.link.resume');
+    Route::post('otl/public/link/{token}/files/{file}/targets', [OtlPublicController::class, 'downloadTargets'])->middleware('throttle:30,1')->name('otl.public.link.targets');
+    Route::post('otl/public/link/{token}/done', [OtlPublicController::class, 'done'])->middleware('throttle:10,1')->name('otl.public.link.done');
+
+    Route::get('otl/public/request/{token}', [OtlPublicController::class, 'request'])->name('otl.public.request');
+    Route::post('otl/public/request/{token}/answer', [OtlPublicController::class, 'answer'])->middleware('throttle:10,1')->name('otl.public.request.answer');
+    Route::post('otl/public/request/{token}/upload', [OtlPublicController::class, 'startUpload'])->middleware('throttle:10,1')->name('otl.public.request.upload');
+    Route::post('otl/public/request/{token}/files/{file}/targets', [OtlPublicController::class, 'uploadTargets'])->middleware('throttle:30,1')->name('otl.public.request.targets');
+    Route::post('otl/public/request/{token}/files/{file}/complete', [OtlPublicController::class, 'uploadComplete'])->middleware('throttle:30,1')->name('otl.public.request.complete');
+    Route::post('otl/public/request/{token}/finish', [OtlPublicController::class, 'finishUpload'])->middleware('throttle:10,1')->name('otl.public.request.finish');
+
+    Route::prefix('otl/chunks')->middleware('signed')->withoutMiddleware(PreventRequestForgery::class)->group(function () {
+        Route::put('/{file}/{chunk}', [OtlChunkController::class, 'put'])->whereNumber('chunk')->name('otl.chunk.put');
+        Route::get('/{file}/{chunk}', [OtlChunkController::class, 'get'])->whereNumber('chunk')->name('otl.chunk.get');
+    });
 });
 
 Route::middleware(['auth', 'tenant', 'avv', 'offline-sync'])->group(function () {

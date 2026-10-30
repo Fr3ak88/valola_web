@@ -131,7 +131,7 @@
                 @endif
 
                 @if(in_array('otl', $modules))
-                <a href="{{ route('otl.index') }}" class="nav-item {{ request()->routeIs('otl*') ? 'active' : '' }}">
+                <a href="{{ route('otl.encrypted.index') }}" class="nav-item {{ request()->routeIs('otl.encrypted.*') ? 'active' : '' }}">
                     <i data-lucide="key-round" width="16" height="16"></i> OneTimeLink
                 </a>
                 @endif
