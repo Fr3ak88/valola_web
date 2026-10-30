@@ -1,0 +1,3 @@
+<?php
+
+return ['title' => 'Time tracking', 'subtitle' => 'Track work time for support tickets and projects', 'general' => 'General time tracking', 'book_time' => 'Log time', 'date' => 'Date', 'duration' => 'Duration in minutes', 'no_ticket' => 'No ticket', 'no_project' => 'No project', 'description' => 'Description', 'save' => 'Save time', 'entries' => 'Time entries', 'no_entries' => 'No time entries yet.', 'assignment' => 'Assignment', 'recorded_by' => 'Recorded by', 'delete' => 'Delete', 'confirm_delete' => 'Really delete time entry?', 'saved' => 'Time entry saved.', 'deleted' => 'Time entry deleted.', 'delete_denied' => 'You can only delete your own time entries.'];

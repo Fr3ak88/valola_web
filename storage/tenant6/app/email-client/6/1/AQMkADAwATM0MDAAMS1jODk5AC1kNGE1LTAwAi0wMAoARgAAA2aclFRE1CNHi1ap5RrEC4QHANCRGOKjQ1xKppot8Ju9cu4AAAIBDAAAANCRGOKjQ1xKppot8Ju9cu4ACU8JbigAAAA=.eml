@@ -1,0 +1,259 @@
+Received: from VI0P192MB2303.EURP192.PROD.OUTLOOK.COM (2603:10a6:800:248::5)
+ by VI0P192MB2836.EURP192.PROD.OUTLOOK.COM with HTTPS; Thu, 10 Sep 2026
+ 09:53:57 +0000
+ARC-Seal: i=2; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=pass;
+ b=ONEfVmQfTCSxSjIDz7iqOpb83FvDXfntQ/IDi+jDx1PdgL8v6e9LLatQJGws9jj5k/nRZuhHRnjiQbcaUD+THPjyCkO/BnAzGuw5uAC/+ktHeeGWUkBzj77lK/SZmSAI8Dn/P2mgoMRHcU7h5Zq15422YWC+kAzpX75ph6BP5x7yX9sr8EzURx5nw5WukhJBe11IMYpxVYduPDTnGNhRHsGqwv2DX4DekubhS/FytgUAmWk7fi+ER6baUB+bcI/n8t6qoAM9ao5E2KqhJdlqeAoni+6a3m4hLpeLGALpgrS4snOakToWBPkHv0nz7qTCpMelVi/mUFJ0bZRhPYnPgA==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=DWVW7tMjYoy4kQVrmcDwrfQO6zevTcJK9KTDgfiR7CQ=;
+ b=GcgDZ0jrj/sCv96j6lrkRZP5TajmOSemcT4OiWXzSOYVIel8xmvdmwqRGi9cyEqycBmxV9xtIh9/I7iq6/6tk/yaHnGeZk3pV5RxqfU0nY0ZDKfNsspt2gCw2D3fFonsRVDaQfegzrfBpyjIQYTVkVKj1QAIBm3d3iRqeFB24EJCeaahxMUmDIAi9MGSrGE1m6NN9ZcLfyG0KKRUIr/GPhwA4uCsiDBfRWhqzHGRpRzRzclyqlrovYBsWTv3QguWA2D3Tz16/ERrULdLXRq0fz4qW3JAI+DM6MfW4sSe8SeC48ZHLOH7jERpBR3DsYwiUhTMe1PO2wduHflGnhkcLA==
+ARC-Authentication-Results: i=2; mx.microsoft.com 1; spf=pass (sender ip is
+ 52.101.61.112) smtp.rcpttodomain=outlook.de
+ smtp.mailfrom=accountprotection.microsoft.com; dmarc=pass (p=reject sp=reject
+ pct=100) action=none header.from=accountprotection.microsoft.com; dkim=pass
+ (signature was verified) header.d=accountprotection.microsoft.com; arc=pass
+ (0 oda=0 ltdi=1)
+Received: from VI1PR08CA0265.eurprd08.prod.outlook.com (2603:10a6:803:dc::38)
+ by VI0P192MB2303.EURP192.PROD.OUTLOOK.COM (2603:10a6:800:248::5) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.406.9; Thu, 10 Sep
+ 2026 09:53:56 +0000
+Received: from MI3PEPF00008491.eurprd03.prod.outlook.com
+ (2603:10a6:803:dc:cafe::c6) by VI1PR08CA0265.outlook.office365.com
+ (2603:10a6:803:dc::38) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.21.406.9 via Frontend Transport; Thu, 10
+ Sep 2026 09:53:53 +0000
+Authentication-Results: spf=pass (sender IP is 52.101.61.112)
+ smtp.mailfrom=accountprotection.microsoft.com; dkim=pass (signature was
+ verified) header.d=accountprotection.microsoft.com;dmarc=pass action=none
+ header.from=accountprotection.microsoft.com;compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of
+ accountprotection.microsoft.com designates 52.101.61.112 as permitted sender)
+ receiver=protection.outlook.com; client-ip=52.101.61.112;
+ helo=DM1PR04CU001.outbound.protection.outlook.com; pr=C
+Received: from DM1PR04CU001.outbound.protection.outlook.com (52.101.61.112) by
+ MI3PEPF00008491.mail.protection.outlook.com (10.167.240.152) with Microsoft
+ SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.21.382.8
+ via Frontend Transport; Thu, 10 Sep 2026 09:53:53 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:5D030F09322C620190C6CF47B200F6D18103ADA9A40F8FE0C22683BD7315D27D;UpperCasedChecksum:FCCD9784DD393EF0FB66775ED8DD05C57688AB7E3294E10523C38D89DE1DCB81;SizeAsReceived:6957;Count:38
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=lePlD+BA3hwGiDt/DtP+okp0V+EFcqLvORPGmnm/orqiqxI+X+zjP+F1XZ9E73nhBOtWnBgTsNjPfBZr2IHEEI+XrhhOfBEy4Z/nw1auYXaOw8Zh7Wqsgnbt1mPzp34KWkX9MhiYYE62avaXq2RWunlL1vcgsoj7//ZJi2viumALNLgGyhyC+pDeJivGsq0Y/GTHk9IdToIK+pvhngwyTKAFibb37uw8LD+x07C6q7JImYcjS7ImFpNx2yHsX5BqFdiCK8lXFHPEPyEBg52xjKbOl5Auo9hX0IDyKvTTIMJ8Qbq1auVQ9QynJHHCWdwMsdUsTlgYzWC92XYuZgV5Qw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=DWVW7tMjYoy4kQVrmcDwrfQO6zevTcJK9KTDgfiR7CQ=;
+ b=vezzdRF+nbQs3p8lrhBEJj7tPmslVe7geROSjQqeMQTyTVsXQsq0Ou2/8p93Q0T3SRW19ugQoZ3FThcDHe0f6/HSwDeJiRpyWLHKm+h8ammKq3/pl2iJ+nK9RENFO68F3bM806uMtbRDDD2ttLGbJApgwmBN+fi5IBS5GVu/4m15/DaLKqm9SBxA1pZSAYMhYE6eE/f/FdjMWWI6BhUwvYffhSfqRq+58Ekbnx45d30k2URCQGr5GOyo368UnpmkCJIGOI9k19/RITvpGxmfSX7B/El9aMlUKDIK4cJDcx7fXOIO166w3ONAPmwlirQ05tFL1y0dx010mvuC6EQ1Xw==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=none; dmarc=none
+ action=none header.from=accountprotection.microsoft.com; dkim=none (message
+ not signed); arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=accountprotection.microsoft.com; s=selector1;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-SenderADCheck;
+ bh=DWVW7tMjYoy4kQVrmcDwrfQO6zevTcJK9KTDgfiR7CQ=;
+ b=KHGSM7cKsLDiIfcA8J24htoqYLco5kr9/Tm28Oi4LDEqq2kCVZjAchYsv59OZElzNH+a/a5lo/jmI9kUSuSO0gwW/DzBM9M8r9XJ9gi8J3PkcDl+oIjNcoXxYA74FViqSKIpdQgVLxqM4WcHBSYXg7nkl+jdxUqFG9H1iWWzNNQ=
+Received: from SJ2PR07CA0005.namprd07.prod.outlook.com (2603:10b6:a03:505::29)
+ by CH3PR16MB5301.namprd16.prod.outlook.com (2603:10b6:610:157::13) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.406.9; Thu, 10 Sep
+ 2026 09:53:49 +0000
+Received: from SJ1PEPF00001CDE.namprd05.prod.outlook.com
+ (2603:10b6:a03:505:cafe::2c) by SJ2PR07CA0005.outlook.office365.com
+ (2603:10b6:a03:505::29) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.21.406.9 via Frontend Transport; Thu, 10
+ Sep 2026 09:53:49 +0000
+X-MS-Exchange-Authentication-Results: spf=none (sender IP is 72.152.173.88)
+ smtp.mailfrom=accountprotection.microsoft.com; dkim=none (message not signed)
+ header.d=none;dmarc=none action=none
+ header.from=accountprotection.microsoft.com;
+Received: from accountprotection.microsoft.com (72.152.173.88) by
+ SJ1PEPF00001CDE.mail.protection.outlook.com (10.167.242.6) with Microsoft
+ SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.21.406.5
+ via Frontend Transport; Thu, 10 Sep 2026 09:53:48 +0000
+From: Microsoft-Konto-Team
+	<account-security-noreply@accountprotection.microsoft.com>
+Date: Thu, 10 Sep 2026 02:53:48 -0700
+Subject: Neue Apps wurden mit Ihrem Microsoft-Konto verbunden
+To: <hdk-versand@outlook.de>
+X-MSAPipeline: MessageDispatcherEOP
+Message-ID: <QY3G8XJW9UU4.YDV8LV4MKSV01@bl02epf00024f30>
+X-MSAMetaData: =?utf-8?q?DrZ69NgiXyLCnAr84HGBkFAF*X330pT04N1r9ZKzThuwwtBdMRyD7rThLF04j?=
+ =?utf-8?q?ORRKMV*9Cee*bFFPril*DDs9GhG9x!ocbXvG*fFgnEDGk!6BVjufL!l5W2MCD?=
+ =?utf-8?q?A0KnTNYQ$$?=
+Content-Type: multipart/alternative; boundary="=-aLzcyg3AjYZSKhDi46Nzvw=="
+Return-Path: account-security-noreply@accountprotection.microsoft.com
+X-MS-TrafficTypeDiagnostic: SJ1PEPF00001CDE:EE_FirstParty-MicrosoftAccount-V3-System|CH3PR16MB5301:EE_FirstParty-MicrosoftAccount-V3-System|MI3PEPF00008491:EE_|VI0P192MB2303:EE_|VI0P192MB2836:EE_
+X-MS-Office365-Filtering-Correlation-Id: 2bde183a-dacd-4081-1485-08df0f216c51
+X-MS-Exchange-SenderADCheck: 1
+X-MS-Exchange-AntiSpam-Relay: 0
+X-Microsoft-Antispam-Untrusted: BCL:0;ARA:13230040|61400799027|23010399003|376014|7146999003|6143699003|10067099003|19003699004|18002099003|16102099003|5143699018|8096899003|56012099006|13003099007;
+X-Microsoft-Antispam-Message-Info-Original: OBCAJaLqImCqg8xIY2tithuWMYUPzd76lqvcDd5URh1sVvurv/XhAoFkrMsFThd09QLHSIOLheYD6HwX0lIN5w2zB4el1hqExPKwfkpsRSfKZAizRMrLBHHX7SYy7/G4kRLShFmrlr/JHAeY+lq1ppNDHZ9lAgwiHxd1derWuswJz+hkg7EzPwgiztYOO/5bgi3Afj/cZsZ/2L8Js3bx96UoDfkI6ku03Ofq8bQ03zvoe9ntiPb5P/Lcx1SSQTUxnsBWsk3dZb5Fz8Q3V5cu3Eos6Mxb+CEzFHvwcrg34ncgnx0n+FEudiPYjPmarBt/nDK5IlFKsf3/Vv61cnKIe+1kmtNQ0423LmHDzr5MFbK0zmorUCicw2B4zOSVzD1fCOBkFhs1HCArauAFiv3iDwdH70wjhrh3wxUQ1RwcAeDiqVNfkj6A2ZiQefphI7DhIsOmvOEBjp4KOWzvfTl0Yb/eVzUvsFUalUqPDHJAyu+IK0mMUfJIaC0WHqb4z2xaYOn4RZjdT6hLfuJxpWiYOGT/Q5HYnS9SZKYB+gJ6nrs8hzTWd4J+4+EsvBQB+q8+X5bKnLLdbUXddTSDjWixSvil3d8DV0Bf4dHF0RPJL49pebPzeWjKvQDuQIwHEk6jZ7MIHW9QA8lOHGclOl9IkkNm0Nzp2qj7/w/zpEjmdP/M74SWKDhQY73WOV3HehrQVxdM52mEL4cSLzrkR3k2Auw8K/QPolTHfUZ/19CDxdN9c6TxRUgJ5gvCESBHjccE
+X-Forefront-Antispam-Report-Untrusted: CIP:72.152.173.88;CTRY:US;LANG:de;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:accountprotection.microsoft.com;PTR:InfoDomainNonexistent;CAT:NONE;SFS:(13230040)(61400799027)(23010399003)(376014)(7146999003)(6143699003)(10067099003)(19003699004)(18002099003)(16102099003)(5143699018)(8096899003)(56012099006)(13003099007);DIR:OUT;SFP:1102;
+X-MS-Exchange-AntiSpam-MessageData-Original-ChunkCount: 1
+X-MS-Exchange-AntiSpam-MessageData-Original-0: =?utf-8?B?dlI5bHloWTRuZ3RSeG9DYVlzQzZqZ1BzbDh5blp1UnNpVDlGNVVTaFRUSTNY?=
+ =?utf-8?B?NUFQZUJsN2ZyNzlRa1lVaHg0QTZrNWgwZTZpM2NJVUFVd2JBUUlwc2RQc1ly?=
+ =?utf-8?B?SUZKUnJ0WVZyS3gza21ralZ1azc1aVgyd2Q2b3pXaHF5dE1meGFnVEZiVk9m?=
+ =?utf-8?B?ckRhZ0NWQW5Sa0JFU1U2NjlEQ3lUY3REUkhpNTFXdFRqL0ZPRlRNbnNzWjFq?=
+ =?utf-8?B?eWRvOTlBaHFFMk5uVjM4am83UUR6RXplV2FDNTZBeEl6UHM3VkhRKytBK1RW?=
+ =?utf-8?B?QXdPeGdWVjM3SW05ZjQrRG5QMml6UGtwM21VeG1LK2NBUmkxUlROUjh6NEEr?=
+ =?utf-8?B?RUtXZm1xZiswQXBOSHBBSVJJUVFGRExBK1lrdlJqV1F1MENZa0w0M0h3c3Rt?=
+ =?utf-8?B?QnQzUkZQTm15d1B0dTMzTjNyeXByeThETGcxUXEzUHdMWDZzeStCQ21ZSXdW?=
+ =?utf-8?B?bDBXK2x6d2FrbVlydGkreTNjdTBURkppMjlPS3VINFQ4cm1EeXpGM1hIOUJ6?=
+ =?utf-8?B?b2gvRi93T244cDl6eVVYQ0RwODRyd1BSN0g1NzVFQmNhc0VtYlk5RENFNkdO?=
+ =?utf-8?B?NEhUNlJFbStGUzllbWt5Z1hzb1lzNUFIUStENlZnOVZ4MWRIMVd4V1VDWlo0?=
+ =?utf-8?B?YVppNzdMN0VUNk1sUk5JMmZ2b0hKYjgwZW45VDh3T1I2VWk3U1VKY0NnVEJa?=
+ =?utf-8?B?bUNkUEFxNi9scU85ZGU0ZGtmYmcvRmRCUlRscmdPZUNkQ0J0SGEyRVFKU0hp?=
+ =?utf-8?B?dkdPTG9uQnJSSG9PaDBZYTRjQ1dJTTlYUzRHT0pTLzBRMDJrVW5reHg4ZkNW?=
+ =?utf-8?B?UzNxYXBINTA5TFY2anZtOFdZbzJLMnV5V0dnclV5UEdMRGNkVU5zbUFRSU5C?=
+ =?utf-8?B?OTdTempSVkRSVDB2RTBKbnhkUUhaK3FscGsyaHg1WDI0UE1DT2lQZlN6VUxw?=
+ =?utf-8?B?VTNHL0Z2T3F6OFkrTDA0dHlKNlhXRml4RUI4djdaeSs1NkZvWXduOFVDVVA5?=
+ =?utf-8?B?MklsbVRoWDg0ZjZ6WEt1TU9HVWZ4anNScXdnck5RdmZ4Z0FLb3hxRmgvVnla?=
+ =?utf-8?B?aTBxRjhhQk1TMEVFcTZhb2U5aWtiUElDRHlCb2Q0UGxFMWlZSG9LdTFhZmdV?=
+ =?utf-8?B?K0lWajd5NVlGd0FxWFhXcHRxd0U4ME9DSXlWM3lNSUtxRll2czJDNUd3UElr?=
+ =?utf-8?B?STFCblpRdGJXWWk5aWJoSGxCQWE0WDJwRGttUTg2MXdNYlAycVB2QXhUT1U0?=
+ =?utf-8?Q?99QgbWoZ5HLgdqu?=
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: CH3PR16MB5301
+X-IncomingHeaderCount: 38
+X-MS-Exchange-Organization-ExpirationStartTime: 10 Sep 2026 09:53:53.5490
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 2bde183a-dacd-4081-1485-08df0f216c51
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-Exchange-Transport-CrossTenantHeadersStripped: MI3PEPF00008491.eurprd03.prod.outlook.com
+X-MS-Exchange-Transport-CrossTenantHeadersPromoted: MI3PEPF00008491.eurprd03.prod.outlook.com
+X-MS-PublicTrafficType: Email
+X-MS-Exchange-Organization-AuthSource: MI3PEPF00008491.eurprd03.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 9/10/2026 9:38:24 AM
+X-MS-Office365-Filtering-Correlation-Id-Prvs: a22cc185-80d7-463c-8d82-08df0f2169a4
+X-Sender-IP: 52.101.61.112
+X-MS-Exchange-EOPDirect: true
+X-SID-PRA: ACCOUNT-SECURITY-NOREPLY@ACCOUNTPROTECTION.MICROSOFT.COM
+X-SID-Result: PASS
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: -1
+X-Microsoft-Antispam: BCL:2;ARA:1444111002|3069299007|9400799043|50300799015|67000799015|260826003000599003|7009299003|260820174100599003|62400799021|11020799012|68400799013|56899033|3412199025|440099028|4302099013|1360799030|1370799030|1380799030|1602099012|2607281247196008|30041999003;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 10 Sep 2026 09:53:53.2372
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 2bde183a-dacd-4081-1485-08df0f216c51
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-OriginalAttributedTenantConnectingIp: TenantId=5ba90553-c2cd-460e-b5fd-ab93ad9155c7;Ip=[72.152.173.88];Helo=[accountprotection.microsoft.com]
+X-MS-Exchange-CrossTenant-AuthSource: MI3PEPF00008491.eurprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: VI0P192MB2303
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.5622179
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0406.000
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;ex:0;auth:1;dest:I;OFR:SpamFilterPass;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90012020)(91020020)(91040095)(9050020)(9100341)(944500132)(4810010)(4910033)(9910022)(9510006)(10110021)(9320005)(9230038)(120001)(1110175);
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MTtHRD0xO1NDTD0tMQ==
+X-Microsoft-Antispam-Message-Info:
+	=?utf-8?B?NWwzbHl1dVN0M2pzdTAxcENZVnpWd1dtbGhGSU5RWkRUcTJkbGo5WnJuam8w?=
+ =?utf-8?B?TDk0ZTRCcUhlTTdiK3loeVF2RHZDUDJucTlMemJwLzlBSG1WMFFFMnk1MVNw?=
+ =?utf-8?B?ZVNna2hZYnBxMGZsQmJiRkw3a21ER3YvdlhEd1U3T0VMSzhuajM0V3pvQkI1?=
+ =?utf-8?B?Y1lzOVZHR1JUUUFOVzNwSXRHdzRsVXlLR2xmaVVOc2xCZ0c2REhXRTNrTmlz?=
+ =?utf-8?B?MmhsSVo3Rnp2QXNxcDZOTW5NL3ozanJuZTQzSHh5RHNhclBTdlhOYit6OEpa?=
+ =?utf-8?B?VHM5ZFRaWGFSZ21VMDc2ZVJ6SjY3ZkNhUk10THRlc2dydm1HVlM4dHp2MzhI?=
+ =?utf-8?B?azNzL2ZJOUpQbUZlV01Fb0g2ODdIOERkZ0Q1NVBtOVJpSXpsQXppVVlKd0l5?=
+ =?utf-8?B?RGs0amp5WE9Wa0FBaFYwODJOS1Jvbis4TGJQcVNienpSQkQzQkE3RnlPOGV0?=
+ =?utf-8?B?TTIxcVlBRFBxWmxFdzJ5UWU2ekZJWmUvS3ZTUXh1RmtySGpZR1ZMYnVZL0dX?=
+ =?utf-8?B?dVlwWHplbFEwRGY1a0hrakQ5QzdCblhzb2Q0RUZ4WGpRaXVRTjloUjNKTkpa?=
+ =?utf-8?B?NTJETHFIQ1ZqMkNhMkYxbUNVTnowQWEwYXlzR1RSOW1FT1o5bFRVNFltY3po?=
+ =?utf-8?B?YituVno2Z0VNRXhQcjhWNVVHaTNxaDI1am9BQ0NFS1JDMklGWUJvVzcycUVt?=
+ =?utf-8?B?R0dXUW9iejFsUWVFKzNaaWVaVC9iT0wrSlI3WlFYWnpUcGFSUVJHanBBTkhL?=
+ =?utf-8?B?alFUaEdqUlQ1U3VWTll5UmlkL1E5cnlnMFpMSWxhLzNtMGkzdlJUQmpIR2F1?=
+ =?utf-8?B?OVlXUVEzRXpzWlR5Qk1jcG5LQ3hhaWNROUcrTTdpcEhtcU1OUjRiR0E1dFBO?=
+ =?utf-8?B?cEVxMm5DaTMwaTNyZEVZaTI3VlIzd1hnUUM4aVJPaFBpVFg2ZkNHSkE5bFFh?=
+ =?utf-8?B?cWhMTWZoSGRVMExrVnVGaTdFZVU1dURxQUtMbzZrNERJSkZtd0JoMFZpTFJK?=
+ =?utf-8?B?aDRGMUFuNWZUYzdnWjlDZlVrVWFFRWNnTWdaQmhKVDVtNVZOUGxyTzNlQStk?=
+ =?utf-8?B?cit1L09MRk96MzExTE1JQk8zcDA2L2E5S3BVRFpNdUJaWDNQeU9xd0FTY21E?=
+ =?utf-8?B?Rk5NNk9Lblo4Q2hVZE0wa1ZlUCtTTTZreVQ3ZzJkVGlESTlKZVRpRk1icVRT?=
+ =?utf-8?B?UzM5eTJhZ1hRdGpxbG9CVUJuSWRJblltRUErMGV4WVlxSmFjUFpxRXVzZFNT?=
+ =?utf-8?B?ZnVvMXhYU1FCYmhSSlhQTmlGMGF6dC9GR3lwSFd1NGhPdE5wSlk2ZFhhbmlu?=
+ =?utf-8?B?TEt6RE9RQnJGTjMyK0VENjd6TUdkdnp2OTd0N1Y2ZGVPQlNMUmxxbUhGNWti?=
+ =?utf-8?B?N0RGYVB0dmxNR0RocS8reVl4bkpXdE1tVGdIWDNQeVVwdHNETWR4TEJTVUM2?=
+ =?utf-8?B?ZVl1bnh3cnVrSmt5dXlWeG9mSk5zMnNsMWhLUC8rUzNyT3liSXhKMU5WNzg2?=
+ =?utf-8?B?VUJpTmgwNXFzOVVHbFBMbWJZSjkyMTRDd2ZEUk5CbllRdi9COEhqZlFKM0J0?=
+ =?utf-8?B?Y1o1UXlER1RtbGJhMFVxNWVxQ2hMeFI4TWN6S0JMRDRpbWxOWFdidDc1dlJl?=
+ =?utf-8?B?aUROR0FlUG9XWUJYeHJnY01BbDFuVWdmTzRuOGlJV0dYWmpLS0d4bjdEc0hZ?=
+ =?utf-8?B?L2VTbThsUXE0WU5BeldsdyszU3EvTjM3aitzTWt5K3U4aVp5WlVqN2EwckNT?=
+ =?utf-8?B?T1hNOHRQS0txR0N5RjVGUnltKzlpT1hQOUg5Yzlya0Jud1oyU3R1YTRwS1ZT?=
+ =?utf-8?B?enBtcmorYVppaW16Qnk0NEhSMEJ5L1FyM2dZaEwvWjYyVmt6WUlsZk1aL2dE?=
+ =?utf-8?B?VXhIZkxoL0VoaERydE5lVzJGTHNjUmhyUk14N01CMy9WRTdHMk5vWmtmRVJE?=
+ =?utf-8?B?cGQ2Mm5pb0tGMi8xMlNEZGtlTC9rUlE4QWc2YjgxRElxOXZaNC9OcjViTzk3?=
+ =?utf-8?B?RzFEaVQvYnNYZXEwa1RqN2lCRzFtREw2NzUybXp3UVJIYWp6ZjZXbW1NSm11?=
+ =?utf-8?B?TzN2c1JMTFZkdytjbmxnMmVQZzN3M09NYTVQQlQ0ampjMjRFbWdxK2hhQzVv?=
+ =?utf-8?B?RCtFSFBMMHNDdHo2RlVFZzBLS2dNS2MxTlRCNjh5dWlnRFlTdUY5aGZZc2Nw?=
+ =?utf-8?B?Vk5RUytMd1lSM3dvWGpaZmhiVm1yT0VBOE84NFhTcTBiL3I1UFArSEtwVEpB?=
+ =?utf-8?B?WEVORThPU3hRWTVpemVRMmI2a001OUVudXZMRFVNZ3lrMThZRjFXUzRpakE0?=
+ =?utf-8?B?SnhOeVFqT1RhYkp3a0JUVldCWmc2TXpkVzl4dGdiRXJXcTFDbHc4dzNWQU9V?=
+ =?utf-8?B?dU8wMUlPekp2TmllUWhUempEK0w3LzFyMDRLbXJIcTNDSHJKZEZGUlRMMjJB?=
+ =?utf-8?B?OVI2bmNvdld3NUhUWHpHV1kvRzhnd1VpZFdvbDdWZUZTai9NY09sZWdyZ29U?=
+ =?utf-8?B?UnpPRFVwTjBNYjBtNWtxSWhpamtoeUpQcUJRaklqd01pckhSS05zYXlHYU1m?=
+ =?utf-8?B?aENha0RkRUFXSzZaMW5wbVdDOC9lVVV6NGdYaUJ6YWFmdERlaHhRRDZRdTVt?=
+ =?utf-8?B?ejROQ1ZUOGxSUGJneklSTlF0VU5ITDIxcUFqTHJtMW0wOUFRUkpETXdEQzhV?=
+ =?utf-8?B?VFdqb29IdUxRdlduMFUrZ0xNUStDMlg2dUJudDJWS21xcTZZeURPMXlwSEZD?=
+ =?utf-8?B?cS9IaFhPSWk0MHZ3MGdEeXl2ZU5WNFdLbUFpV1lyM2cvL2hHMS9KOEZ1L1Iw?=
+ =?utf-8?B?M0Z3RytINE02ckRTSXNsT1M1MUx2bkxnNkdZc3ZUSXY4WW44Tlg0dnVscVBx?=
+ =?utf-8?B?U3ZUQmdJaE1aOTEzVXQ2SDlOWGZYUHA5ME1Wck9kZHFSbUU2WHcyK3g3Wjlm?=
+ =?utf-8?B?WlcxM3Robjhwa0hEZzN5R1hvVUNmU01SS0NVbEZuUDhtTGlZSmt1VnplaXMz?=
+ =?utf-8?B?VkZ4RnhEb2RvTTk4c2tDY0VseUlMZlBWU1c2eERjV3V6WWQwUWdOd2YvbTNk?=
+ =?utf-8?Q?wCT/3TdL+gJHU3TctrYyTVnYaWJp84igc=3D?=
+MIME-Version: 1.0
+
+--=-aLzcyg3AjYZSKhDi46Nzvw==
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Valola wurde mit dem Microsoft-Konto hd**d@outlook.de verbunden.
+
+Wenn Sie diesen Zugriff nicht gewährt haben, entfernen Sie die Apps aus Ihrem Konto.
+
+Verwalten Sie Ihre Apps: https://account.live.com/consent/Manage?fn=email.
+
+Sie können "https://account.live.com/SecurityNotifications/Update" auch abbestellen oder die Adresse zum Empfang von Sicherheitsbenachrichtigungen ändern.
+
+Mit freundlichen Grüßen
+Ihr Microsoft-Konto-Team 
+Datenschutzerklärung​: https://go.microsoft.com/fwlink/?LinkId=521839 | Impressum: https://aka.ms/impressum_de
+Microsoft Corporation, One Microsoft Way, Redmond, WA 98052
+
+--=-aLzcyg3AjYZSKhDi46Nzvw==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml" dir="ltr"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><style type="text/css">
+ .link:link, .link:active, .link:visited {
+       color:#2672ec !important;
+       text-decoration:none !important;
+ }
+
+ .link:hover {
+       color:#4284ee !important;
+       text-decoration:none !important;
+ }
+</style>
+<title></title>
+</head>
+<body>
+<table dir="ltr">
+      <tr><td id="i1" style="padding:0; font-family:'Segoe UI Semibold', 'Segoe UI Bold', 'Segoe UI', 'Helvetica Neue Medium', Arial, sans-serif; font-size:17px; color:#707070;">Microsoft-Konto</td></tr>
+      <tr><td id="i2" style="padding:0; font-family:'Segoe UI Light', 'Segoe UI', 'Helvetica Neue Medium', Arial, sans-serif; font-size:41px; color:#2672ec;">Neue Apps haben Zugriff auf Ihre Daten</td></tr>
+      <tr><td id="i3" style="padding:0; padding-top:25px; font-family:'Segoe UI', Tahoma, Verdana, Arial, sans-serif; font-size:14px; color:#2a2a2a;">Valola wurde mit dem Microsoft-Konto <a dir="ltr" id="iAccount" class="link" style="color:#2672ec; text-decoration:none" href="mailto:hd**d@outlook.de">hd**d@outlook.de</a> verbunden.</td></tr>
+      <tr><td id="i4" style="padding:0; padding-top:25px; font-family:'Segoe UI', Tahoma, Verdana, Arial, sans-serif; font-size:14px; color:#2a2a2a;">Wenn Sie diesen Zugriff nicht gewährt haben, entfernen Sie die Apps aus Ihrem Konto.</td></tr>
+      <tr><td style="padding:0; padding-top:25px; font-family:'Segoe UI', Tahoma, Verdana, Arial, sans-serif; font-size:14px; color:#2a2a2a;">
+         <table border="0" cellspacing="0"><tr><td bgcolor="#2672ec" style="background-color:#2672ec; padding-top: 5px; padding-right: 20px; padding-bottom: 5px; padding-left: 20px; min-width:50px;"><a id="i5" style="font-family: 'Segoe UI Semibold', 'Segoe UI Bold', 'Segoe UI', 'Helvetica Neue Medium', Arial, sans-serif; font-size:14px; text-align:center; text-decoration:none; font-weight:600; letter-spacing:0.02em; color:#fff;" href="https://emea01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faccount.live.com%2Fconsent%2FManage%3Ffn%3Demail&amp;data=05%7C02%7C%7C2bde183adacd4081148508df0f216c51%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246308379151223%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=dEHjz0ct0c68Lws9s4XtcB9kzOpF0Uoq9l1XdsvQmCg%3D&amp;reserved=0" originalsrc="https://account.live.com/consent/Manage?fn=email">Ihre Apps verwalten</a></td></tr></table>
+      </td></tr>
+      <tr><td id="i6" style="padding:0; padding-top:25px; font-family:'Segoe UI', Tahoma, Verdana, Arial, sans-serif; font-size:14px; color:#2a2a2a;">Sie können den Erhalt von Sicherheitsbenachrichtigungen auch <a id="iLink3" class="link" style="color:#2672ec; text-decoration:none" href="https://emea01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faccount.live.com%2FSecurityNotifications%2FUpdate&amp;data=05%7C02%7C%7C2bde183adacd4081148508df0f216c51%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246308379169527%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=ecKh8zVqO2nkgeKRy3ytObev7IGbZdnb2CeI3aXvmzg%3D&amp;reserved=0" originalsrc="https://account.live.com/SecurityNotifications/Update">abbestellen</a> oder die Empfangsadresse ändern.</td></tr>      
+      <tr><td id="i7" style="padding:0; padding-top:25px; font-family:'Segoe UI', Tahoma, Verdana, Arial, sans-serif; font-size:14px; color:#2a2a2a;">Vielen Dank,</td></tr>
+      <tr><td id="i8" style="padding:0; font-family:'Segoe UI', Tahoma, Verdana, Arial, sans-serif; font-size:14px; color:#2a2a2a;">Ihr Microsoft-Konto-Team</td></tr>
+</table>
+<div lang="de" style="margin-top:20px;margin-bottom:10px;"><a class="link" href="https://emea01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.microsoft.com%2Ffwlink%2F%3FLinkId%3D521839&amp;data=05%7C02%7C%7C2bde183adacd4081148508df0f216c51%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246308379180839%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=lH16ZqFGSfKZBL897vPxO4p41nk49YrSCgNrTPVAHhQ%3D&amp;reserved=0" originalsrc="https://go.microsoft.com/fwlink/?LinkId=521839">Datenschutzerklärung​</a> | <a class="link" href="https://emea01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2Fimpressum_de&amp;data=05%7C02%7C%7C2bde183adacd4081148508df0f216c51%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246308379190918%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=QIDlFrx9C0DL3R3MeGnPI0A7or4yaeX9dkDryyE5%2BLI%3D&amp;reserved=0" originalsrc="https://aka.ms/impressum_de">Impressum</a><div style="margin-top:10px;">Microsoft Corporation, One Microsoft Way, Redmond, WA 98052</div></div></body>
+</html>
+--=-aLzcyg3AjYZSKhDi46Nzvw==--

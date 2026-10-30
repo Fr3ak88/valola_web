@@ -1,0 +1,3 @@
+<?php
+
+return ['products' => 'Produkte', 'new_product' => 'Neues Produkt', 'edit_product' => 'Produkt bearbeiten', 'product_created' => 'Produkt angelegt.', 'product_updated' => 'Produkt aktualisiert.', 'product_deleted' => 'Produkt gelöscht.', 'image_deleted' => 'Produktbild entfernt.', 'back' => 'Zurück', 'save_product' => 'Produkt speichern', 'save_changes' => 'Änderungen speichern', 'delete' => 'Löschen', 'confirm_delete' => 'Produkt wirklich löschen?', 'active' => 'Aktiv', 'inactive' => 'Inaktiv', 'search' => 'Suchen', 'reset' => 'Zurücksetzen', 'no_products' => 'Noch keine Produkte vorhanden.', 'create_first' => 'Erstes Produkt anlegen'];

@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'client_title' => 'Email client', 'client_subtitle' => 'Mailbox and email communication', 'accounts' => 'Accounts', 'mailbox' => 'Mailbox',
+    'sync_mailbox' => 'Synchronize mailbox', 'storage' => 'Storage', 'email_accounts' => 'Email accounts', 'unlimited_free' => 'Unlimited on the Free plan',
+    'available_in_plan' => ':count of :limit available on the plan', 'unknown_sender' => 'Unknown sender', 'delete_confirm' => 'Really delete email?',
+    'delete_email' => 'Delete email', 'no_messages' => 'No emails saved yet. Start synchronization.', 'inbox' => 'Inbox',
+    'connect_mailbox' => 'First connect a mailbox (Google/Microsoft account or IMAP) in :settings.', 'settings' => 'email client settings',
+    'connect_first' => 'First connect an email account.', 'saved' => ':count emails saved.', 'storage_limit_reached' => 'The storage limit has been reached.',
+    'deleted' => 'Email deleted.', 'sent' => 'Email sent.', 'back_to_mailbox' => 'Back to mailbox', 'reply' => 'Reply', 'forward' => 'Forward',
+    'delete' => 'Delete', 'recipient' => 'Recipient', 'message' => 'Message', 'cancel' => 'Cancel', 'send' => 'Send', 'html_email' => 'HTML email',
+    'reply_compose' => 'Write reply', 'forward_compose' => 'Forward email',
+    'account_access_expired' => 'Access to the connected email account has expired. Please reconnect the account.',
+    'message_delete_failed' => 'The email could not be deleted at the provider.',
+    'message_send_failed' => 'The email could not be sent.',
+    'imap_credentials_missing' => 'IMAP credentials are missing for this account.',
+    'smtp_credentials_missing' => 'SMTP credentials are missing for this account.',
+    'provider_connection_cancelled' => 'The connection to the email provider was cancelled.',
+    'microsoft_offline_access_missing' => 'Microsoft did not grant offline access. Please authorize the connection again.',
+    'provider_connected' => ':provider account connected successfully.',
+    'provider_disconnected' => ':provider account disconnected.',
+    'oauth_code_failed' => 'The OAuth code could not be exchanged: :error',
+    'unknown_microsoft_error' => 'Unknown Microsoft error',
+    'storage_purchase_failed' => 'The storage purchase could not be started.',
+];

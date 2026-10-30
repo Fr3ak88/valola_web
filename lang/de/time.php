@@ -1,0 +1,3 @@
+<?php
+
+return ['title' => 'Zeiterfassung', 'subtitle' => 'Arbeitszeit für Support-Tickets und Projekte erfassen', 'general' => 'Allgemeine Zeiterfassung', 'book_time' => 'Zeit buchen', 'date' => 'Datum', 'duration' => 'Dauer in Minuten', 'no_ticket' => 'Kein Ticket', 'no_project' => 'Kein Projekt', 'description' => 'Beschreibung', 'save' => 'Zeit speichern', 'entries' => 'Zeitbuchungen', 'no_entries' => 'Noch keine Zeitbuchungen vorhanden.', 'assignment' => 'Zuordnung', 'recorded_by' => 'Erfasst von', 'delete' => 'Löschen', 'confirm_delete' => 'Zeitbuchung wirklich löschen?', 'saved' => 'Zeitbuchung gespeichert.', 'deleted' => 'Zeitbuchung gelöscht.', 'delete_denied' => 'Du kannst nur deine eigenen Zeitbuchungen löschen.'];

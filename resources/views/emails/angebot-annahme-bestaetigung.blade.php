@@ -1,0 +1,1 @@
+<p>Guten Tag,</p><p>Sie haben die Annahme des Angebots <strong>{{ $angebot->angebotsnummer }}</strong> angefordert.</p><p><a href="{{ $url }}">Annahme verbindlich bestätigen</a></p><p>Dieser Link ist 24 Stunden gültig. Erst mit diesem Klick wird das Angebot verbindlich angenommen.</p>

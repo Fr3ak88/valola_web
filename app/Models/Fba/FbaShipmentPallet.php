@@ -1,0 +1,38 @@
+<?php
+
+namespace App\Models\Fba;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use App\Traits\TenantScoped;
+
+class FbaShipmentPallet extends Model
+{
+    use TenantScoped;
+    protected $fillable = [
+        'fba_shipment_id',
+        'pallet_id',
+        'weight_value',
+        'weight_unit',
+        'length',
+        'width',
+        'height',
+        'dimension_unit',
+        'is_stacked',
+        'carton_ids',
+    ];
+
+    protected $casts = [
+        'carton_ids' => 'array',
+        'is_stacked' => 'boolean',
+        'weight_value' => 'decimal:2',
+        'length' => 'decimal:2',
+        'width' => 'decimal:2',
+        'height' => 'decimal:2',
+    ];
+
+    public function shipment(): BelongsTo
+    {
+        return $this->belongsTo(FbaShipment::class, 'fba_shipment_id');
+    }
+}

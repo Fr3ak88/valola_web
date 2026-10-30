@@ -1,0 +1,1254 @@
+Received: from AM8P192MB0980.EURP192.PROD.OUTLOOK.COM (::1) by
+ VI0P192MB2836.EURP192.PROD.OUTLOOK.COM with HTTPS; Mon, 6 Apr 2026 18:07:00
+ +0000
+Received: from BL0PR1501CA0013.namprd15.prod.outlook.com
+ (2603:10b6:207:17::26) by AM8P192MB0980.EURP192.PROD.OUTLOOK.COM
+ (2603:10a6:20b:1e3::9) with Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9769.20; Mon, 6 Apr
+ 2026 18:06:59 +0000
+Received: from BL6PEPF00022574.namprd02.prod.outlook.com
+ (2603:10b6:207:17:cafe::f) by BL0PR1501CA0013.outlook.office365.com
+ (2603:10b6:207:17::26) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.20.9769.32 via Frontend Transport; Mon,
+ 6 Apr 2026 18:07:01 +0000
+Authentication-Results: spf=pass (sender IP is 172.82.209.138)
+ smtp.mailfrom=infomails.microsoft.com; dkim=pass (signature was verified)
+ header.d=infomails.microsoft.com;dmarc=pass action=none
+ header.from=infomails.microsoft.com;compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of infomails.microsoft.com
+ designates 172.82.209.138 as permitted sender)
+ receiver=protection.outlook.com; client-ip=172.82.209.138;
+ helo=r138.engage.microsoft.com; pr=C
+Received: from r138.engage.microsoft.com (172.82.209.138) by
+ BL6PEPF00022574.mail.protection.outlook.com (10.167.249.42) with Microsoft
+ SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.9769.17 via Frontend Transport; Mon, 6 Apr 2026 18:06:58 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:CB8EEB812EBA776F06665DAB3302D53CCE7B3C00F6A7A036A14F20540536C9DC;UpperCasedChecksum:70AEC208DDFF337C18D46840DF33016BE3B2D10B758A5CF6C207F837A85508A3;SizeAsReceived:2039;Count:16
+Return-Path: bounce@infomails.microsoft.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=infomails.microsoft.com; s=mscom; t=1775498816;
+	bh=5JanEDIjGQr8/Kt5tISyaRs1IrOqDsw/GPCV1PnyLvM=;
+	h=From:Date:Subject:To:MIME-Version:Message-ID:List-Unsubscribe:
+	 List-Unsubscribe-Post:Content-Type;
+	b=dw3ci6xwq6r1boEJ+55k6z36Rig0rSvVUgs30dhir6naUcxErLdYzLU+CT51lukgG
+	 tPgWslzxDKiZGNTVcYCkC8gXFibtA6YKrnB06WcyvbAAHAlfV/16PGOG34KtEKUhmr
+	 c5KLJR0MNTZ0Kdb6wUhSL6QqqvDbXlVpA+gsZ/J6pL+/Q06t9XeMHF7Ts4L8HnqK25
+	 yDAeYJu6CSeGOX3ClB1PU6gSeuvwzFEHkDJKz55fDRVELouaSBS1XCtQO4rhZaOZt/
+	 cQYfcnjoOpm99DM/MfCmOndS9Igoj71os35QKM5PYUn5AkyPSWxElFptR0LIzryDjy
+	 RoUXIqKDreEoQ==
+X-MSFBL: +RSje8CNVHCqFcR6Pn7bySoPG1jG2ytGa4GJWyQdf0A=|eyJyIjoiaGRrLXZlcnN
+	hbmRAb3V0bG9vay5kZSIsImIiOiJtc2NvbV8xNzIuODIuMjA5LjEzOF9iYXRjaHR
+	yaWdnZXJtYXJrZXRpbmdfYjU5ZjA1YzgtODg2MC00ZTNkLWI0ZmUtNGEwMzBjYzE
+	1MDc1IiwicmNwdF9tZXRhIjp7ICJpbiI6ICJtc2NvbV9ta3RfcHJvZDEyNiIsICJ
+	yIjogImhkay12ZXJzYW5kQG91dGxvb2suZGUiLCAibSI6ICIxMjAwMzQzODQ4Iiw
+	gImQiOiAiNjQ3NDQ2OTkxIiwgImkiOiAiRUE3NkFERTk1Nzc2RDJFQzdGMDAwMTA
+	xQEFkb2JlT3JnIiB9LCJnIjoiYmF0Y2h0cmlnZ2VybWFya2V0aW5nX2I1OWYwNWM
+	4LTg4NjAtNGUzZC1iNGZlLTRhMDMwY2MxNTA3NSJ9
+Received: from [10.1.1.48] ([10.1.1.48:59755] helo=r134.engage.microsoft.com) by or2-prod1-mta-b-i-027fbdea2f264151a (envelope-from <bounce@infomails.microsoft.com>) (ecelerity 4.4.1.20033 r(msys-ecelerity:tags/4.4.1.0^0)) with ESMTP id AB/16-64081-046F3D96; Mon, 06 Apr 2026 18:06:56 +0000
+From: "Microsoft365" <Microsoft365@infomails.microsoft.com>
+Date: Mon, 06 Apr 2026 11:06:13 -0700
+Subject: Wichtige Informationen zu Ihrem Microsoft 365-Abonnement
+To: <hdk-versand@outlook.de>
+Reply-To: "noreply" <replies@microsoft.com>
+X-mailer: nlserver, Build 7.0.0.10714
+Message-ID: <AC700000000478BCB28269741CFmscom_mkt_prod126@infomails.microsoft.com>
+List-Unsubscribe:
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+X-IncomingHeaderCount: 16
+X-MS-Exchange-Organization-ExpirationStartTime: 06 Apr 2026 18:06:59.1076
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 67ab8bb3-3c27-426b-516d-08de94074bd4
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: BL6PEPF00022574:EE_|AM8P192MB0980:EE_|VI0P192MB2836:EE_
+X-MS-Exchange-Organization-AuthSource: BL6PEPF00022574.namprd02.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 4/6/2026 3:58:52 PM
+X-MS-Office365-Filtering-Correlation-Id: 67ab8bb3-3c27-426b-516d-08de94074bd4
+X-MS-Exchange-EOPDirect: true
+X-Sender-IP: 172.82.209.138
+X-SID-PRA: MICROSOFT365@INFOMAILS.MICROSOFT.COM
+X-SID-Result: PASS
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: 5
+X-Microsoft-Antispam: BCL:4;ARA:1444111002|970799060|5139299004|9400799043|1680799066|9000799056|6401999021|461199028|57050799003|10300799038|8301999021|12001999021|9109299003|5301999021|7009299003|68400799013|56899033|1360799030|1370799030|1380799030|1602099012|440099028|3412199025|4302099013|30041999003|18021999003|2406899039;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 06 Apr 2026 18:06:58.8440
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 67ab8bb3-3c27-426b-516d-08de94074bd4
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: BL6PEPF00022574.namprd02.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: AM8P192MB0980
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.6004524
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.9769.017
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;ex:0;auth:1;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(4810010)(4910033)(9610028)(9560006)(10180024)(9320005)(9245025)(120001)(1110175);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info:
+	=?utf-8?B?cGZnU0trK1VtcWdBekhBVkJhd25UbGpxd1UvU3ozMkRIUiszUkk2MmVreHAy?=
+ =?utf-8?B?dHVkL1ZFV2RUZjd3UTBSVW1Hc0ZQaDFza3dack1ZbWgvcUFqeGFqYXB4RW5R?=
+ =?utf-8?B?WC84djNOb0FLMWJIbWVIUkhELzVOV0pnTE50UjJ6YUQwODR5NWdIcEF6QWhx?=
+ =?utf-8?B?LytpZHlhT1c0ejZXQ0MwK2w0U2xMd201dkVScmR5WnBGYTlHUDAxLzB3L2Fp?=
+ =?utf-8?B?LzZJVWNNYlBLYVVTRjY0WWdXR1dqbUMzRG1VWVJPK001dkxhYjYwY0lqRlhQ?=
+ =?utf-8?B?dEszS3dyS1JyU25KSXFUa3FKN01ScFgvRGY0cDBWeTgxSnE2YW9vUkNZd3B0?=
+ =?utf-8?B?d0dlVnJrU3kzdVY1ODJ5bzg1SkdEdnEwRHFCS1NMRDVNMVFMUXdJUktVY21z?=
+ =?utf-8?B?MTh2RTlNRXJFa043Nm9sQzV1bjZzQUJJbHZVVkY5bFZSVmZ3T1pnaWkxRmVY?=
+ =?utf-8?B?ajVnM0QvVFZSMkI3dHR6QnhlTnZaMkx3bUVCQ2o0bEVzSmYrM3NNcTRnWHFo?=
+ =?utf-8?B?bUFKLzJQVXM0cDNMTzFDRVJGZmp6dEFlSWxheDArNTZIeHJFZUVSR3RlRmg2?=
+ =?utf-8?B?eUFIZkxsd3Y2MTVVeVloSWNqWlQ5Q283YzcwVGJ0RExkcmtqYjhySkFLR2c2?=
+ =?utf-8?B?YTFHTGFyWGlwa2hNelZVazl2SURHOHhkcllqYmlGeTdHVFVCczE5K3BydWVZ?=
+ =?utf-8?B?M0w4TXM5djFrRm5sUWNVaTlKTVVBMTNzMlczNFRIRHRIMk53d1d1WVdER3JG?=
+ =?utf-8?B?OTR4K1lQWFIrZ1lLQlVwbndxenNOcWI2SG55VUxVRm10aE4wcGlEMW1YQTRR?=
+ =?utf-8?B?aGRHc21nL3dPeFpLcXh2RXJ4OUI3U1RhaWp1amFERnJnYkYvSC9Fa2xIZDcv?=
+ =?utf-8?B?bVcvbEFmL3ZEZzAxTy84STI1NGZKcS9PdGdLZ285TTkzMXIvK3djenJ1N2RJ?=
+ =?utf-8?B?Q2hRczNPODlDc296bHFQSmVaNHRlY3g5aHEwa0UzYjlXQ3hBYmVHeUF2cUxF?=
+ =?utf-8?B?Zm9PNDRSUk9IdHhPTXVzeFdNMDJGdDg5RHV1WjJtY2RQSUcvdlM3NFdtZmNK?=
+ =?utf-8?B?UnVSRk5QZUpPbXZUT0UwNFptQ0ljcjVMTW5HaW1NQWhMZ2VwaHZyN3o1YW9B?=
+ =?utf-8?B?dXVla1NVaERDS2o0Qmh2Wk02cmxKOTQ5TjRkanNnZFA3WmdDcVZwMk1iQVl3?=
+ =?utf-8?B?a0FUMGlqVWZOaTg0ZTFDOWUwbTdocll6VUs5V2Y3T2hxcU81bTVia2Z3Y2Iv?=
+ =?utf-8?B?T1hscjVlZ01meFFPbTZLa3pLZnNwUjVJaThVQmtjMzdNOG1ERVF5bWxNRHY4?=
+ =?utf-8?B?MGoxb25NWUp1V1U4TzZzY2lYYVlDQitBSVpHRTRpWWFFRmFDajlIV0ZPNHdJ?=
+ =?utf-8?B?RnNHQXJrTC9mWGJITmFJWUIvS0RJOElJamYraWppWE5ZQ3RwdGhJeVYreC8w?=
+ =?utf-8?B?VUI5eDV2UGpDWjFWOUNLUDVicit6ZDFMa2Nqd1gzTVplcS9rV1lyR0ZRb2tj?=
+ =?utf-8?B?TmxkL1NtWXZxZVl5NmR1dS96K2g5RndMMjd1YzhDQldDS2VDUlFNemdZaDRO?=
+ =?utf-8?B?Q0RRNXBEa3dvSzlOcHBmaU1rZStpUTljVHI3M2pVd1J2b2E3L0NNMHJXZnYr?=
+ =?utf-8?B?R0MvYzJPdXFMdUIwRUhqOE12cDdlS3dKZ09hYzhSMVp2SVBpblNiOXFHK1k2?=
+ =?utf-8?B?ajBvcVNFOUxiZEtCbnVmTUxaVlZhbU96Ri9qdHhBWTF1VUVESGJ5azNNN3Y0?=
+ =?utf-8?B?d2d4WFZaZ2U1ZVk1d3poR2w2RTY2YWJ4aEtEYVR0d0ZlWkgrL2diVjRaZmQz?=
+ =?utf-8?B?SEFwOUZienJMMlN2YzRhQytOZ1JQZjNIMXY3MkxnQllzRjV1MCt1MnM0UGxv?=
+ =?utf-8?B?WkxBQ3RqRTV1R1gzbWhEZWNaaDJlT0dpOTZsUUZiU3dzNjEySUxzRXZJT2VQ?=
+ =?utf-8?B?U0s0cDd5dkdRWXd6ekNISGhZNFlrMjZRcjh4dWZja25UcXViekVsN1NBcEQx?=
+ =?utf-8?B?bGs1T3VRL0d6eDJGVGtRTlZKZWZtMXNhNndnOWlJMkNlR0tFSjMxRzRMZTky?=
+ =?utf-8?B?YTdIYWFIdXl6ZjlWVFZOdmVpZnc2RFpiUWg2bThkVmpKNHhiS0pkQ1d2b3Mw?=
+ =?utf-8?B?d0c2enRUbnVOay9XemcvMzkxdnVIWUVzS1FaWVY4b3NzVmZ5OG9qd3Jac0s0?=
+ =?utf-8?B?Vm5TRkl5S2Rwei8vVzFQVWN4MlNrRkppSmlPalNzZzFIMS8xNFlURXhmM01o?=
+ =?utf-8?B?KzNETVNRQVR1Y1ptaC9KZ0Z0cytjay9SdnNRT2pYQnN2bTBWK3F6WDc2dUZm?=
+ =?utf-8?B?dVBjWlR6RFpsTEp0aHlya3VHUjRLZktOc09tbHY4Mzd1NExqWnZSWUFiQTBH?=
+ =?utf-8?B?RkR5NHBkN3IzeVF4eE83eXl6Tk42Vnk1Z0RBMi9tVDB0L1ZLWFFWclgyYmZl?=
+ =?utf-8?B?eUhNYkpUZktPWlRLOU5lVFFEVEIrSyt3SnVrM0FaOGRYUWZWNDlmeUNFSSsy?=
+ =?utf-8?B?Mkd6ZGhnZnB1LzlWVDlDN2dLeVFtN1BpREpKUUFNOXdiMVZoTEJQajhKNWRm?=
+ =?utf-8?B?MWZsc1VvRXlVNjg4RDRVTlZUV3NlZ0FqcjJMUmxOWDQvNm9nYmhsWnVCWGtu?=
+ =?utf-8?B?TkFieG9XdGMzSlhNVVp3SlZuYnkyaVAwSGdqU0JRQUxGQjYreDV6NDNNbFBm?=
+ =?utf-8?B?elVJTk0vVlFHbWgwTVR6NGFPdENSMWN3SzZ5MGFES2xQQUFyWWhVa091L0ZP?=
+ =?utf-8?B?VkdHMzZVb1VuOHNNemJ3VFBDTlB0aUNpZCsxUnV2bWg1bFhDRUhSMjlSdXUr?=
+ =?utf-8?B?bUEwdzRjK3VoRDk4cExoeTI5V1pZc21mT2RyT0pzb3d0QVJTMW1SQXZXWVg4?=
+ =?utf-8?B?ZnR5REVKYVU2dE9VOWJ5Y21iTFM3Unk4U1JxOEVZUVZqaEN4QlV3Mm9DQlla?=
+ =?utf-8?B?ME9YaklZb1R0WW5JNWF6UC9XcGM2dE5nVSttakg0SytaTC9qbzRQNDBDaFBQ?=
+ =?utf-8?B?bzlPUE9xSHZuNVd0Ulg2aVZ1MXNFNG1JRXk2eTJGcllFMWVDSytTem1XcFpn?=
+ =?utf-8?B?L0lhY0VXcVBRZHpBUGpEUGgwRjM1S0w3aDdHczlTeFVVbElTTWdVWkFDMWVZ?=
+ =?utf-8?B?SDQ5VzkvbWJldkN1WFVPNmUrNXhIQy9kMEwra3J0WVoxbkkzZHQrdTAzbUVn?=
+ =?utf-8?B?WFFPcnVOc3pCTTJNY2tMN0NsZU4yTDl2VWVZcDJFMTVBMGk4emFnaytpZ0Ry?=
+ =?utf-8?B?UFZBdElHNU5qRE9oZm94OTQ5NzFsYVlkVmNHaGZ6Y2NTSXR0ZGc4NXBOMTN3?=
+ =?utf-8?B?bnpQdG9MTGVvQzEwWnpzSFJMa3NiOTJNV1R1VFM2eWNaT0RZUVVrWFNLTjl4?=
+ =?utf-8?B?S01hWEZGT0poeGxlT2NTTGdFd2ZpYTBuVnRzTDRMSzIzZUpYdS9ibnJZR1Jq?=
+ =?utf-8?B?QXkxUDJXVkg2b1hwYmRDTlhHQmZBaC9YNlVLMG5KNXpXSTl2VFJWdXc3ZXhH?=
+ =?utf-8?B?Y3lhWStyOE1NeDBqeHJIZEFwY1JldldpZ1hVcndkM3YwcW4ybzU5WGhoQ1ZV?=
+ =?utf-8?B?TXM1eldXbEcvSFJoaWtTYnZBdmtMT2FYajN6eTB3eFNrd21LeVdKOHNGWWhr?=
+ =?utf-8?Q?cNd3Fb2rrVBaGYS1zjhL9C5HSpW+nQQi/?=
+MIME-Version: 1.0
+
+<!DOCTYPE HTML><html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:o=3D"urn:=
+schemas-microsoft-com:office:office" xmlns:v=3D"urn:schemas-microsoft-com:v=
+ml" dir=3D"ltr" lang=3D"de-de"><head><!--[if gte mso 9]>
+      <xml>
+         <o:OfficeDocumentSettings>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+         </o:OfficeDocumentSettings>
+      </xml>
+    <![endif]-->
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><m=
+eta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <meta name=3D"HandheldFriendly" content=3D"true">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <!-- Use page properties directly, no head.js required -->
+	<title>Wichtige Informationen zu Ihrem Microsoft 365-Abonnement</title>
+    <meta name=3D"content-page-ref" content=3D"QN_nz7V1lVdBvjSbbRlAFFbWhMXG=
+O4tJ5KwBiv-7O65CA7FeTFnJDMYkiJ8ZnXI5TOuWqinEHVgdtRryPoHfiaWTOAsSLnr0upDQ7Jb=
+rgk8k85lDE4TBBYsKUY39hAQF8zkURmNz11dArM0FxIPramr588ZcDH-wABVeFtaHRcynkiqUgA=
+ASz0F_GREFicC3CwPXEelllNH6h18UkMuOwDthNZsFhpMRcXTURuM4EtzTCqUlB0gtvaVNMNIKe=
+8uj">
+<link rel=3D"canonical" href=3D"/content/campaigns/microsoft-365-consumer/d=
+e-de/868adbfja_cge_m365_eaas_legal_skype_deprecation_annual_opt-inusrow/imp=
+ortant-update-to-your-microsoft-365-subscription.html">
+   =20
+	<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1=
+.0">
+
+	<meta name=3D"format-detection" content=3D"telephone=3Dno">
+    <meta name=3D"format-detection" content=3D"date=3Dno">
+    <meta name=3D"format-detection" content=3D"address=3Dno">
+    <meta name=3D"format-detection" content=3D"email=3Dno">
+
+   =20
+
+   =20
+   =20
+       =20
+   =20
+
+
+
+   =20
+   =20
+   =20
+   =20
+
+   =20
+   =20
+
+   =20
+    <style media=3D"all" type=3D"text/css">
+    	@-ms-viewport { width: device-width;}
+    </style>
+    <style type=3D"text/css">
+    	 sup{line-height: 0;}
+    	.xf-content-height { margin:0 !important; }
+		.xf-content-height .newpar { margin: 0; height: 100% !important; }
+		.desktop-block { display:block; }
+	    .rtl-template,  .rtl-template td { direction: rtl !important; text-ali=
+gn: right !important; }
+		.rtl-template .text-rtl-center td, .rtl-template .hero-text-center{text-a=
+lign:center !important}
+		.rtl-template .btn-rtl th { direction: rtl !important; }
+        .rtl-template ul { margin: 0 !important; padding-right: 22px !impor=
+tant;text-align: right !important;direction: rtl !important; }
+        .rtl-template ol { margin-top: 0 !important;margin-bottom:0 !import=
+ant; padding-right: 22px !important;text-align: right !important;}
+        .rtl-template .social-icons { padding-left: 12px !important; paddin=
+g-right: 0 !important; }
+        .rtl-template .text-align-right th { text-align: right !important;p=
+adding-right:0px !important; padding-left:3px !important; }
+		.rtl-template .txt-align-right, .rtl-template .block-text-align-right {te=
+xt-align: right !important;}
+		.rtl-template li { padding: 0 12px 8px 0 !important; }
+		.rtl-template .rating-thumbs-up { padding-left: 30px; padding-right: 0; }
+		.rtl-template .reward-tile-card {padding-left: 20px; padding-right: 0; }
+        .rtl-template .ribbon-cta .block-max-width {text-align: left !impor=
+tant;}
+		.rtl-template .block-max-width, .rtl-template .btn-block-right {text-alig=
+n: right !important;}
+		.rtl-template .block-max-width-center {text-align: center !important;}
+		u+.rtl-template a { color:#0067B8 !important; }
+		.rtl-template .table-ruler td, .rtl-template .table-ruler th, .rtl-templa=
+te .table-zebra td, .rtl-template .table-zebra th,
+		.rtl-template .table-hr-icon td, .rtl-template .table-zebra-icon td { pad=
+ding: 20px 20px 20px 0 !important;	text-align: right !important; }
+		.rtl-template .table-ruler-mobile th, .rtl-template .table-zebra-mobile t=
+h { text-align: right !important; 	}
+		.rtl-template .text-rtl-center td {text-align: center !important;}
+    	.rtl-template .text-rtl-center {display:block; margin:0 auto;}
+		.email-table .text-center p,.email-table .text-center td {text-align:cent=
+er !important;}
+        .email-table .text-center img {Margin:0 auto;margin:0 auto;}
+        .email-table .text-left p,.email-table .text-left td {text-align:le=
+ft !important;}
+        .email-table .text-right p,.email-table .text-right td {text-align:=
+right !important;}
+        .rtl-template .email-table .text-center p,.rtl-template .email-tabl=
+e .text-center td {direction: rtl !important;text-align: center !important;=
+}
+		.rtl-template .btn-rtl th {direction: rtl !important;}
+		.rtl-template .tile-headline, .rtl-template .tile-paragraph { padding: 0 =
+20px 0 20px;}
+		.rtl-template .small-tile-image { padding: 20px 20px 0px 20px;}
+		.rtl-template .tile-button { padding: 0 20px 20px 20px; }
+		.rtl-template .padd-left-right-40 { padding: 0 40px 0 40px !important;}
+		.rtl-template .padd-left-20 { padding-left: 20px !important; padding-righ=
+t: 0 !important;}
+		.rtl-template .intro-tile-image {padding:10px 10px 10px 20px}
+		.rtl-template .intro-tile-text {padding:0 0 0 10px}
+        .rtl-template .image-tile-10 { padding:10px 10px 0px 0px !important=
+;}
+        .rtl-template .image-tile-20 {padding: 20px 20px 0px 0px !important=
+;}
+        .footer-address-center td,.footer-address-center td p,.footer-addre=
+ss-center td p a{text-align:center !important;direction:ltr !important;}
+		 table.groupthree a {text-decoration: underline !important;}
+		.txt-center ul li, .txt-center ol li{text-align: center !important; list-=
+style-position: inside;}
+         body {margin:0;padding:0;}
+         table td {border-collapse:collapse;margin:0;padding:0;}
+         table td p {margin:0;padding:0;}
+		 table td p a {color:#0067B8;text-decoration:underline;font-weight: norma=
+l;}
+		 table th {font-weight: normal !important;}
+         .desktopHidden, .desktop-hidden, .table-ruler-mobile, .table-zebra=
+-mobile {display: none !important;}
+         .gutter {padding:0 30px;}
+		 .tile-pad-large-4 {padding-left: 50px !important; padding-right: 50px !i=
+mportant;}
+         .tile-pad-large {padding-left: 30px !important; padding-right: 30p=
+x !important;}
+         .tile-pad-small-v1 {padding-left: 50px !important; padding-right: =
+50px !important;}
+         .tile-pad-small-v2 {padding-left: 84px !important; padding-right: =
+84px !important;}
+         .tile-pad-small-v3 {padding-left: 119px !important; padding-right:=
+ 119px !important;}
+         .tile-pad-small-v5 {padding-left: 154px !important; padding-right:=
+ 154px !important;}
+		 .padd-left-right-40 { padding:0 40px 0 40px !important;}
+		 .padd-left-right-20 { padding:0 20px 0 20px !important;}
+		 .padd-left-right-10 { padding:0 10px 0 10px !important;}
+		 .padd-left-right-28 { padding:0 28px 0 28px !important;}
+		 .padd-right-26 { padding:0 26px 0 0 !important;}
+		 .padd-left-26 { padding:0 0 0 26px !important;}
+		 .tile-small-box .btn-block {vertical-align:top}
+		 .tile-image {padding: 10px 20px 10px 10px;}
+		 .reward-tile-card {padding-right: 20px;}
+         .lg-tile-image, .lg-tile-headline, .lg-tile-paragraph, .lg-tile-bu=
+tton {padding: 0 40px 0 40px;}
+         .tile-headline, .tile-paragraph { padding: 0 20px 0 20px;}
+         .small-tile-image { padding: 20px 20px 0px 20px;}
+         .tile-button { padding: 0 20px 20px 20px;}
+         .tile-txt-small {font-family: 'Segoe=C2=A0UI', Helvetica, Arial, s=
+ans-serif; font-size: 12px; font-style: normal; color: #505050; line-height=
+: 16px; letter-spacing: -0.01em; text-align: center; padding-left: 5px; pad=
+ding-right: 5px; word-wrap: break-word; word-break: break-all;}
+         .tile-txt-large {font-family: 'Segoe UI', Helvetica, Arial, sans-s=
+erif; font-size: 14px; font-style: normal; color: #505050; line-height: 20p=
+x; letter-spacing: -0.01em; text-align: center; padding-left: 10px; padding=
+-right: 10px; word-wrap: break-word; word-break: break-all;}
+         .boxed-list-wrapper {padding: 20px 30px 0;}
+		 .block-padd-top-30 {padding-top: 0px;}
+		 .rating-thumbs-up {padding-right: 30px;}
+		 .text-card-padding {padding: 0 80px 0px 80px;}
+         .rte-spacer-20 p,.rte-spacer-20 ul,.rte-spacer-20 ol {padding-bott=
+om: 20px !important;}
+		 .rte-spacer-10 p,.rte-spacer-10 ul,.rte-spacer-10 ol {padding-bottom: 10=
+px !important;}
+         .rte-footerspacer-10 p,.rte-footerspacer-10 ul,.rte-footerspacer-1=
+0 ol {padding-top: 10px !important;}
+		 .semibold{font-weight:600;}
+		 .strikethrough { text-decoration: line-through;}
+		 .spacer-ln-ht-0 {line-height: 0px;font-size: 0px;}
+		 .table-ruler-mobile td, .table-ruler-mobile th, .table-zebra-mobile td, =
+.table-zebra-mobile th, .table-hr-icon td, .table-zebra-icon td {
+      		height: 30px !important; padding: 20px 0 20px 20px !important; text=
+-align: left !important;	word-wrap: break-word !important;	overflow-wrap: b=
+reak-word !important; }
+		 .table-ruler th, .table-ruler td { height: 30px !important;	padding: 20p=
+x 0 20px 20px !important; text-align: left !important; word-wrap: break-wor=
+d !important; overflow-wrap: break-word !important; }
+		 .table-zebra th, .table-zebra td { height: 30px !important;	padding: 20p=
+x 0 20px 20px !important; text-align: left !important; word-wrap: break-wor=
+d !important; overflow-wrap: break-word !important; }
+         .table-ruler th, .table-ruler td, .table-ruler-mobile th, .table-r=
+uler-mobile td, .table-hr-icon td {
+         border-bottom: 1px solid #E0E0E0 !important;}
+         .table-zebra-mobile th, .table-zebra-mobile td {border-bottom : 1p=
+x solid #ffffff !important;}
+         .table-ruler-mobile, .table-hr-icon {border-top: 1px solid #E0E0E0=
+;}
+         .table-ruler-mobile th, .table-zebra-mobile th {font-weight: 600 !=
+important;}
+         .table-zebra-icon .odd-row td, .table-zebra .odd-row td, .table-ze=
+bra-mobile .odd-row td {background-color: #F6F6F6;}
+         .table-zebra th, .table-zebra-mobile th {background-color: #e7e7e7=
+;}
+		 .hero-text-center {text-align: center !important;padding: 0 30px !import=
+ant;}
+		 .intro-tile-image { padding:10px 20px 10px 10px !important;}
+		 .intro-tile-text  {padding:0 10px 0 0}
+		 .intro-tile-text-20 {padding: 0 20px 0 0;}
+         .intro-tile-image-20 {padding: 20px 20px 20px 20px !important;}
+         .image-tile-10 { padding:10px 0px 0px 10px !important;}
+         .image-tile-20 {padding: 20px 0px 0px 20px !important;}
+         .email-table th table td { font-weight:600 !important;}
+         @media only screen and (max-width: 640px) {
+         .mobileHide {display:none;line-height:0; mso-hide: all;max-height:=
+ 0; max-width: 0; width:0;}
+         }
+         @media only screen and (max-width: 480px) {
+		 .wrapper, .table-hr-icon, .table-zebra-icon, .email-table {width: 100%!i=
+mportant;}
+		 .text-card-padding {padding: 0px 40px 0px 40px !important;}
+         .block, .block-text-align-right, .desktopHidden {width:100% !impor=
+tant; display:block !important;}
+		 .app-download-block th, .btn-block, .btn-block-right {display: block !im=
+portant; width: auto !important;}
+		 .block-max-width, .block-max-width-center{ max-width: none !important; d=
+isplay: block !important; width: auto !important;}
+         .addressText {font-size:10px !important;}
+		 .mobileHidden, .table-ruler, .table-zebra {display: none !important;}
+         .mobileBodyPadding {padding:10px 20px 35px 20px !important; width:=
+288px !important;}
+         .mobileNoPadding {padding:0 !important;}
+		 .mobile-block-padd-top-30 {display: block !important;padding-top: 30px;w=
+idth: 100%;}
+         .mobileTopPad5 { padding-top: 5px !important; }
+         .mobileTopPad10 { padding-top: 10px !important; }
+         .hide{display:none;}
+         .show{display:none;}
+         .desktophide{display:block!important;}
+         .w-100p{width:100%!important;}
+         .p-0{padding:0!important;}
+         .flex{display:block!important;width:100%!important;box-sizing:bord=
+er-box!important;}
+         .thold{display:table!important;width:100%!important;}
+         .thead{display:table-header-group!important;width:100%!important;}
+         .tfoot{display:table-footer-group!important;width:100%!important;}
+         .mobile-padding-20{padding-left:20px!important; padding-right:20px=
+!important;}
+         .mobile-padding-rght-20{padding-left:0px!important; padding-right:=
+20px!important;}
+         .mobile-social-table{text-align:center!important;}
+         .mobile-social-padd-btm{padding-bottom:35px!important;}
+		 .mobile-social-padd-btm-top{padding-bottom:35px!important;}
+         .mobile-social-marg-btm{margin-top:20px!important;}
+		 .mobile-social-inline{display:inline-block!important; padding-right:2px!=
+important;}
+		 .logo-mobile-img{width:85px!important;height:18px!important;}
+		 .mobile-monthly-padd-left{padding-left:20px!important;}
+		 .secondary-logo-padd-left{ padding-left:0px!important;}
+         .secondary-logo-padd-left-20{ padding-left:20px!important;}
+         .mobile-txt-center {text-align: center!important;}
+         .social-text-pad-rght{padding-right:20px!important;padding-bottom:=
+0px!important;}
+		 .followus-pad-top{padding-top:20px!important;}
+		.card-padding {padding-left: 20px!important; padding-right: 20px!importan=
+t; padding-top: 40px!important; padding-bottom: 40px!important;}
+		.thead {display: table-header-group!important; width: 100%!important;}
+		.mobile-txt-center {text-align: center!important;}
+		.tfoot {display: table-footer-group!important; width: 100%!important;}
+		.tile-pad-large-4 {padding-left: 20px !important; padding-right: 20px !im=
+portant;}
+		.tile-pad-large {padding-left: 60px !important; padding-right: 60px !impo=
+rtant;}
+		.tile-pad-small-v1 {padding-left: 20px !important; padding-right: 20px !i=
+mportant;}
+		.tile-pad-small-v2 {padding-left: 20px !important; padding-right: 20px !i=
+mportant;}
+		.tile-pad-small-v3 {padding-left: 20px !important; padding-right: 20px !i=
+mportant;}
+		.tile-pad-small-v5 {padding-left: 55px !important; padding-right: 55px !i=
+mportant;}
+		.mob-padd-top-zero {padding-top: 0px !important;}
+        .boxed-list-wrapper {padding: 20px 20px 0 !important;}
+        .gutter {padding:0 20px!important;}
+		.block-padd-top-30 { display: block !important; padding-top: 30px; }
+		.mobile-bottom-padding-20 { padding: 0 0 20px 0 !important;}
+		.hero-mobile { width: 100% !important; max-width: 100% !important; height=
+: auto !important;}
+        .hero-text-center {padding: 0 20px !important;}
+         .spacer-mob-30 {height: 30px !important;}
+         .spacer-mob-20 {height: 20px !important;}
+         .table-zebra-mobile, .table-ruler-mobile {display: table !importan=
+t;}
+         .table-ruler-mobile td, .table-zebra-mobile td, .table-ruler-mobil=
+e th, .table-zebra-mobile th {padding: 20px !important;}
+         .table-hr-icon td, .table-zebra-icon td {min-width: 16px !importan=
+t; max-width: 150px !important;}
+		.rtl-template .block-text-align-right { text-align: right !important;}
+        .thold { display: table !important; width: 100% !important; }
+		.thead { display: table-header-group !important; width: 100% !important; =
+}
+		.tfoot { display: table-footer-group !important; width: 100% !important; =
+}
+        .email-banner-padding { padding-left:20px !important; padding-right=
+:20px !important; }
+    .social-link{display: inline-block;padding-right:20px;}
+		.rtl-template .social-link{display: inline-block;padding-left:20px !impor=
+tant;padding-right:0 !important;}
+		.social-link:last-child { padding-right: 0;}
+		.rtl-template .social-link:last-child{padding-left: 0;}
+         }
+         ul { margin:0 !important;padding-left:22px !important;text-align: =
+left !important;}
+         ol { margin-top:0 !important;margin-bottom:0 !important;padding-le=
+ft:22px !important;text-align: left !important;}
+		 li{padding: 0 0 8px 12px !important;margin: 0 !important;}
+		 li a {text-decoration: underline; color: #0067B8;}
+         *[class].gmailfix {display:none; display:none!important;}
+      </style>
+     <!--[if gte mso 16]>
+		<style type=3D"text/css">
+		p { mso-hyphenate: none;}
+        .rtl-template,
+        .rtl-template td{
+        direction: ltr !important;
+        text-align: right !important;
+        }
+        .rtl-template p {
+        direction: rtl !important;
+        text-align: right !important;
+        }
+        .text-rtl-center .list-item-right p {
+		text-align: right !important;
+		direction: rtl !important;
+		}
+        .rtl-template .email-header p {
+        direction: rtl !important;
+        text-align: left !important;
+        }
+        .email-table th table td {
+		font-weight:600 !important;
+		}
+		.text-rtl-center p,
+        .rtl-template .email-table .text-center p,
+        .rtl-template .email-table .text-center td {
+			direction: rtl !important;
+			text-align: center !important;
+		}
+		.email-table .text-center p,
+		.email-table .text-center td {
+			text-align:center !important;
+		}
+        .email-table .text-left p,
+        .email-table .text-left td {
+         text-align:left !important;
+        }
+        .footer-address-center td,
+		.footer-address-center td p,
+		.footer-address-center td p a{
+				text-align:center !important;
+				direction:ltr !important;
+		}
+ 		.cta-button{
+		font-weight:normal !important;
+		}
+		li
+         {
+         margin: 0 0 8px 0 !important;
+         text-align: left !important;
+         }
+         div.list ul li {
+         mso-special-format: bullet;
+         }
+         div.list {
+         margin: 0 0 0 -20px;
+         }
+         div li.list-bottom{
+            margin-bottom: 28px !important;
+         }
+         .rtl-template li
+         {
+         margin: 0 0 8px 0 !important;
+         text-align: right !important;
+         direction : rtl !important;
+         }
+        .rtl-template div.list
+         {
+         Margin: 0 -20px 0 0;
+         }
+		 .rtl-template .footeraddressrtl p,
+         .rtl-template .footeraddressrtl  {
+         direction: ltr !important;
+         text-align:right !important;
+         }
+         .footeraddressrtl {
+         mso-padding-alt: 0 30px !important;
+         }
+         .text-rtl-center .footeraddressrtl p,
+         .rtl-template .footeraddressrtl  {
+         direction: ltr !important;
+         text-align:center !important;
+         }
+         .text-rtl-center .txt-align-right td {
+		  text-align:right !important;
+			}
+		 .txt-center ul li,
+         .txt-center ol li
+         {
+            text-align:center !important;
+         }
+		 .rte-spacer-20 p
+		 {
+			mso-margin-bottom-alt: 20px;
+		 }
+		 .rte-spacer-10 p
+		 {
+	        mso-margin-bottom-alt: 10px;
+         }
+         .rte-footerspacer-10 p {
+	        mso-margin-top-alt: 10px;
+         }
+         .rtl-template th.tileimage {
+         	direction: ltr !important;
+         }
+		 .table-hr-icon td,
+         .table-zebra-icon td,
+         .table-zebra td,
+         .table-zebra th,
+         .table-zebra-mobile td,
+         .table-zebra-mobile th,
+         .table-ruler td,
+         .table-ruler th,
+         .table-ruler-mobile td,
+         .table-ruler-mobile th
+         {
+			mso-padding-alt: 20px 0 20px 20px !important;
+         }
+		 .rtl-template .table-ruler th,
+		 .rtl-template .table-zebra th {
+			direction: rtl !important;
+		 }
+		 .rtl-template .rating-thumbs-down {
+			padding-left:1px;
+		 }
+		 table {
+			border-spacing: 0;
+			mso-margin-bottom-alt: 0;
+			mso-margin-top-alt: 0;
+			mso-table-lspace: 0pt;
+			mso-table-rspace: 0pt;
+		}
+		td ,th {
+		mso-table-lspace: 0pt !important;
+		mso-table-rspace: 0pt !important;
+		}
+		.mso-line-ht-rule {
+		  mso-line-height-rule: exactly;
+		}
+        .hero-text-center p{
+            text-align: center !important;
+        }
+        </style>
+	<![endif]-->
+
+   =20
+   </head>
+   =20
+=09
+<body dir=3D"ltr" style=3D"font-family:Segoe UI, Helvetica, Arial, sans-ser=
+if; font-size:12px; color:#4d4d4d; background-color:#ffffff; line-height:20=
+px; -webkit-text-size-adjust: none;">
+
+<div class=3D"root container responsivegrid">
+      <div style=3D"display:none;font-size:1px;color:#ffffff;line-height:1p=
+x;max-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;">=C3=
+=84nderungen bei Ihrem Microsoft 365-Abonnement</div>
+			<div style=3D"display:none;font-size:1px;color:#ffffff;line-height:1px;m=
+ax-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;">
+				=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp;=
+ =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp=
+; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp;=CD=8F =E2=80=8C &nb=
+sp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp;=
+ =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp;=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp=
+; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp;=CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp=
+; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp;=
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp=
+; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp;
+			</div>
+      <!--Gmail App Scaling Fix Don't Remove these =C2=A0 s its required fo=
+r gmail apps -->
+      <div class=3D"gmailfix" style=3D"white-space:nowrap; font:15px courie=
+r; line-height:0;">
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nb=
+sp; &nbsp;=20
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nb=
+sp; &nbsp;=20
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+      </div>
+      <!--PARENT TABLE Starts Here -->
+	 =20
+	  		 =20
+	  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"660" al=
+ign=3D"center" class=3D"wrapper" style=3D"width:660px; margin:0 auto;" role=
+=3D"presentation">
+	 =20
+         <tbody>
+      		<tr>
+               <td>
+                  <!--SECONDARY TABLE FOR OTHER COMPONENT Starts here -->
+				  <!--[if gte mso 16]>
+                  <table cellspacing=3D"0" cellpadding=3D"0" class=3D"" ali=
+gn=3D"" style=3D"width:660px; margin:0 auto; margin-top:2px;">
+				  <![endif]-->
+				  <!--[if !mso]><!-->
+				  <table cellspacing=3D"0" cellpadding=3D"0" class=3D" wrapper" style=
+=3D"width:660px; margin:0 auto; margin-top:2px;" role=3D"presentation">
+				  <!--<![endif]-->
+                     <tbody>
+					    <!-- Eyebrow component starts-->
+						<tr>
+						   <td>
+							=09
+   =20
+   =20
+   =20
+        <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"10=
+0%" style=3D"background-color: #f2f2f2;" role=3D"presentation">
+            <tbody>
+                <tr>
+                    <td>
+                       =20
+                       =20
+                            <table border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" style=3D"background-color: #f2f2f2;" role=3D"presen=
+tation">
+                                <tbody>
+                                    <tr>
+                                        <td class=3D"mobile-padding-20" ali=
+gn=3D"center" style=3D"color:#2f2f2f; font-family:Segoe UI, Helvetica, Aria=
+l, sans-serif; font-size:10px; line-height:14px;letter-spacing: -0.02em;pad=
+ding:10px 30px 10px 30px;">
+                                            <p style=3D"color:#2f2f2f; font=
+-family:Segoe UI, Helvetica, Arial, sans-serif; font-size:10px; line-height=
+:14px;margin:0;padding:0;letter-spacing: -0.02em;">
+                                               =20
+                                                    =C3=84nderungen bei Ihr=
+em Microsoft 365-Abonnement |
+                                               =20
+                                                <a href=3D"https://emea01.s=
+afelinks.protection.outlook.com/?url=3Dhttps%3A%2F%2Ft2.infomails.microsoft=
+.com%2Fr%2F%3Fid%3Dh478bcb28%2C269741cf%2C28a9a313%26e%3Db2NpZD0mcDE9QGw1aF=
+ZyNGZ6WVROSllwREdDWWZsdnU5YUpKNmxhNFc2TTFIdWRvZVdkZ0xYaVNjUWlIVG8ycWcwVU1MR=
+koxaDVXWlpJb3dTYmhaZ2RSSmY4NHctSzBpcTlCM2xvcmZDaDI4VlFTcTk3ZTVWQWczOTk%26s%=
+3D5Du8sRpR1YzX3lvloyIexGVdqlGCwPzfXg4fR03Otf4&amp;data=3D05%7C02%7C%7C67ab8=
+bb33c27426b516d08de94074bd4%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C63=
+9110956205465749%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLj=
+AuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp=
+;sdata=3DikCSMsY8SvszIcTx2cAx%2FYZGfE%2BTdNkVClK3vahDQ%2Fc%3D&amp;reserved=
+=3D0" originalsrc=3D"https://t2.infomails.microsoft.com/r/?id=3Dh478bcb28,2=
+69741cf,28a9a313&amp;e=3Db2NpZD0mcDE9QGw1aFZyNGZ6WVROSllwREdDWWZsdnU5YUpKNm=
+xhNFc2TTFIdWRvZVdkZ0xYaVNjUWlIVG8ycWcwVU1MRkoxaDVXWlpJb3dTYmhaZ2RSSmY4NHctS=
+zBpcTlCM2xvcmZDaDI4VlFTcTk3ZTVWQWczOTk&amp;s=3D5Du8sRpR1YzX3lvloyIexGVdqlGC=
+wPzfXg4fR03Otf4" style=3D"white-space: nowrap;font-weight:400;color:#2f2f2f=
+;">                                                    Online anzeigen
+                                                </a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                       =20
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+   =20
+
+							</td>
+						</tr>
+						<!-- Eyebrow component ends-->
+				=09
+                     	<!-- HEADER SECTION STARTS HERE-->
+                     	<tr>
+                     		<td>
+                     		=09
+=09
+=09
+	=09
+=09
+=09
+=09
+		<table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" bg=
+color=3D"#F2F2F2" role=3D"presentation">
+			<tbody>
+		=09
+			=09
+   <tr>
+       <td height=3D"20px">&nbsp;</td>
+   </tr>
+
+				<tr>
+					<td class=3D"gutter">
+					=09
+							<a target=3D"_blank" href=3D"https://emea01.safelinks.protection.out=
+look.com/?url=3Dhttps%3A%2F%2Ft2.infomails.microsoft.com%2Fr%2F%3Fid%3Dh478=
+bcb28%2C269741cf%2C28a9a314%26e%3Db2NpZD0%26s%3D-fOXOUYXFqTGCAJTtxTxK5AFL2V=
+gs84eyF6RJ-OZEmc&amp;data=3D05%7C02%7C%7C67ab8bb33c27426b516d08de94074bd4%7=
+C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639110956205480323%7CUnknown%7C=
+TWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkF=
+OIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DnKMBKw8TMy9APzvLRXQt=
+BMq4cfbR2uZA6BwT9RWGHt8%3D&amp;reserved=3D0" originalsrc=3D"https://t2.info=
+mails.microsoft.com/r/?id=3Dh478bcb28,269741cf,28a9a314&amp;e=3Db2NpZD0&amp=
+;s=3D-fOXOUYXFqTGCAJTtxTxK5AFL2Vgs84eyF6RJ-OZEmc"><img src=3D"https://cdn-d=
+ynmedia-1.microsoft.com/is/image/microsoftcorp/MSFT_logo_c_C-Gray-3?scl=3D1=
+&amp;fmt=3Dpng-alpha" alt=3D"Microsoft-Logo" style=3D"display:block; height=
+:20px;" height=3D"20">
+=09
+=09
+
+							</a>
+					=09
+					=09
+					</td>
+				</tr>
+			=09
+   <tr>
+       <td height=3D"20px">&nbsp;</td>
+   </tr>
+
+		=09
+			</tbody>
+		</table>
+=09
+
+	=09
+	=09
+	=09
+	=09
+	=09
+=09
+
+
+                     		</td>
+                     	</tr>
+                     	<!-- HEADER SECTION ENDS HERE-->
+						<tr>
+                     		<td>
+                               =20
+
+
+
+
+   =20
+   =20
+    <div class=3D"card">
+=09
+=09
+=09
+		<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" st=
+yle=3D"background-color: #ffffff" role=3D"presentation">
+			<tbody>
+		=09
+		=09
+   =20
+       =20
+       =20
+   =20
+   =20
+
+		=09
+		=09
+		=09
+		=09
+		=09
+			<tr>
+				<td>
+					<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"=
+ role=3D"presentation">
+					=09
+						=09
+
+						=09
+							=09
+   =20
+       =20
+       =20
+   =20
+   =20
+
+						=09
+
+						=09
+					=09
+					=09
+					=09
+					=09
+					=09
+						=09
+								<tr>
+									<td class=3D"txt-align-right" style=3D"padding-top:20px; padding-b=
+ottom:20px;" align=3D"left">
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" class=3D"rte-spacer-20" role=3D"presentation">
+									=09
+											<tr>
+											=09
+											=09
+													<td class=3D"gutter" style=3D"color:#292827;font-family:Segoe =
+UI, Helvetica, Arial, sans-serif; font-size:16px; font-style:normal;line-he=
+ight:24px;letter-spacing: -0.02em;">
+														<!--[if mso]>
+														<div class=3D"list">
+														<![endif]-->
+														<p>Microsoft arbeitet kontinuierlich an der Verbesserung Ihre=
+s Microsoft 365-Abonnements. Wir =C3=BCberpr=C3=BCfen regelm=C3=A4=C3=9Fig,=
+ wie unsere Abonnenten von den Features innerhalb der Microsoft-Produkte Ge=
+brauch machen. Diese E-Mail enth=C3=A4lt Einzelheiten zu Features, die im n=
+=C3=A4chsten Jahr entfernt werden, sowie Hinweise zu aktuellen Vorteilen, d=
+ie in Ihrem Abonnement enthalten sind.</p>
+<ul>
+ <li class=3D"list-bottom">Ab dem 1. Oktober 2026 wird Microsoft Publisher =
+nicht mehr als Teil von Microsoft 365 unterst=C3=BCtzt. Viele g=C3=A4ngige =
+Publisher-Szenarien sind in anderen Microsoft 365-Apps verf=C3=BCgbar, daru=
+nter Microsoft Word und PowerPoint.<br><br><b>Empfohlene Aktion:</b> Zuvor:=
+&nbsp;1. Oktober 2026 Konvertieren Sie Ihre bestehenden Publisher-Dateien i=
+n das PDF- oder Word-Format. Nach diesem Zeitpunkt k=C3=B6nnen Sie diese Da=
+teien nicht mehr mit Microsoft Publisher =C3=B6ffnen oder bearbeiten.<br><b=
+r>Mehr =C3=BCber Pl=C3=A4ne f=C3=BCr <a href=3D"https://emea01.safelinks.pr=
+otection.outlook.com/?url=3Dhttps%3A%2F%2Ft2.infomails.microsoft.com%2Fr%2F=
+%3Fid%3Dh478bcb28%2C269741cf%2C28a9a315%26e%3Db2NpZD0%26s%3D1jHzMu707TIRjMv=
+mztbEzT2fq0AIDlfw8ep9CLwOQ-s&amp;data=3D05%7C02%7C%7C67ab8bb33c27426b516d08=
+de94074bd4%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639110956205488699%=
+7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJ=
+XaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DYFTK5fNB=
+6Tr7rnVIAoj8H5SoX%2BdNvMFRL1U0JsX%2FWys%3D&amp;reserved=3D0" originalsrc=3D=
+"https://t2.infomails.microsoft.com/r/?id=3Dh478bcb28,269741cf,28a9a315&amp=
+;e=3Db2NpZD0&amp;s=3D1jHzMu707TIRjMvmztbEzT2fq0AIDlfw8ep9CLwOQ-s" _rte_href=
+=3D"https://support.microsoft.com/office/microsoft-publisher-will-no-longer=
+-be-supported-after-october-2026-ee6302a2-4bc7-4841-babf-8e9be3acbfd7" targ=
+et=3D"_blank" class=3D"ms-rte-link" style=3D"color:#0078d4">Microsoft Publi=
+sher</a> erfahren.</li>
+</ul>
+<p>Vielen Dank, dass Sie Microsoft 365 abonniert haben. Mit Ihrem Microsoft=
+ 365-Abonnement haben Sie weiterhin Zugriff auf einen umfangreichen Cloud-S=
+peicher, erweiterte Sicherheit f=C3=BCr Ihre Daten und Ger=C3=A4te, leistun=
+gsstarke produktivit=C3=A4tssteigernde Apps, kreativit=C3=A4tsf=C3=B6rdernd=
+e Tools und laufenden Kundensupport.</p>
+<p>Wenn Sie Ihr Microsoft 365-Abonnement nicht fortsetzen m=C3=B6chten, k=
+=C3=B6nnen Sie das Abonnement beenden, indem Sie sich in Ihrem <a href=3D"h=
+ttps://emea01.safelinks.protection.outlook.com/?url=3Dhttps%3A%2F%2Ft2.info=
+mails.microsoft.com%2Fr%2F%3Fid%3Dh478bcb28%2C269741cf%2C28a9a316%26e%3Db2N=
+pZD0%26s%3DVuU_-EwuC3kDmwJbHA7Y2Q-89kfiK00FrCjz60t3qj8&amp;data=3D05%7C02%7=
+C%7C67ab8bb33c27426b516d08de94074bd4%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1=
+%7C0%7C639110956205496964%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsI=
+lYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%=
+7C%7C&amp;sdata=3Dlcd2pZg%2FypOrTTmVvmvZH16FcvC94L%2BxG0%2FPFPL2rWQ%3D&amp;=
+reserved=3D0" originalsrc=3D"https://t2.infomails.microsoft.com/r/?id=3Dh47=
+8bcb28,269741cf,28a9a316&amp;e=3Db2NpZD0&amp;s=3DVuU_-EwuC3kDmwJbHA7Y2Q-89k=
+fiK00FrCjz60t3qj8" _rte_href=3D"https://account.microsoft.com/?ocid=3Dcmmhx=
+zhigdd&amp;ref=3DSkypeBenefitsEmail" target=3D"_blank" class=3D"ms-rte-link=
+" style=3D"color:#0078d4">Microsoft-Konto</a> anmelden und die wiederkehren=
+de Abrechnung deaktivieren. Wenn Sie ein Microsoft 365-Abonnement =C3=BCber=
+ Google Play oder den Apple App Store gekauft haben, wenden Sie sich bitte =
+an den dortigen Kundensupport, um den Kauf zu stornieren.</p>
+<p>Bei weiteren Fragen <a href=3D"https://emea01.safelinks.protection.outlo=
+ok.com/?url=3Dhttps%3A%2F%2Ft2.infomails.microsoft.com%2Fr%2F%3Fid%3Dh478bc=
+b28%2C269741cf%2C28a9a317%26e%3Db2NpZD0%26s%3De-VpYw6K5hMSwzwY4jHRpcC-KqxdV=
+-G1TXlbQq_tNak&amp;data=3D05%7C02%7C%7C67ab8bb33c27426b516d08de94074bd4%7C8=
+4df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639110956205504892%7CUnknown%7CTW=
+FpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOI=
+joiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D%2Fp7pbWpr9nD0Vu1Jjrep=
+hkV1tNnHCIbzKp70%2BsBZbGs%3D&amp;reserved=3D0" originalsrc=3D"https://t2.in=
+fomails.microsoft.com/r/?id=3Dh478bcb28,269741cf,28a9a317&amp;e=3Db2NpZD0&a=
+mp;s=3De-VpYw6K5hMSwzwY4jHRpcC-KqxdV-G1TXlbQq_tNak" _rte_href=3D"https://su=
+pport.microsoft.com/contactus" target=3D"_blank" class=3D"ms-rte-link" aria=
+-label=3D"unser Support-Team kontaktieren" style=3D"color:#0078d4">k=C3=B6n=
+nen Sie sich an unser Support-Team wenden</a>.</p>
+														<!--[if mso]>
+														</div>
+														<![endif]-->
+													</td>
+											=09
+											</tr>
+									=09
+										</table>
+									</td>
+								</tr>
+					=09
+					=09
+					=09
+					=09
+						=09
+							=09
+   =20
+       =20
+       =20
+   =20
+   =20
+
+						=09
+						=09
+						=09
+						=09
+					=09
+					</table>
+				</td>
+			</tr>
+		=09
+		=09
+		=09
+		=09
+		=09
+		=09
+		=09
+			</tbody>
+		</table>
+=09
+</div>
+
+
+
+                            </td>
+                     	</tr>
+
+                        <!-- FOOTER SECTION STARTS HERE -->
+
+                        <tr>
+                     		<td>
+                               =20
+
+
+
+
+   =20
+   =20
+    <div class=3D"footnote">
+  =20
+  =20
+  =20
+      <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0=
+" style=3D"background-color: #F2F2F2;" role=3D"presentation">
+         <tbody>
+			<tr>
+               <td height=3D"0" class=3D"spacer-ln-ht-0">&nbsp;</td>
+            </tr>
+            <tr>
+               <td class=3D"txt-align-right" align=3D"left">
+                  <table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" w=
+idth=3D"100%" class=3D"rte-footerspacer-10" role=3D"presentation">
+                     <tr>
+                        <td class=3D"gutter" style=3D"color:#2f2f2f;font-fa=
+mily:Segoe UI, Helvetica, Arial, sans-serif;font-size:10px;line-height:14px=
+;letter-spacing:-0.02em;font-style:normal;">
+                           <p>Sie erhalten diese Nachricht, weil Sie ein Mi=
+crosoft 365-Abonnement haben.<br></p>
+                        </td>
+                     </tr>
+                  </table>
+               </td>
+            </tr>
+            <tr>
+               <td height=3D"0" class=3D"spacer-ln-ht-0">&nbsp;</td>
+            </tr>
+         </tbody>
+      </table>
+  =20
+</div>
+
+
+
+                            </td>
+                     	</tr>
+
+                        <tr>
+                     		<td>
+                 			=09
+  =20
+
+  =20
+  =20
+      <table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%=
+" style=3D"background-color:#F2F2F2;" role=3D"presentation">
+         <tbody>
+           =20
+		=09
+           =20
+           =20
+           =20
+           =20
+            <tr>
+               <td>
+                 =20
+                 =20
+                 =20
+                 =20
+                 =20
+=09
+
+
+
+
+<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+   <tr>
+   	<td height=3D"20">&nbsp;</td>
+   </tr>
+   <!--Privacy text-->
+  =20
+    =20
+   =20
+   <tr>
+      <td class=3D"gutter" style=3D"font-family:Segoe UI,Helvetica,Arial,sa=
+ns-serif;font-size:10px;line-height:14px;color:#2f2f2f;">
+        =20
+
+
+
+
+
+
+<a title=3D"Datenschutzerkl=C3=A4rung=E2=80=8B" href=3D"https://emea01.safe=
+links.protection.outlook.com/?url=3Dhttps%3A%2F%2Ft2.infomails.microsoft.co=
+m%2Fr%2F%3Fid%3Dh478bcb28%2C269741cf%2C28a9a3f8%26e%3Db2NpZD0%26s%3DHJ4xjdD=
+sLy7y49Qy1PfXeCBvxLUGPRNYoeKIlhbFCms&amp;data=3D05%7C02%7C%7C67ab8bb33c2742=
+6b516d08de94074bd4%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C63911095620=
+5512556%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCI=
+sIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D=
+0HvX0wI%2BoLJJEXyLjruZCgGaff%2FkLXnph1UyyUHn2Bc%3D&amp;reserved=3D0" origin=
+alsrc=3D"https://t2.infomails.microsoft.com/r/?id=3Dh478bcb28,269741cf,28a9=
+a3f8&amp;e=3Db2NpZD0&amp;s=3DHJ4xjdDsLy7y49Qy1PfXeCBvxLUGPRNYoeKIlhbFCms" _=
+label=3D"Privacy Link" _type=3D"Email click"><strong style=3D"color:#2f2f2f=
+;text-decoration:underline;font-weight: normal;">Datenschutzerkl=C3=A4rung=
+=E2=80=8B</strong></a><span style=3D"color:#2f2f2f;">&nbsp;|&nbsp;</span><a=
+ title=3D"Impressum" href=3D"https://emea01.safelinks.protection.outlook.co=
+m/?url=3Dhttps%3A%2F%2Ft2.infomails.microsoft.com%2Fr%2F%3Fid%3Dh478bcb28%2=
+C269741cf%2C28a9a3f9%26e%3Db2NpZD0%26s%3DSuhQboFjGm2wP-6s_1hdPK25hSQ8jvaXB0=
+wvmxt5L9A&amp;data=3D05%7C02%7C%7C67ab8bb33c27426b516d08de94074bd4%7C84df9e=
+7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639110956205520165%7CUnknown%7CTWFpbGZ=
+sb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTW=
+FpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DE0geCrgPo6X0%2B8phzrLh0RzTO=
+FjLybXsGboZncuy5qs%3D&amp;reserved=3D0" originalsrc=3D"https://t2.infomails=
+.microsoft.com/r/?id=3Dh478bcb28,269741cf,28a9a3f9&amp;e=3Db2NpZD0&amp;s=3D=
+SuhQboFjGm2wP-6s_1hdPK25hSQ8jvaXB0wvmxt5L9A" _label=3D"PrivacyMisc Link" _t=
+ype=3D"Email click"><strong style=3D"color:#2f2f2f;text-decoration:underlin=
+e;font-weight: normal;">Impressum</strong></a>
+
+      </td>
+   </tr>
+  =20
+   =20
+
+
+
+      <tr>
+      <!--[if gte mso 9]>
+				<td class=3D"footeraddressrtl" style=3D"color:#2f2f2f;font-family:Segoe=
+ UI,Helvetica,Arial,sans-serif;font-size:10px;line-height:14px;letter-spaci=
+ng:-0.02em;font-style:normal;">    =20
+			<![endif]-->
+			<!--[if !gte mso 9]><!-- -->
+				<td class=3D"gutter" style=3D"color:#2f2f2f;font-family:Segoe UI,Helvet=
+ica,Arial,sans-serif;font-size:10px;line-height:14px;letter-spacing:-0.02em=
+;font-style:normal;">
+			<!--<![endif]-->
+      	=20
+         <p>Microsoft Corporation,&nbsp;One Microsoft Way,&nbsp;Redmond, WA=
+ 98052
+         </p>
+        =20
+      </td>
+   </tr>
+   <tr>
+     <td style=3D"line-height:1px; mso-line-height-rule:exactly;">
+       <img border=3D"0" src=3D"https://me-cam-pixel-tracker-prod.azure-api=
+.net/api/p126/track.png" height=3D"1" width=3D"1" style=3D"display:block;he=
+ight:1px;">
+     </td>
+</tr>
+</table>
+
+=09
+
+               </td>
+            </tr>           =20
+            <tr>
+              =20
+   =20
+   =20
+        <tr>
+            <td height=3D"20">&nbsp;</td>
+        </tr>
+   =20
+
+               <td>
+                  <table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" w=
+idth=3D"100%" role=3D"presentation">
+                     <tr>
+                          <td class=3D"gutter" width=3D"100" style=3D"line-=
+height:14px;">
+                               =20
+                                       <a target=3D"_blank" href=3D"https:/=
+/emea01.safelinks.protection.outlook.com/?url=3Dhttps%3A%2F%2Ft2.infomails.=
+microsoft.com%2Fr%2F%3Fid%3Dh478bcb28%2C269741cf%2C28a9a628%26e%3Db2NpZD0%2=
+6s%3DXYk6ra6SB8GbTgCl4RwUUfvSbnykthFmQeQFHL8seiA&amp;data=3D05%7C02%7C%7C67=
+ab8bb33c27426b516d08de94074bd4%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7=
+C639110956205528103%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiI=
+wLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&=
+amp;sdata=3DwOiXzDUeeaiS%2Fje46O6rbfXUuU3jU2VRgJd8aMSHT04%3D&amp;reserved=
+=3D0" originalsrc=3D"https://t2.infomails.microsoft.com/r/?id=3Dh478bcb28,2=
+69741cf,28a9a628&amp;e=3Db2NpZD0&amp;s=3DXYk6ra6SB8GbTgCl4RwUUfvSbnykthFmQe=
+QFHL8seiA"><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/image/micros=
+oftcorp/MSFT_logo_c_C-Gray-3?scl=3D1&amp;fmt=3Dpng-alpha" alt=3D"Microsoft-=
+Logo" style=3D"display:block; height:20px;" height=3D"20">
+=09
+=09
+
+                                         </a>
+                                =20
+                                 =20
+							</td>
+                       </tr>
+                  </table>
+               </td>
+            </tr>
+           =20
+   =20
+   =20
+        <tr>
+            <td height=3D"30">&nbsp;</td>
+        </tr>
+   =20
+
+         </tbody>
+      </table>
+  =20
+
+                 			</td>
+                 		</tr>
+                  		<!-- FOOTER SECTION ENDS HERE -->
+
+                     </tbody>
+                  </table>
+                </td>
+              </tr>
+      	=09
+      	 </tbody>
+      </table>
+      <!--PARENT TABLE Ends Here -->
+      <p style=3D"line-height:1px;">&nbsp;</p>
+	</div>
+
+<img height=3D"0" width=3D"0" alt=3D"" src=3D"https://t2.infomails.microsof=
+t.com/r/?id=3Dh478bcb28,269741cf,1">
+</body>
+</html>
+

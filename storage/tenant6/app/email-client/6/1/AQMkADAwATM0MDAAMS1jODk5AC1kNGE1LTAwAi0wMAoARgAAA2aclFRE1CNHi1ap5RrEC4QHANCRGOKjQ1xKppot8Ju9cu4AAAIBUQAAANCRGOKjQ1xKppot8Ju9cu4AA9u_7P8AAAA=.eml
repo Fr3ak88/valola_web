@@ -1,0 +1,623 @@
+Return-Path: <bounce_americandream+ccAAAAAAAAAAAASAAIQMLQAAAAAAAAAAAAFNJQ@inxserver.com>
+X-Original-To: info@hdk-versand.de
+Delivered-To: info@hdk-versand.de
+Received: from inxmx111.inxserver.de (inxmx111.inxserver.de [93.191.162.90])
+	by shop024.jtl-hosting.de (Postfix) with ESMTPS id 0C5B1101073
+	for <info@hdk-versand.de>; Thu, 12 Nov 2020 20:28:24 +0100 (CET)
+Authentication-Results: shop024;
+	dkim=pass header.d=inxserver.com;
+	spf=pass (sender IP is 93.191.162.90) smtp.mailfrom=bounce_americandream+ccaaaaaaaaaaaasaaiqmlqaaaaaaaaaaaafnjq@inxserver.com smtp.helo=inxmx111.inxserver.de
+Received-SPF: pass (shop024: domain of inxserver.com designates 93.191.162.90 as permitted sender) client-ip=93.191.162.90; envelope-from=bounce_americandream+ccaaaaaaaaaaaasaaiqmlqaaaaaaaaaaaafnjq@inxserver.com; helo=inxmx111.inxserver.de;
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=inxserver.com;
+	s=inxdeka; t=1605209304; r=y;
+	bh=Mw2WNpv8AiAqPi6c14P2vTTmpIp9ODtra5yGtlEd9U0=;
+	h=Date:From:To:Message-ID:Subject:MIME-Version:Content-Type:List-Id:
+	 X-CSA-Complaints:X-Mailer;
+	b=Yf7qPvqS9WIggT7zd4RZUr5LCu8linJhm2FJBZtX83KHociJnNegsHPGe5QYLHwcn
+	 uI3/eGMdfm9WLVRH47jy6jX4znu9/P+FnepOCNhpNtcNTxrnSUtMUMrS3OeCalGuOb
+	 E7tzlcEaZwFPA1NywKcTsPkOgIuSGwZFOwB9h0NgCibRu1EVRUF4ApDsN9VwCJlwIu
+	 Ad6bBmm1g2e3e0x1SwmSeIZENMh+iwmY5yV+xowDXd+Vgmaxzjjui/Yd75ICSK9kqm
+	 hc0LTnzSkV07oryrEZCtxfcRX7igj38hQeSTGMsLLTa+E8ug01GOHPC/phsmJOlNZo
+	 5ew2UcNEL7k3A==
+Date: Thu, 12 Nov 2020 20:28:24 +0100 (CET)
+From: THE AMERICAN DREAM NEWS <info@americandream.de>
+To: info@hdk-versand.de
+Message-ID: <INX.136b9df115dc52846d8c4c914e6.88317.2e6.1.175bdee2e9425b7.bounce_americandream@inxserver.com>
+Subject: =?UTF-8?Q?Bitte_best=C3=A4tigen_Sie_Ihre_Anmeldung_zum_Newsletter?=
+Content-Type: multipart/alternative;
+	boundary="----=_Part_580351_2137669858.1605209304759"
+List-Id: "0" <9.136b9df115dc52846d8c4c914e6.localhost>
+X-CSA-Complaints: csa-complaints@eco.de
+X-Mailer: Inxmail EE 4.8.22.25
+Keywords: info@hdk-versand.de
+MIME-Version: 1.0
+
+------=_Part_580351_2137669858.1605209304759
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Klicken Sie hier, um die E-Mail im Browser anzeigen zu lassen.
+=C2=BB=C2=A0https://news.americandream.de/d?o0brxudi000000did0000jq00000000=
+00000oynmuyworrc6jrbu6tfkmri9&params=3Dn9vWEg790OTZUCFPjRabTOaIGSggBsOvuUDF=
+igsTTbiAJ7l8%2B2AqYJMjXDRJSLRvml8GdnGWmZpvt1Lc5TRLbOCDdMza8f%2FLmbav8EeRGUs=
+%3D
+
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
+
+  Bitte best=C3=A4tigen Sie Ihre Anmeldung
+ =20
+  Lieber USA Fan,
+ =20
+  vielen Dank f=C3=BCr Ihr Interesse an unserem kostenlosen Newsletter.
+ =20
+  Es trennt Sie nur noch ein Klick von unseren aktuellen USA und GreenCard
+  News sowie tollen Aktionen und Discounts! Um die Anmeldung f=C3=BCr unser=
+en
+  Newsletter abzuschlie=C3=9Fen, klicken Sie bitte hier:
+ =20
+  Anmeldung best=C3=A4tigen
+  https://news.americandream.de/d?o0brxudq000000dif0000jq0000000000000oynmu=
+yworrc6jrbu6tfj3yi9
+ =20
+___________________________________________________________________________
+
+  Wir versenden unseren Newsletter dann regelm=C3=A4=C3=9Fig an Ihre angege=
+bene E-
+  Mail-Adresse info@hdk-versand.de
+ =20
+  Mit dem Klick auf den oben angegebenen Link stellen wir sicher, dass Sie
+  sich pers=C3=B6nlich an unseren Newsletter angemeldet haben und kein
+  Missbrauch Ihrer E-Mail-Adresse vorliegt.
+ =20
+  Sollte es sich bei der Anmeldung um ein Versehen handeln oder der
+  Newsletter nicht in Ihrem Namen bestellt worden sein, k=C3=B6nnen Sie die=
+se
+  E-Mail ignorieren.
+ =20
+  Viele Gr=C3=BC=C3=9Fe,
+ =20
+  Ihr The American Dream Team
+ =20
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+ =20
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
+
+  The American Dream -
+  US GreenCard Service GmbH
+  Staatlich zugelassene US Auswanderer-
+  berater nach =C2=A71 AuswSG
+  Danckelmannstr. 9 - 14059 Berlin
+  Support Hotline: +49(30) 511 0 511
+  Geschaftsf=C3=BChrer:
+  Holger Zimmermann
+  Marcus Sieber
+ =20
+  info@americandream.de
+  www.americandream.de
+  https://news.americandream.de/d?o0brxudy000000did0000jq0000000000000oynmu=
+yworrc6jrbu6tfmkti9
+ =20
+  Sie m=C3=B6chten keine Neuigkeiten mehr von uns erhalten? Beachten Sie bi=
+tte,
+  dass eine Benachrichtigung =C3=BCber Folgeprogramme und wichtige Nachrich=
+ten
+  etc. dann dauerhaft nicht mehr m=C3=B6glich ist. Falls Sie sich dennoch
+  abmelden wollen, klicken Sie bitte
+  hier.
+  =C2=BB=C2=A0https://news.americandream.de/d?o0brxue0000000dik0000jq000000=
+0000000oynmuyworrc6jrbu6tfkyh09&params=3Dn9vWEg790OTZUCFPjRabTOaIGSggBsOvuU=
+DFigsTTbiAJ7l8%2B2AqYJMjXDRJSLRvml8GdnGWmZpvt1Lc5TRLbOCDdMza8f%2FLmbav8EeRG=
+Us%3D%201
+ =20
+  GreenCard
+  Vorteile:
+  =C2=BB=C2=A0https://news.americandream.de/d?o0brxuei000000did0000jq000000=
+0000000oynmuyworrc6jrbu6tfpcve9
+  =C3=9Cber
+  uns:
+  =C2=BB=C2=A0https://news.americandream.de/d?o0brxueq000000did0000jq000000=
+0000000oynmuyworrc6jrbu6tfohwe9
+  Teilnahmebedingungen:
+  =C2=BB=C2=A0https://news.americandream.de/d?o0brxuey000000did0000jq000000=
+0000000oynmuyworrc6jrbu6tfjexe9
+  FAQs:
+  =C2=BB=C2=A0https://news.americandream.de/d?o0brxuf0000000did0000jq000000=
+0000000oynmuyworrc6jrbu6tfmnqe9
+  Kontakt:
+  =C2=BB=C2=A0https://news.americandream.de/d?o0brxufi000000did0000jq000000=
+0000000oynmuyworrc6jrbu6tflore9
+___________________________________________________________________________
+
+------=_Part_580351_2137669858.1605209304759
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns=3D"http://www.w3.=
+org/1999/xhtml" xmlns:o=3D"urn:schemas-microsoft-com:office:office" xmlns:v=
+=3D"urn:schemas-microsoft-com:vml"><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><m=
+eta http-equiv=3D"Content-Style-Type" content=3D"text/css;charset=3DUTF-8">=
+<title></title><!--[if gte mso 9]><xml><o:OfficeDocumentSettings><o:AllowPN=
+G/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><!=
+[endif]--><style type=3D"text/css">span{font-family:Arial,Helvetica,sans-se=
+rif;font-style:normal;font-size:13px;font-weight:normal;color:#0F0D0D;}a{fo=
+nt-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:16px;font-=
+weight:bold;text-decoration:underline;color:#3399CC;}ul{margin-top:0;margin=
+-bottom:0;}ol{margin-top:0;margin-bottom:0;}li{margin:0;}</style><style typ=
+e=3D"text/css"> table {border-collapse:separate;}
+					table td {border-collapse:collapse;}   =20
+					a, a:link, a:visited {text-decoration: none;}=20
+					h2,h2 a,h2 a:visited,h3,h3 a,h3 a:visited,h4,h5,h6,.t_cht {color:#000 =
+!important; color: black; line-height: 100%; }
+					 p {margin:0; padding:0; margin-bottom:0;}
+					.ExternalClass p, .ExternalClass span, .ExternalClass font, .ExternalC=
+lass td {line-height: 100%}
+					.ExternalClass {width: 100%;}=09
+				      body {margin: 0; padding: 0; min-width: 100%!important;}
+       				 .content {width: 100%; max-width: 600px;}  		=09
+				a[x-apple-data-detectors] {
+			color: inherit !important;
+			text-decoration: none !important;
+			font-family: inherit !important;
+			font-weight: inherit !important;
+			line-height: inherit !important;
+		}[office365] div,button { margin:0 !important; padding:0 !important; disp=
+lay:block !important;}[office365] img{display:block!important;}.aol_links a=
+{color:#FFFFFF!important;font-size:11px!important;font-weight:normal!import=
+ant; text-decoration:underline!important;}</style><!--[if gt mso 15]><style=
+ type=3D"text/css" media=3D"all">
+        /* Outlook 2016 Height Fix */
+        table, tr, td {border-collapse: collapse;}
+        tr { font-size:0px; line-height:0px; border-collapse: collapse; }</=
+style><![endif]--><style type=3D"text/css">@media only screen and (max-devi=
+ce-width: 500px), screen and (max-width: 500px){.d{display:none!important;}=
+*.m{display:inline-table!important; width:100%!important; max-height:inheri=
+t!important; overflow:visible!important; float:none!important;}.m img{width=
+:100%; height:auto; }	table {width:100%!important;}.button img {width:100%;=
+ height:auto;}.fwi {width:100%; height:auto;}.fwi img{width:100%; height:au=
+to; margin-bottom:10px;}.sal_content {height:auto; }.sal_img {min-width:80p=
+x; max-width:130px; height:auto; }.sal_img img{min-width:80px; max-width:13=
+0px; height:auto; }.t_pix{width:1px!important;height:1px!important}body{-we=
+bkit-text-size-adjust:none;  -ms-text-size-adjust:none;}.gmail img{width: 2=
+40px!important;text-align:center!important; min-width:0 !important; display=
+:none!important;}.gmail{width: 240px!important;text-align:center!important;=
+ min-width:0 !important; display:none!important;}html, body, p, div, h1, h2=
+, h3, h4, h5, h6{-webkit-text-size-adjust:120%;}.wauto{width:auto!important=
+;}.m0 img{margin:0!important;}.ptb10{padding-top:10px; padding-bottom:10px;=
+}.glob_pad{padding-left:15px;padding-right:15px}.applefix span a{color:#FFF=
+FFF!important;font-size:11px!important;font-weight:normal!important;}.sp_h{=
+height:15px!important;width:2%!important}.pt_toc{padding-top:15px!important=
+;}.pb_toc{padding-bottom:15px!important}.nc_img img{width:100%;height:auto;=
+ margin-bottom:10px;}.padding{padding-left:5px; padding-right:5px;}.ncs {wi=
+dth:100%;height:auto;}.ncs2 {width:48%!important;height:auto;}.ncs3 {width:=
+68%!important;height:auto;}.ncs1 {width:29%!important;height:auto; -webkit-=
+hyphens:auto; hyphens:auto;-moz-hyphens: auto;-ms-hyphens: auto; word-break=
+:break-all; word-break:break-word; word-wrap:break-word;}.ncs_img1 {width:6=
+8%;height:auto;}.ncs_img1 img{width:100%;height:auto;}.ncs_img2 {width:48%!=
+important;height:auto;}.ncs_img2 img{width:100%;height:auto;}.img_margin im=
+g{margin-bottom:10px}.ncs_img3 {width:29%!important;height:auto;}.ncs_img3 =
+img{width:100%;height:auto;}.ncs_button img{width:100%;height:auto;}.btn im=
+g{width:100%;height:auto;}.btn_ns{max-width:100%;height:auto;}*.dns {width:=
+48%!important; height:auto;-webkit-hyphens:auto; hyphens:auto;-moz-hyphens:=
+ auto;-ms-hyphens: auto; word-break:break-all; word-break:break-word; word-=
+wrap:break-word;}.dns_content {width:auto;}.dns .btn img {width:100%!import=
+ant; height:auto}*.triple_news_scaled {width:32%!important; height:auto;-we=
+bkit-hyphens:auto; hyphens:auto;-moz-hyphens: auto;-ms-hyphens: auto; word-=
+break:break-word; -ms-word-break:break-all;  word-break:break-all; word-wra=
+p:break-word;}.space {width:2%!important;}.imp {width:48%!important; height=
+:auto; }.imp img{max-width:100%; width:auto;}.imp_scaled img{max-width:100%=
+; width:auto;}.map .img_600{width:100%;height:auto}.map .img_600{width:100%=
+;height:auto}.map .img_600{width:100%;height:auto}.map .img_600{width:100%;=
+height:auto}.map .img_600{width:100%;height:auto}.map .img_600{width:100%;h=
+eight:auto}.map .img_300{width:50%;height:auto}.map .img_300{width:50%;heig=
+ht:auto}}</style></head><body bgcolor=3D"#32739D" text=3D"#0F0D0D" link=3D"=
+#3399CC" alink=3D"#3399CC" vlink=3D"#3399CC" style=3D"background-color:#327=
+39D;color:#0F0D0D;font-family:Arial,Helvetica,sans-serif;font-style:normal;=
+font-size:13px;font-weight:normal;"><a name=3D"top" id=3D"top"></a><div sty=
+le=3D"font-size:0;display:none;color:#32739D;">Aktuelle News und Aktionen r=
+und um die GreenCard und die USA!</div><div style=3D"display: none; max-hei=
+ght: 0px; overflow: hidden;">&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&=
+nbsp;=E2=80=8C</div><table align=3D"center" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" width=3D"100%" bgcolor=3D"#32739D" style=3D"text-align:=
+center;width:100%;"><tr><td style=3D"vertical-align:top;" valign=3D"top" al=
+ign=3D"left"><div align=3D"center"><table align=3D"center" cellspacing=3D"0=
+" cellpadding=3D"0" border=3D"0" width=3D"600" bgcolor=3D"#32739D" style=3D=
+"text-align:center;width:600px;"><tr><td valign=3D"top" align=3D"left" widt=
+h=3D"600" style=3D"vertical-align:top;"><img src=3D"https://news.americandr=
+eam.de/d/d.gif?o0brxufq000000dih0000jq0000000000000oynmuyworrc6jrbu6tfovzy9=
+" alt=3D"" width=3D"1" height=3D"1" class=3D"" border=3D"0" hspace=3D"0" vs=
+pace=3D"0"><img src=3D"https://news.americandream.de/resc/1/15e8471b077/0/g=
+mail_fix.gif" alt=3D"" width=3D"600" height=3D"1" class=3D"d" border=3D"0" =
+hspace=3D"0" vspace=3D"0" align=3D"top" style=3D"min-width:600px;"><table c=
+ellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"600" bgcolor=3D"#3=
+2739D" style=3D"width:600px;"><tr><td style=3D"vertical-align:top;" valign=
+=3D"top" align=3D"left" width=3D"600"><table style=3D"width:600px;" cellspa=
+cing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"600"><tr><td class=3D"d"=
+ valign=3D"top" width=3D"600" align=3D"right" style=3D"vertical-align:top;"=
+><span style=3D"color:#FFFFFF;">E-Mail im Browser anzeigen:</span><span sty=
+le=3D"color:#FFFFFF;">&nbsp;</span><a href=3D"https://news.americandream.de=
+/d?o0brxufy000000did0000jq0000000000000oynmuyworrc6jrbu6tfnite9&amp;params=
+=3Dn9vWEg790OTZUCFPjRabTOaIGSggBsOvuUDFigsTTbiAJ7l8%2B2AqYJMjXDRJSLRvml8Gdn=
+GWmZpvt1Lc5TRLbOCDdMza8f%2FLmbav8EeRGUs%3D" style=3D"text-decoration:underl=
+ine;color:#FFFFFF;" target=3D"_blank" title=3D""><span style=3D"text-decora=
+tion:underline;color:#FFFFFF;">Hier klicken</span></a></td></tr><tr><td sty=
+le=3D"vertical-align:top;line-height:0px;" valign=3D"top" align=3D"left" wi=
+dth=3D"600"><img src=3D"https://news.americandream.de/resc/1/15e8471b077/0/=
+transparent.gif" alt=3D"" width=3D"1" height=3D"1" class=3D"d" border=3D"0"=
+ hspace=3D"0" vspace=3D"0" align=3D"top"><![if !mso]><div class=3D"m" style=
+=3D"display:none;width:0;max-height:0;overflow:hidden;"><table style=3D"dis=
+play:none;width:600px;" class=3D"m" cellspacing=3D"0" cellpadding=3D"0" bor=
+der=3D"0" width=3D"600"><tr><td height=3D"10" width=3D"600" bgcolor=3D"#FFF=
+FFF" style=3D"vertical-align:top;"></tr></table></div><![endif]></td></tr><=
+/table></td></tr></table><table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" width=3D"600" style=3D"width:600px;"><tr><td class=3D"content" valig=
+n=3D"top" align=3D"left" width=3D"600" bgcolor=3D"#FFFFFF" style=3D"vertica=
+l-align:top;"><table style=3D"width:600px;" width=3D"600" cellspacing=3D"0"=
+ cellpadding=3D"0" border=3D"0"><tr><td width=3D"600" valign=3D"top" align=
+=3D"left" bgcolor=3D"#FFFFFF" style=3D"vertical-align:top;"><table width=3D=
+"600" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" class=3D"d" style=3D=
+"width:600px;"><tr><td width=3D"600" valign=3D"top" align=3D"left" style=3D=
+"vertical-align:top;line-height:0px;"><table cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0"><tr><td valign=3D"top" align=3D"left" class=3D"img_600"=
+ style=3D"vertical-align:top;line-height:0px;"><a href=3D"https://news.amer=
+icandream.de/d?o0brxug0000000did0000jq0000000000000oynmuyworrc6jrbu6tfi7u09=
+&amp;code=3D&amp;lastname=3Dde Kunder&amp;utm_source=3Dinxmail&amp;utm_medi=
+um=3Demail&amp;utm_term=3Dno-discount&amp;utm_campaign=3Dsommer" style=3D"l=
+ine-height:0px;font-family:Arial,Helvetica,sans-serif;font-style:normal;fon=
+t-size:16px;font-weight:bold;text-decoration:underline;color:#3399CC;" targ=
+et=3D"_blank"><img src=3D"https://www.americandream.de/assets/Bilder/Newsle=
+tter/Header-Logo-blau.jpg" alt=3D"Jetzt zu The American Dream!" width=3D"60=
+0" height=3D"79" border=3D"0" class=3D"img_600"></a></td></tr></table></td>=
+</tr></table><table width=3D"600" cellspacing=3D"0" cellpadding=3D"0" borde=
+r=3D"0" class=3D"map" style=3D"width:600px;"><tr><td width=3D"600" valign=
+=3D"top" align=3D"left" style=3D"vertical-align:top;line-height:0px;"><tabl=
+e cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td valign=3D"top" a=
+lign=3D"left" class=3D"img_600" style=3D"vertical-align:top;line-height:0px=
+;"><img src=3D"https://www.americandream.de/assets/DOI-Header.png" alt=3D"B=
+est=C3=A4tigen Sie jetzt Ihre Anmeldung zu unserem Newsletter!" width=3D"60=
+0" height=3D"215" border=3D"0" class=3D"img_600"></td></tr></table></td></t=
+r></table><table width=3D"600" cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" class=3D"map" style=3D"width:600px;"><tr><td width=3D"600" valign=3D=
+"top" align=3D"left" height=3D"5" style=3D"vertical-align:top;line-height:0=
+px;"><img src=3D"https://news.americandream.de/resc/1/15e8471b077/0/transpa=
+rent.gif" alt=3D"" width=3D"1" height=3D"1" class=3D"d" border=3D"0" hspace=
+=3D"0" vspace=3D"0" align=3D"top"></td></tr></table></td></tr></table><tabl=
+e cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"600" style=3D"w=
+idth:600px;"><tr><td width=3D"15" style=3D"vertical-align:top;"><td class=
+=3D"wauto" valign=3D"top" align=3D"left" width=3D"570" style=3D"vertical-al=
+ign:top;"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"=
+570" bgcolor=3D"#FFFFFF" style=3D"width:570px;"><tr><td valign=3D"top" alig=
+n=3D"left" width=3D"570" style=3D"vertical-align:top;"><table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" width=3D"570" style=3D"width:570px;">=
+<tr><td style=3D"vertical-align:top;" class=3D"sal_content" valign=3D"top" =
+align=3D"left"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr>=
+<td style=3D"vertical-align:top;" valign=3D"top" align=3D"left"><span style=
+=3D"font-size:20px;font-weight:bold;color:#215C88;"><p style=3D"font-size:2=
+0px;color: #003777;">Bitte best=C3=A4tigen Sie Ihre Anmeldung</span><br sty=
+le=3D"font-size:20px;"><span style=3D"font-size:13px;">&nbsp;</span><br sty=
+le=3D"font-size:13px;"><span style=3D"font-family:Arial,Helvetica,sans-seri=
+f;font-style:normal;font-size:13px;font-weight:normal;color:#0F0D0D;">Liebe=
+r USA Fan,</span><br style=3D"font-size:13px;"><span style=3D"font-size:13p=
+x;">&nbsp;</span><br style=3D"font-size:13px;"><span style=3D"font-family:A=
+rial,Helvetica,sans-serif;font-style:normal;font-size:13px;font-weight:norm=
+al;color:#0F0D0D;">vielen Dank f=C3=BCr Ihr Interesse an unserem kostenlose=
+n Newsletter.</span><br style=3D"font-size:13px;"><span style=3D"font-size:=
+13px;">&nbsp;</span><br style=3D"font-size:13px;"><span style=3D"font-famil=
+y:Arial,Helvetica,sans-serif;font-style:normal;font-size:13px;font-weight:n=
+ormal;color:#0F0D0D;">Es trennt Sie nur noch ein Klick von unseren <b>aktue=
+llen USA und GreenCard News sowie tollen Aktionen und Discounts!</b> Um die=
+ Anmeldung f=C3=BCr unseren Newsletter abzuschlie=C3=9Fen, klicken Sie bitt=
+e hier:</span><br style=3D"font-size:13px;"><span style=3D"font-size:13px;"=
+>&nbsp;</span><br style=3D"font-size:13px;"><span style=3D"font-family:Aria=
+l,Helvetica,sans-serif;font-style:normal;font-size:13px;font-weight:normal;=
+color:#0F0D0D;"><a href=3D"https://news.americandream.de/d?o0brxudq000000di=
+f0000jq0000000000000oynmuyworrc6jrbu6tfj3yi9&amp;code=3D&amp;lastname=3Dde =
+Kunder&amp;utm_source=3Dinxmail&amp;utm_medium=3Demail&amp;utm_term=3Dno-di=
+scount&amp;utm_campaign=3Dsommer" style=3D"font-family:Arial,Helvetica,sans=
+-serif;font-style:normal;font-size:16px;font-weight:bold;text-decoration:un=
+derline;color:#3399CC;" target=3D"_blank"><span style=3D"font-family:Arial,=
+Helvetica,sans-serif;font-style:normal;font-size:16px;font-weight:bold;text=
+-decoration:underline;color:#3399CC;">Anmeldung best=C3=A4tigen</span></a><=
+/span><br style=3D"font-size:13px;"></td></tr><tr><td style=3D"vertical-ali=
+gn:top;line-height:0px;" valign=3D"top" align=3D"left" height=3D"5"><img sr=
+c=3D"https://news.americandream.de/resc/1/15e8471b077/0/transparent.gif" al=
+t=3D"" width=3D"1" height=3D"1" class=3D"d" border=3D"0" hspace=3D"0" vspac=
+e=3D"0" align=3D"top"></td></tr></table></td></tr></table></td></tr></table=
+></td><td width=3D"15" style=3D"vertical-align:top;"></tr></table><table st=
+yle=3D"width:600px;" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=
+=3D"600"><tr><td valign=3D"top" align=3D"left" width=3D"600" height=3D"10" =
+style=3D"vertical-align:top;line-height:0px;"><img src=3D"https://news.amer=
+icandream.de/resc/1/15e8471b077/0/transparent.gif" alt=3D"" width=3D"1" hei=
+ght=3D"1" class=3D"d" border=3D"0" hspace=3D"0" vspace=3D"0" align=3D"top">=
+</td></tr></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" w=
+idth=3D"600" bgcolor=3D"#FFFFFF" style=3D"width:600px;"><tr><td width=3D"15=
+" style=3D"vertical-align:top;"><td valign=3D"top" align=3D"left" width=3D"=
+570" class=3D"wauto" style=3D"vertical-align:top;"><a name=3D"anchor142" id=
+=3D"anchor142"></a><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" =
+width=3D"570" style=3D"width:570px;"><tr><td valign=3D"top" align=3D"left" =
+width=3D"570" bgcolor=3D"#FFFFFF" style=3D"vertical-align:top;"><table cell=
+spacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"570" style=3D"width:5=
+70px;"><tr><td valign=3D"top" align=3D"left" width=3D"570" style=3D"vertica=
+l-align:top;"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=
+=3D"570" style=3D"width:570px;"><tr><td valign=3D"top" align=3D"left" style=
+=3D"vertical-align:top;"><span style=3D"font-family:Arial,Helvetica,sans-se=
+rif;font-style:normal;font-size:13px;font-weight:normal;color:#0F0D0D;">Wir=
+ versenden unseren Newsletter dann regelm=C3=A4=C3=9Fig an Ihre angegebene =
+E-Mail-Adresse info@hdk-versand.de</span><br style=3D"font-size:13px;"><spa=
+n style=3D"font-size:13px;">&nbsp;</span><br style=3D"font-size:13px;"><spa=
+n style=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;font-si=
+ze:13px;font-weight:normal;color:#0F0D0D;">Mit dem Klick auf den oben angeg=
+ebenen Link stellen wir sicher, dass Sie sich pers=C3=B6nlich an unseren Ne=
+wsletter angemeldet haben und kein Missbrauch Ihrer E-Mail-Adresse vorliegt=
+.</span><br style=3D"font-size:13px;"><span style=3D"font-size:13px;">&nbsp=
+;</span><br style=3D"font-size:13px;"><span style=3D"font-family:Arial,Helv=
+etica,sans-serif;font-style:normal;font-size:13px;font-weight:normal;color:=
+#0F0D0D;">Sollte es sich bei der Anmeldung um ein Versehen handeln oder der=
+ Newsletter nicht in Ihrem Namen bestellt worden sein, k=C3=B6nnen Sie dies=
+e E-Mail ignorieren.</span><br style=3D"font-size:13px;"><span style=3D"fon=
+t-size:13px;">&nbsp;</span><br style=3D"font-size:13px;"><span style=3D"fon=
+t-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:13px;font-w=
+eight:normal;color:#0F0D0D;">Viele Gr=C3=BC=C3=9Fe,</span><br style=3D"font=
+-size:13px;"><span style=3D"font-size:13px;">&nbsp;</span><br style=3D"font=
+-size:13px;"><span style=3D"font-family:Arial,Helvetica,sans-serif;font-sty=
+le:normal;font-size:13px;font-weight:normal;color:#0F0D0D;">Ihr The America=
+n Dream Team</span><br style=3D"font-size:13px;"><span style=3D"font-size:1=
+3px;">&nbsp;</span><br style=3D"font-size:13px;"></td></tr></table></td></t=
+r></table></td></tr></table></td><td width=3D"15" style=3D"vertical-align:t=
+op;"></tr></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" w=
+idth=3D"600" class=3D"map" style=3D"width:600px;"><tr><td valign=3D"top" wi=
+dth=3D"600" align=3D"left" style=3D"vertical-align:top;line-height:0px;"><t=
+able cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td valign=3D"top=
+" align=3D"left" class=3D"img_600" style=3D"vertical-align:top;line-height:=
+0px;"><a href=3D"https://news.americandream.de/d?o0brxugi000000did0000jq000=
+0000000000oynmuyworrc6jrbu6tfp4v09&amp;code=3D&amp;lastname=3Dde Kunder&amp=
+;utm_source=3Dinxmail&amp;utm_medium=3Demail&amp;utm_term=3Dno-discount&amp=
+;utm_campaign=3Dsommer" style=3D"line-height:0px;font-family:Arial,Helvetic=
+a,sans-serif;font-style:normal;font-size:16px;font-weight:bold;text-decorat=
+ion:underline;color:#3399CC;" target=3D"_blank"><img src=3D"http://www.amer=
+icandream.de/assets/Bilder/Newsletter/Unterschrift-neu-2.png" alt=3D"" widt=
+h=3D"600" height=3D"77" border=3D"0" class=3D"img_600"></a></td></tr></tabl=
+e></td></tr></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0"=
+ width=3D"600" class=3D"map" style=3D"width:600px;"><tr><td valign=3D"top" =
+align=3D"left" width=3D"600" height=3D"20" style=3D"vertical-align:top;line=
+-height:0px;"><img src=3D"https://news.americandream.de/resc/1/15e8471b077/=
+0/transparent.gif" alt=3D"" width=3D"1" height=3D"1" class=3D"d" border=3D"=
+0" hspace=3D"0" vspace=3D"0" align=3D"top"></td></tr></table><table cellspa=
+cing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"600" class=3D"map" style=
+=3D"width:600px;"><tr><td valign=3D"top" width=3D"600" align=3D"left" style=
+=3D"vertical-align:top;line-height:0px;"><table cellspacing=3D"0" cellpaddi=
+ng=3D"0" border=3D"0"><tr><td valign=3D"top" align=3D"left" class=3D"img_60=
+0" style=3D"vertical-align:top;line-height:0px;"><img src=3D"http://www.ame=
+ricandream.de/assets/Bilder/Newsletter/Stern-Banner.jpg" alt=3D"" width=3D"=
+600" height=3D"10" border=3D"0" class=3D"img_600"></td></tr></table></td></=
+tr></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D=
+"600" class=3D"map" style=3D"width:600px;"><tr><td valign=3D"top" width=3D"=
+600" align=3D"left" style=3D"vertical-align:top;line-height:0px;"><table ce=
+llspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td valign=3D"top" align=
+=3D"left" class=3D"img_600" style=3D"vertical-align:top;line-height:0px;"><=
+img src=3D"http://www.americandream.de/assets/Bilder/Newsletter/red-white-b=
+anner-small.jpg" alt=3D"" width=3D"600" height=3D"21" border=3D"0" class=3D=
+"img_600"></td></tr></table></td></tr></table><table cellspacing=3D"0" cell=
+padding=3D"0" border=3D"0" width=3D"600" class=3D"map" style=3D"width:600px=
+;"><tr><td valign=3D"top" width=3D"600" align=3D"left" style=3D"vertical-al=
+ign:top;line-height:0px;"><table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0"><tr><td valign=3D"top" align=3D"left" class=3D"img_600" style=3D"ver=
+tical-align:top;line-height:0px;"><img src=3D"https://www.americandream.de/=
+assets/Bilder/Newsletter/Trennbalken-600x20-2.png" alt=3D"" width=3D"600" h=
+eight=3D"20" border=3D"0" class=3D"img_600"></td></tr></table></td></tr></t=
+able><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"600" =
+class=3D"map" style=3D"width:600px;"><tr><td valign=3D"top" width=3D"600" a=
+lign=3D"left" bgcolor=3D"#215C88" style=3D"vertical-align:top;line-height:0=
+px;"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td valign=
+=3D"top" align=3D"left" class=3D"img_300" style=3D"vertical-align:top;line-=
+height:0px;"><a href=3D"https://news.americandream.de/d?o0brxugq000000did00=
+00jq0000000000000oynmuyworrc6jrbu6tfozw09&amp;code=3D&amp;lastname=3Dde Kun=
+der&amp;utm_source=3Dinxmail&amp;utm_medium=3Demail&amp;utm_term=3Dno-disco=
+unt&amp;utm_campaign=3Dsommer" style=3D"line-height:0px;font-family:Arial,H=
+elvetica,sans-serif;font-style:normal;font-size:16px;font-weight:bold;text-=
+decoration:underline;color:#3399CC;" target=3D"_blank"><img src=3D"https://=
+www.americandream.de/assets/Bilder/Newsletter/FB+since-Badge-DE-01.jpg" alt=
+=3D"" width=3D"300" height=3D"60" border=3D"0" class=3D"fwi"></a></td><td v=
+align=3D"top" align=3D"left" class=3D"img_300" style=3D"vertical-align:top;=
+line-height:0px;"><a href=3D"https://news.americandream.de/d?o0brxugy000000=
+did0000jq0000000000000oynmuyworrc6jrbu6tfj2x09&amp;code=3D&amp;lastname=3Dd=
+e Kunder&amp;utm_source=3Dinxmail&amp;utm_medium=3Demail&amp;utm_term=3Dno-=
+discount&amp;utm_campaign=3Dsommer" style=3D"line-height:0px;font-family:Ar=
+ial,Helvetica,sans-serif;font-style:normal;font-size:16px;font-weight:bold;=
+text-decoration:underline;color:#3399CC;" target=3D"_blank"><img src=3D"htt=
+ps://www.americandream.de/assets/Bilder/Newsletter/FB+since-Badge-DE-02.jpg=
+" alt=3D"" width=3D"300" height=3D"60" border=3D"0" class=3D"fwi"></a></td>=
+</tr></table></td></tr></table></td></tr></table><table cellspacing=3D"0" c=
+ellpadding=3D"0" border=3D"0" width=3D"600" style=3D"width:600px;"><tr><td =
+valign=3D"bottom" align=3D"left" width=3D"600" bgcolor=3D"#003777" style=3D=
+"vertical-align:bottom;"><span style=3D"font-size:10px;line-height:10px;">&=
+nbsp;</span><br style=3D"font-size:10px;line-height:10px;"><table cellspaci=
+ng=3D"0" cellpadding=3D"0" border=3D"0" width=3D"600" class=3D"applefix aol=
+_links" style=3D"width:600px;"><tr><td width=3D"15" style=3D"vertical-align=
+:top;"><td style=3D"vertical-align:top;" valign=3D"top" align=3D"left"><tab=
+le cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td style=3D"vertic=
+al-align:top;" valign=3D"top" align=3D"left"><!--[if mso | ie]><table cellp=
+adding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td valign=3D"top"><![endif=
+]--><table align=3D"left" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" =
+width=3D"275" class=3D"imp" style=3D"text-align:left;width:275px;"><tr><td =
+valign=3D"top" align=3D"left" width=3D"275" style=3D"vertical-align:top;"><=
+span style=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;font=
+-size:11px;font-weight:normal;text-decoration:none;color:#FFFFFF;">The Amer=
+ican Dream -</span><br style=3D"font-size:11px;"><span style=3D"font-family=
+:Arial,Helvetica,sans-serif;font-style:normal;font-size:11px;font-weight:no=
+rmal;text-decoration:none;color:#FFFFFF;">US GreenCard Service GmbH</span><=
+br style=3D"font-size:11px;"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif;font-style:normal;font-size:11px;font-weight:normal;text-decoration=
+:none;color:#FFFFFF;">Staatlich zugelassene US Auswanderer-</span><br style=
+=3D"font-size:11px;"><span style=3D"font-family:Arial,Helvetica,sans-serif;=
+font-style:normal;font-size:11px;font-weight:normal;text-decoration:none;co=
+lor:#FFFFFF;">berater nach =C2=A71 AuswSG</span><br style=3D"font-size:11px=
+;"><span style=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;=
+font-size:11px;font-weight:normal;text-decoration:none;color:#FFFFFF;">Danc=
+kelmannstr. 9 - 14059 Berlin</span><br style=3D"font-size:11px;"><span styl=
+e=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:11p=
+x;font-weight:normal;text-decoration:none;color:#FFFFFF;">Support Hotline: =
++49(30) 511 0 511</span><br style=3D"font-size:11px;"><span style=3D"font-s=
+ize:11px;">&nbsp;</span><br style=3D"font-size:11px;"></td></tr></table><!-=
+-[if mso | ie]></td><td valign=3D"top"><![endif]--><table style=3D"text-ali=
+gn:left;width:20px;" class=3D"d" align=3D"left" cellspacing=3D"0" cellpaddi=
+ng=3D"0" border=3D"0" width=3D"20"><tr><td style=3D"vertical-align:top;" va=
+lign=3D"top" align=3D"left" width=3D"20"><span style=3D"font-family:Arial,H=
+elvetica,sans-serif;font-style:normal;font-size:11px;font-weight:normal;tex=
+t-decoration:none;color:#FFFFFF;">&nbsp;</span></td></tr></table><!--[if ms=
+o | ie]></td><td valign=3D"top"><![endif]--><table align=3D"right" cellspac=
+ing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"275" class=3D"imp" style=
+=3D"text-align:right;width:275px;"><tr><td valign=3D"top" align=3D"left" wi=
+dth=3D"275" style=3D"vertical-align:top;"><span style=3D"font-family:Arial,=
+Helvetica,sans-serif;font-style:normal;font-size:11px;font-weight:normal;te=
+xt-decoration:none;color:#FFFFFF;">Geschaftsf=C3=BChrer:</span><br style=3D=
+"font-size:11px;"><span style=3D"font-family:Arial,Helvetica,sans-serif;fon=
+t-style:normal;font-size:11px;font-weight:normal;text-decoration:none;color=
+:#FFFFFF;">Holger Zimmermann</span><br style=3D"font-size:11px;"><span styl=
+e=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:11p=
+x;font-weight:normal;text-decoration:none;color:#FFFFFF;">Marcus Sieber</sp=
+an><br style=3D"font-size:11px;"><span style=3D"font-size:11px;">&nbsp;</sp=
+an><br style=3D"font-size:11px;"><span style=3D"font-family:Arial,Helvetica=
+,sans-serif;font-style:normal;font-size:11px;font-weight:normal;text-decora=
+tion:none;color:#FFFFFF;"><a href=3D"mailto:info@americandream.de" style=3D=
+"font-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:11px;fo=
+nt-weight:normal;text-decoration:underline;color:#FFFFFF;"><span style=3D"f=
+ont-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:11px;font=
+-weight:normal;text-decoration:underline;color:#FFFFFF;">info@americandream=
+.de</span></a></span><br style=3D"font-size:11px;"><span style=3D"font-fami=
+ly:Arial,Helvetica,sans-serif;font-style:normal;font-size:11px;font-weight:=
+normal;text-decoration:none;color:#FFFFFF;"><a href=3D"https://news.america=
+ndream.de/d?o0brxudy000000did0000jq0000000000000oynmuyworrc6jrbu6tfmkti9&am=
+p;code=3D&amp;lastname=3Dde Kunder&amp;utm_source=3Dinxmail&amp;utm_medium=
+=3Demail&amp;utm_term=3Dno-discount&amp;utm_campaign=3Dsommer" style=3D"fon=
+t-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:11px;font-w=
+eight:normal;text-decoration:underline;color:#FFFFFF;" target=3D"_blank"><s=
+pan style=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;font-=
+size:11px;font-weight:normal;text-decoration:underline;color:#FFFFFF;">w<sp=
+an style=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;font-s=
+ize:11px;font-weight:normal;text-decoration:underline;color:#FFFFFF;font-si=
+ze:0;display:none">&nbsp;</span>w<span style=3D"font-family:Arial,Helvetica=
+,sans-serif;font-style:normal;font-size:11px;font-weight:normal;text-decora=
+tion:underline;color:#FFFFFF;font-size:0;display:none">&nbsp;</span>w.<span=
+ style=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;font-siz=
+e:11px;font-weight:normal;text-decoration:underline;color:#FFFFFF;font-size=
+:0;display:none">&nbsp;</span>americandream.<span style=3D"font-family:Aria=
+l,Helvetica,sans-serif;font-style:normal;font-size:11px;font-weight:normal;=
+text-decoration:underline;color:#FFFFFF;font-size:0;display:none">&nbsp;</s=
+pan>de</span></a></span><br style=3D"font-size:11px;"><span style=3D"font-s=
+ize:11px;">&nbsp;</span><br style=3D"font-size:11px;"></td></tr></table><!-=
+-[if mso | ie]></td></tr></table><![endif]--></td></tr></table></td><td wid=
+th=3D"15" style=3D"vertical-align:top;"></tr></table><table cellspacing=3D"=
+0" cellpadding=3D"0" border=3D"0" width=3D"600" class=3D"aol_links" style=
+=3D"width:600px;"><tr><td width=3D"15" style=3D"vertical-align:top;"><td va=
+lign=3D"top" style=3D"vertical-align:top;"><span style=3D"font-family:Arial=
+,Helvetica,sans-serif;font-style:normal;font-size:11px;font-weight:normal;t=
+ext-decoration:none;color:#FFFFFF;">Sie m=C3=B6chten keine Neuigkeiten mehr=
+ von uns erhalten? Beachten Sie bitte, dass eine Benachrichtigung =C3=BCber=
+ Folgeprogramme und wichtige Nachrichten etc. dann dauerhaft nicht mehr m=
+=C3=B6glich ist. Falls Sie sich dennoch abmelden wollen, klicken Sie bitte<=
+/span><span style=3D"font-family:Arial,Helvetica,sans-serif;font-style:norm=
+al;font-size:11px;font-weight:normal;text-decoration:none;color:#FFFFFF;">&=
+nbsp;</span><a href=3D"https://news.americandream.de/d?o0brxue0000000dik000=
+0jq0000000000000oynmuyworrc6jrbu6tfkyh09&amp;code=3D&amp;lastname=3Dde Kund=
+er&amp;utm_source=3Dinxmail&amp;utm_medium=3Demail&amp;utm_term=3Dno-discou=
+nt&amp;utm_campaign=3Dsommer" style=3D"font-family:Arial,Helvetica,sans-ser=
+if;font-style:normal;font-size:11px;font-weight:normal;text-decoration:unde=
+rline;color:#FFFFFF;" target=3D"_blank"><span style=3D"font-family:Arial,He=
+lvetica,sans-serif;font-style:normal;font-size:11px;font-weight:normal;text=
+-decoration:underline;color:#FFFFFF;">hier.<span style=3D"font-family:Arial=
+,Helvetica,sans-serif;font-style:normal;font-size:11px;font-weight:normal;t=
+ext-decoration:underline;color:#FFFFFF;font-size:0;display:none">&nbsp;</sp=
+an></span></a><span style=3D"font-size:11px;">&nbsp;</span><br style=3D"fon=
+t-size:11px;"><span style=3D"font-size:11px;">&nbsp;</span><br style=3D"fon=
+t-size:11px;"></td><td width=3D"15" style=3D"vertical-align:top;"></tr></ta=
+ble><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"600" s=
+tyle=3D"width:600px;"><tr><td width=3D"15" style=3D"vertical-align:top;"><t=
+d valign=3D"top" align=3D"center" bgcolor=3D"#003777" style=3D"vertical-ali=
+gn:top;"><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0"><tr><td st=
+yle=3D"vertical-align:top;" height=3D"5"></tr><tr><td valign=3D"top" align=
+=3D"center" style=3D"vertical-align:top;"><a href=3D"https://news.americand=
+ream.de/d?o0brxuei000000did0000jq0000000000000oynmuyworrc6jrbu6tfpcve9&amp;=
+code=3D&amp;lastname=3Dde Kunder&amp;utm_source=3Dinxmail&amp;utm_medium=3D=
+email&amp;utm_term=3Dno-discount&amp;utm_campaign=3Dsommer" style=3D"font-f=
+amily:Arial,Helvetica,sans-serif;font-style:normal;font-size:11px;font-weig=
+ht:normal;text-decoration:underline;color:#FFFFFF;" target=3D"_blank"><span=
+ style=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;font-siz=
+e:11px;font-weight:normal;text-decoration:underline;color:#FFFFFF;">GreenCa=
+rd Vorteile</span></a><span> &nbsp;&nbsp;<span style=3D"font-style:none;tex=
+t-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:11px;fon=
+t-weight:normal;color:#FFFFFF;">|</span>&nbsp;&nbsp; </span><a href=3D"http=
+s://news.americandream.de/d?o0brxueq000000did0000jq0000000000000oynmuyworrc=
+6jrbu6tfohwe9&amp;code=3D&amp;lastname=3Dde Kunder&amp;utm_source=3Dinxmail=
+&amp;utm_medium=3Demail&amp;utm_term=3Dno-discount&amp;utm_campaign=3Dsomme=
+r" style=3D"font-family:Arial,Helvetica,sans-serif;font-style:normal;font-s=
+ize:11px;font-weight:normal;text-decoration:underline;color:#FFFFFF;" targe=
+t=3D"_blank"><span style=3D"font-family:Arial,Helvetica,sans-serif;font-sty=
+le:normal;font-size:11px;font-weight:normal;text-decoration:underline;color=
+:#FFFFFF;">=C3=9Cber uns</span></a><span> &nbsp;&nbsp;<span style=3D"font-s=
+tyle:none;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-=
+size:11px;font-weight:normal;color:#FFFFFF;">|</span>&nbsp;&nbsp; </span><a=
+ href=3D"https://news.americandream.de/d?o0brxuey000000did0000jq00000000000=
+00oynmuyworrc6jrbu6tfjexe9&amp;code=3D&amp;lastname=3Dde Kunder&amp;utm_sou=
+rce=3Dinxmail&amp;utm_medium=3Demail&amp;utm_term=3Dno-discount&amp;utm_cam=
+paign=3Dsommer" style=3D"font-family:Arial,Helvetica,sans-serif;font-style:=
+normal;font-size:11px;font-weight:normal;text-decoration:underline;color:#F=
+FFFFF;" target=3D"_blank"><span style=3D"font-family:Arial,Helvetica,sans-s=
+erif;font-style:normal;font-size:11px;font-weight:normal;text-decoration:un=
+derline;color:#FFFFFF;">Teilnahmebedingungen</span></a><span> &nbsp;&nbsp;<=
+span style=3D"font-style:none;text-decoration:none;font-family:Arial,Helvet=
+ica,sans-serif;font-size:11px;font-weight:normal;color:#FFFFFF;">|</span>&n=
+bsp;&nbsp; </span><a href=3D"https://news.americandream.de/d?o0brxuf0000000=
+did0000jq0000000000000oynmuyworrc6jrbu6tfmnqe9&amp;code=3D&amp;lastname=3Dd=
+e Kunder&amp;utm_source=3Dinxmail&amp;utm_medium=3Demail&amp;utm_term=3Dno-=
+discount&amp;utm_campaign=3Dsommer" style=3D"font-family:Arial,Helvetica,sa=
+ns-serif;font-style:normal;font-size:11px;font-weight:normal;text-decoratio=
+n:underline;color:#FFFFFF;" target=3D"_blank"><span style=3D"font-family:Ar=
+ial,Helvetica,sans-serif;font-style:normal;font-size:11px;font-weight:norma=
+l;text-decoration:underline;color:#FFFFFF;">FAQs</span></a><span> &nbsp;&nb=
+sp;<span style=3D"font-style:none;text-decoration:none;font-family:Arial,He=
+lvetica,sans-serif;font-size:11px;font-weight:normal;color:#FFFFFF;">|</spa=
+n>&nbsp;&nbsp; </span><a href=3D"https://news.americandream.de/d?o0brxufi00=
+0000did0000jq0000000000000oynmuyworrc6jrbu6tflore9&amp;code=3D&amp;lastname=
+=3Dde Kunder&amp;utm_source=3Dinxmail&amp;utm_medium=3Demail&amp;utm_term=
+=3Dno-discount&amp;utm_campaign=3Dsommer" style=3D"font-family:Arial,Helvet=
+ica,sans-serif;font-style:normal;font-size:11px;font-weight:normal;text-dec=
+oration:underline;color:#FFFFFF;" target=3D"_blank"><span style=3D"font-fam=
+ily:Arial,Helvetica,sans-serif;font-style:normal;font-size:11px;font-weight=
+:normal;text-decoration:underline;color:#FFFFFF;">Kontakt</span></a></td></=
+tr><tr><td style=3D"vertical-align:top;" height=3D"5"></tr></table></td><td=
+ width=3D"15" style=3D"vertical-align:top;"></tr></table><table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" width=3D"600" style=3D"width:600px;">=
+<tr><td valign=3D"top" align=3D"left" width=3D"600" height=3D"15" style=3D"=
+vertical-align:top;line-height:0px;"><img src=3D"https://news.americandream=
+.de/resc/1/15e8471b077/0/transparent.gif" alt=3D"" width=3D"1" height=3D"1"=
+ class=3D"d" border=3D"0" hspace=3D"0" vspace=3D"0" align=3D"top"></td></tr=
+></table></td></tr></table></td></tr></table></div></td></tr></table></body=
+></html><!--20170913-->=
+
+------=_Part_580351_2137669858.1605209304759--

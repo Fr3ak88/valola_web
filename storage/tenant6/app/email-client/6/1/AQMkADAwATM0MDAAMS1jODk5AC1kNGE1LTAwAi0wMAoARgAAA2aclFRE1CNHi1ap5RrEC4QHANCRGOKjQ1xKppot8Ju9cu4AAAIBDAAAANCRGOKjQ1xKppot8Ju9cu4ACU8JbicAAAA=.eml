@@ -1,0 +1,2869 @@
+Received: from VI3P192MB977507.EURP192.PROD.OUTLOOK.COM
+ (2603:10a6:800:380::22) by VI0P192MB2836.EURP192.PROD.OUTLOOK.COM with HTTPS;
+ Thu, 10 Sep 2026 09:20:05 +0000
+Received: from PA7P264CA0371.FRAP264.PROD.OUTLOOK.COM (2603:10a6:102:37c::12)
+ by VI3P192MB977507.EURP192.PROD.OUTLOOK.COM (2603:10a6:800:380::22) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.382.15; Thu, 10 Sep
+ 2026 09:20:04 +0000
+Received: from MI3PEPF0000855F.eurprd05.prod.outlook.com
+ (2603:10a6:102:37c:cafe::ac) by PA7P264CA0371.outlook.office365.com
+ (2603:10a6:102:37c::12) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.21.406.9 via Frontend Transport; Thu, 10
+ Sep 2026 09:20:04 +0000
+Authentication-Results: spf=pass (sender IP is 172.82.209.188)
+ smtp.mailfrom=microsoftstore.microsoft.com; dkim=pass (signature was
+ verified) header.d=microsoftstore.microsoft.com;dmarc=pass action=none
+ header.from=microsoftstore.microsoft.com;compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of
+ microsoftstore.microsoft.com designates 172.82.209.188 as permitted sender)
+ receiver=protection.outlook.com; client-ip=172.82.209.188;
+ helo=r188.storemail.microsoft.com; pr=C
+Received: from r188.storemail.microsoft.com (172.82.209.188) by
+ MI3PEPF0000855F.mail.protection.outlook.com (10.167.240.27) with Microsoft
+ SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.21.406.5
+ via Frontend Transport; Thu, 10 Sep 2026 09:20:03 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:2E2B55B570066D370563C7CE762C7C0BB3B652997F0D03090910D792A00CD468;UpperCasedChecksum:74FAB201F31FD20B561D36D8465A96087A373B9A145A8E1F1DC8B8C1F87D34E7;SizeAsReceived:1746;Count:15
+X-KumoRef: eyJfQF8iOiJcXF8vIiwicmVjaXBpZW50IjoiaGRrLXZlcnNhbmRAb3V0bG9vay5kZSJ9
+DKIM-Signature: v=1; a=rsa-sha256; d=microsoftstore.microsoft.com; s=mscom;
+	c=relaxed/relaxed; bh=lfCtEzNjDDtkYpMbDlqTyAVIHjPguhv25U8Iq7oUmlc=;
+	h=from:to:message-id:date:subject:content-type:mime-version:
+		list-unsubscribe:list-unsubscribe-post; t=1789032003;
+	b=PUk4n0EwbGdhUdUfXaHrrXy6awqYLl0AtKaeDd16Rv8cRj/+rnHXdrMzDSSnVD8Oexsh4Z1Ka
+	HAdp3EIJ4ghivLJpLqw9QgZO2KwOXrv5oz7V6KE4gkpzZQW3JF0f3DythwcE7ZLbA0UvGhanrlg
+	/NrqubjQBDsna/VD8xkzXeSZS3NKTdoTghkLEdn7+lxCYDRK0i9qEI6cz9jD9JnLptIIBeC+OiU
+	avS9GHthQq+Zb2Ifivy+Mek8DI4NiNTstQCV/5/t+Y8zle88pGwjbtyxfdRW+AFXpmtDr1tH3dT
+	ibFyZrMYRslEuvZkiljoClCcM+QOb3sOppBg3AxIatLw==;
+Received: from r35.storemail.microsoft.com (10.1.1.62) by or2-prod1-kumo-mta-i-04a32eec54920d3bc (KumoMTA 10.246.45.121) with ESMTP id ce363e45acf811f1871802a8f77b4181 for <hdk-versand@outlook.de>; Thu, 10 Sep 2026 09:20:03 +0000
+From: "Microsoft Store" <Microsoftstore@microsoftstore.microsoft.com>
+Date: Thu, 10 Sep 2026 02:20:02 -0700
+Subject: Exklusive Angebote auf neue Surface Modelle
+To: <hdk-versand@outlook.de>
+Reply-To: "noreply" <replies@microsoft.com>
+X-mailer: nlserver, Build 7.0.0.10737
+Message-ID: <AC70000000119B92F931B1AA5BDmscom_mkt_prod91@microsoftstore.microsoft.com>
+List-Unsubscribe: https://account.microsoft.com/profile/unsubscribe?CTID=0&ECID=hdI_zG3eUS-yES-ipbDVM0MCz8Y7i6WeKD3G0bXloA0&K=e061f91a-7317-4f2b-af87-324831a6a27e&D=639244336391217135&PID=18129&TID=00000000-0000-0000-0000-000000000001&CMID=MSG-MCO-GermanydeDEConsumerMonProd91
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+X-IncomingHeaderCount: 15
+Return-Path: bounce@microsoftstore.microsoft.com
+X-MS-Exchange-Organization-ExpirationStartTime: 10 Sep 2026 09:20:04.0993
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: e94f9156-b9b8-48b6-a3cc-08df0f1cb2ab
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: MI3PEPF0000855F:EE_|VI3P192MB977507:EE_|VI0P192MB2836:EE_
+X-MS-Exchange-Organization-AuthSource: MI3PEPF0000855F.eurprd05.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 9/10/2026 8:56:54 AM
+X-MS-Office365-Filtering-Correlation-Id: e94f9156-b9b8-48b6-a3cc-08df0f1cb2ab
+X-Sender-IP: 172.82.209.188
+X-MS-Exchange-EOPDirect: true
+X-SID-PRA: MICROSOFTSTORE@MICROSOFTSTORE.MICROSOFT.COM
+X-SID-Result: PASS
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: 1
+X-Microsoft-Antispam: BCL:2;ARA:1444111002|1680799066|5139299004|68400799013|9000799056|8120399003|9400799043|10300799038|5099299006|260826003000599003|5149299006|2607281247196008|1602099012|30041999003|5090599003|1370799030|1380799030|1360799030|4302099013|440099028|3412199025|2406899039;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 10 Sep 2026 09:20:03.7668
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: e94f9156-b9b8-48b6-a3cc-08df0f1cb2ab
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: MI3PEPF0000855F.eurprd05.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: VI3P192MB977507
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.4118735
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0406.000
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;ex:0;auth:1;dest:I;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90012020)(91020020)(91040095)(9050020)(9100341)(944500132)(4810010)(4910033)(9575002)(10195002)(9320005)(120001)(1110175);
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MTtHRD0xO1NDTD0z
+X-Microsoft-Antispam-Message-Info:
+	=?utf-8?B?VS8xRU9pVUJCNXQvYzBhcVJrbTVzQ3YzYnJoRUllQ29SVkFwc0FIYzc3UjVI?=
+ =?utf-8?B?cnVzL2ZVVldYWkdpOVJSOFBKN1dDalRCbWhieUxJNEcxM1JCajRTMTlnUWZV?=
+ =?utf-8?B?TURYUllBcnFkdHV1Q3lTQ00yT3l3aFhIemY4L1VjNEZEbnJqaWxjdWJMVG10?=
+ =?utf-8?B?M0wzOFV5WmRWNzkzK0cyWXNsOHdpOHQ0V0NvZ0tMaUhOeDlndVdDOHJxQnhE?=
+ =?utf-8?B?TlBpVDlYdk5jVnhkM1lDU05yNzNRcHRlTmZEeVRXL3FMT2thMmxBRUdMRjI3?=
+ =?utf-8?B?OHFRUzNpVy92ZkNraVJGUWJvWGczcDFkdmpkY0p3OXZYS00zZFB2WFdETDF6?=
+ =?utf-8?B?KzFrdU5sUkFkWCtueWZSUGdZQlJSRUVXa3VIOFlwYlZYd2RNTHh6cWhHcmtJ?=
+ =?utf-8?B?ZllxTWRWdjg2dzNNVW1LUTl5UkdLV0hCb1VsYXlGNWZaRXFUdUpJektjVWF6?=
+ =?utf-8?B?R1hJZkluS3RVMmxSMzArYnp2MmtNRnFvZUFKZlNxWHF5Tm1vS0wxMmtCb3pT?=
+ =?utf-8?B?M2Znb1g1ZWY3ZU5ablZ4R0dXNSsrV1dzc0l5RC9BanV5YVc1MVg5UDBiQXJP?=
+ =?utf-8?B?R2Z5NytkQWh5TldMVmtHL0dWT2Zlc21FT1pNdjVEcGZTaTViR2dlaUVPdU5D?=
+ =?utf-8?B?a1diVHVPQkg2TzlCMjBwam9qNDJMWWRqVVkzVmV1NUhkVGc3aUNLWHpKeUxR?=
+ =?utf-8?B?RlJTSkppWmo4K2dwUmU3bk9YS0E5emFwdmhFaGZIYnVaMHJIdkRnSkZ6MjBU?=
+ =?utf-8?B?T2dRK3J3T0hxMVF4Y3I1VmVpenZmMU1TNTRsK0s0Tm5mQnExVXlVeFhHOURF?=
+ =?utf-8?B?bnNrOWhVanBPcHRVOUE5YzF0RzFDRXhiWVZMRDhmRWNrQmRTTUxUUzE5RW5Q?=
+ =?utf-8?B?a01mR2FraXhPdnRNcmprYlkyVmc3UHJGTy9tSlNJanNXcm5NWGgyRjc1dXJQ?=
+ =?utf-8?B?VlJna1ozOUFZeCtqVkhPeVdkS09SQ0w2U2t1QitCdnBRMlM4NVVZdVl1SFlj?=
+ =?utf-8?B?Ujg0SW0zdGJacjk3UkhUMXlUWVVkNXMwdFVkUEF4QWtIYXF6WFJHWG9ENkNF?=
+ =?utf-8?B?WDlmUjI4Tk9ZVnhpb2kxVXBhY3REWkw1OW9EWXFrLzhReXM4QmRvUGV2MlRE?=
+ =?utf-8?B?M1d1OTFYODgvSGhJcmNkZHdQZythMEVoVXBFVFZsdjJDbmZTQ1llODlqc1NK?=
+ =?utf-8?B?cHFROXdvTUM4K3cva0dqblhWZlRqV2JlR0l4M1paTklqZlpnSkVtV3h4cWxx?=
+ =?utf-8?B?eWJjdkNqR2lrN0NKWGVrQ0ZKQ3M5TWkxN25WbE9rS25URWtsMWdiZWxzSXYz?=
+ =?utf-8?B?WnpaUW5GWERtN2RpUnNhaDFtTWZUUHIyRENuY3dtV0ZHUmtFVzU2ZWFmZGwy?=
+ =?utf-8?B?V0pqNlJCR3FBQjFLYTZKTXdhNytPQ21sTCtEc3FPZzVWUENVVHA0b1ljdHVa?=
+ =?utf-8?B?OXUvU1ZkaC9uWUthNXdaRzhSSEhudzFYWVZkRGNOU0RjUnBoWGhWN0ZOMFJz?=
+ =?utf-8?B?OG5uTE1FNmVkckFoelhjOGYwWHVMdjFhc0h4ZENQVVE0b3J3YVpZQjByWXpu?=
+ =?utf-8?B?TCsvbDFFdk9ESU90dE0wYVVTbXA2NmNsQzEvWExWTHlNK2hXWWwwcnRYL2I5?=
+ =?utf-8?B?TmVYdlYyYnhGSlFqTlZBOWZzempEcTAzbXdDdjdXVHlUT2tUV3M2V2FneFNz?=
+ =?utf-8?B?eDVzMTFKM0JZbFJRVm9CZXNidFV1Rm1hL1JMbFFqbVlWZzZVQW1JT2dFSHJP?=
+ =?utf-8?B?clVHeVVITGtra0NOQnVBWEV3djc1VE1qRVRKVlNtTFcvRlRHekplc1N1Tk1y?=
+ =?utf-8?B?ZzUzMHE3Q3B4MWd6WTQ0aGFQaTlKejdUcHNFWlArTEdGWjQ2ZFBpYU1EdjBn?=
+ =?utf-8?B?WXo0MTMvbU8wOUhJVmZ4cjFINHJXQmpDNTUzdGtDRVFnVytvdDh5a1pIRmJO?=
+ =?utf-8?B?OVNqQ29WQWM1bHJPUjNvNFEzMzh5QjE2YjVITnM1Y0xNSm1aQlRoVjA5TzN2?=
+ =?utf-8?B?WFR6b1FBS0FuS1lYZXYwNE52Yk1NRkd6VmtCbkNpSDhjbGIzWTNwc2pjMndY?=
+ =?utf-8?B?UHo3NFN3ZEZWV2dwN0NsSVQ2dktYR3RrSDRDU3R4eUdYd1ZqVzVqSDc3aHd3?=
+ =?utf-8?B?UjJ6ZHFsbWxabUxpZURtc3ZXNG9UV3R0U1I3R3NOSjN4VjM3QStBeE04cjBw?=
+ =?utf-8?B?UlZVRUxvOG1FV3hWaEo3blhraDdYazBvY2cyT2FGU1FWblVaVTU0VWlhZHdU?=
+ =?utf-8?B?Nk1HSkh2c0JCYzNkQW1QYkRMbkk2ZldqMXdIVmM0b2cvZXd1SkRzMmEzSjlZ?=
+ =?utf-8?B?WklzWEpGZGs3RFNJUWRkSWdtSTBvYlJ2UmZrandBU08rZnZEWmZleWZBZzVr?=
+ =?utf-8?B?TjJ1bVRpcjB0Vzd3Y3VPSmpuWVVTcjU2aS8wYU4wMjhMbnhLcDV6T04wMWF3?=
+ =?utf-8?B?VzA2aTEySmFhTUVsRjdqRGZ1eUlDM0hQMlpjZWsrUEg0aiszcWUycU85OUZl?=
+ =?utf-8?B?b0t2ak9SZ0dSNU1ENDE0TnQ4WDFxMTJPOWVrTnY2emtMT05oK1RDRFcyM1NN?=
+ =?utf-8?B?SFVURDFKOW9nWWNOb0lQaFNGbE5GRmNFakptYzJId1FwcUIxaFMvMjQ1aUI4?=
+ =?utf-8?B?VWdDQnBHWDlHSkJuYzgxa1RDNTFjRW14QVNhS2twZ0JEL09uZ2U3NVM2aE5m?=
+ =?utf-8?B?dmI4Uk9qWHQ5WFpFS1FUemw5MXU1bndhYVlFVlNCVHdFY1BJWlVVdm5XS2hZ?=
+ =?utf-8?B?MTZBUXc2bUx1dmRWTEhQYUNHaW1seW5vSkVHaGRXWHJmaGs4S01kVUpheWZ1?=
+ =?utf-8?Q?zPJCfyhvzurPjJ1xqe1pfa1j2ATq/msNuOstXJivoP?=
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns=3D"http://www.w3.=
+org/1999/xhtml" xmlns:o=3D"urn:schemas-microsoft-com:office:office" xmlns:v=
+=3D"urn:schemas-microsoft-com:vml" dir=3D"ltr" lang=3D"de-de"><head><!--[if=
+ gte mso 9]>
+      <xml>
+         <o:OfficeDocumentSettings>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+         </o:OfficeDocumentSettings>
+      </xml>
+    <![endif]-->
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><m=
+eta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <meta name=3D"HandheldFriendly" content=3D"true">
+    <meta name=3D"x-apple-disable-message-reformatting">
+	<!-- Use page properties directly, no head.js required -->
+    <title>SE74120_FY27_BTS_Surface_devices_sale_de_DE</title>
+    <meta name=3D"content-page-ref" content=3D"QN_nz7V1lVdBvjSbbRlAFFbWhMXG=
+O4tJ5KwBiv-7O67ij4yZgDqWy9po-hoj0ByMniIHJz37EHPr7VK5uL7tolK7z2CBWEVJ_jYMiCk=
+vsV8is53ZID408LGuyPFOx5ThIeD7KUuHtPJI54QWsW8HUOKE0c9smmp4zd5FJ15EBc8">
+<link rel=3D"canonical" href=3D"/content/campaigns/microsoft-store-email/de=
+-de/sep-2026/se74120_fy27_bts_surface_devices_sale_de_de.html">
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+=09
+	<meta name=3D"format-detection" content=3D"telephone=3Dno">
+    <meta name=3D"format-detection" content=3D"date=3Dno">
+    <meta name=3D"format-detection" content=3D"address=3Dno">
+    <meta name=3D"format-detection" content=3D"email=3Dno">
+
+   =20
+
+   =20
+   =20
+   =20
+   =20
+   =20
+<link rel=3D"stylesheet" href=3D"/libs/wcm/foundation/components/page/respo=
+nsive.ACSHASHdd681ee257834c2b1fb20fb9af28568b.min.css" type=3D"text/css">
+
+
+
+   =20
+   =20
+   =20
+
+<style media=3D"all" type=3D"text/css"> @-ms-viewport{width:device-width}
+</style>
+<style type=3D"text/css">
+.xf-content-height { margin:0 !important; }
+.xf-content-height .newpar { margin: 0; height: 100% !important; }
+body,table,td,a{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;}
+table,td{border-collapse:collapse !important;}
+img{-ms-interpolation-mode:bicubic !important;border:0;height:auto;line-hei=
+ght:100%;outline:0;text-decoration:none;image-rendering:auto;}
+a img{border:none;}
+a {
+    text-decoration: none;
+}
+table,td{mso-table-lspace:0;mso-table-rspace:0;border-collapse:collapse;}
+table td{border-collapse:collapse;margin:0;padding:0;}
+table th{font-weight:400 !important;}
+table td p{margin:0;padding:0;}
+table td p a {color: #0067B8;text-decoration: underline;font-weight: normal=
+;}
+table td a{text-decoration:underline;font-weight:normal}
+.gutter,.footeraddressrtl{font-size:16px !important;}
+.x-gutter,.xboxfooterrtl {padding: 0 !important;line-height: 26px !importan=
+t;}
+.desktop-hidden,.outlook-active{display:none !important;line-height:0;}
+[class].gmailfix{display:none;display:none !important;}
+#outlook a{padding:0;}
+a[x-apple-data-detectors]{color:inherit !important;text-decoration:none !im=
+portant;font-size:inherit !important;font-family:inherit !important;font-we=
+ight:inherit !important;line-height:inherit !important;}
+table[DIR=3Drtl],table td[DIR=3Drtl],table th[DIR=3Drtl],span[DIR=3Drtl],di=
+v[DIR=3Drtl]{direction:RTL !important;unicode-bidi:embed !important;}
+</style>=20
+<style type=3D"text/css"> @media only screen and (max-width:480px){.wrapper=
+{width:100%!important;margin:0;padding:0;word-wrap:normal;}
+.gutter,.footeraddressrtl{font-size:14px !important;}
+.x-gutter, .xboxfooterrtl {font-size: 14px !important;line-height: 18px !im=
+portant;}
+.block,.desktop-hidden{width:100%!important;display:block !important;}
+.btn-block {display:block;width:auto;}
+.mobile-hidden{display:none !important;line-height:0;}
+.thold{display: table !important;width: 100% !important;}
+.thead{display: table-header-group !important;width: 100% !important;}
+.img-mobile{width:100%!important;max-width:100%!important;height:auto !impo=
+rtant;}
+.icon-mobile{height:auto !important;}
+.bg-img {height:100% !important;background-size:cover !important;}
+.icon-40{width: 40px !important;height: auto !important;}
+.header-img-mobile{width:112px !important;height:auto !important;}
+.preheader-img-mobile {width:24px !important;height:auto !important;}
+.quote-img-mobile {width:40px !important;;height: auto !important;}
+.mptb-18{padding-top:18px !important;padding-bottom:18px !important;}
+.mptb-15 {padding-top:15px !important;padding-bottom:15px !important}
+.mpr-24{padding-right:24px !important;}
+.mpl-24{padding-left:24px !important;}
+.mpl-25{padding-left:25px !important;}
+.mpl-55{padding-left:55px !important;}
+.mpr-25{padding-right:25px !important;}
+.mpr-60{padding-right:60px !important;}
+.mpt-30{padding-top:30px !important;}
+.mpt-50{padding-top:50px !important;}
+.mpb-15{padding-bottom:15px !important;}
+.mpb-30{padding-bottom:30px !important;}
+.mfs-16{font-size:16px !important;line-height:22px !important;}
+.mpr-10{padding-right:10px !important;}
+.mpl-10{padding-left:10px !important;}
+.mpb-10{padding-bottom:10px !important;}
+.mplr-0{padding-left:0 !important;padding-right:0 !important;}
+.mplr-15{padding-left:15px !important;padding-right: 15px !important;}
+.mpr-20{padding-right:20px !important;}
+.mpl-20{padding-left:20px !important;}
+.mplr-25{padding-left:25px !important;padding-right:25px !important}
+.mfs-14 {font-size:14px !important;line-height:18px !important;}
+.mpb-6 {padding-bottom: 6px !important;}
+.mpb-17 {padding-bottom: 17px !important;}
+.mpb-50 {padding-bottom:50px !important;}
+.mpb-20 {padding-bottom:20px !important;}
+.mpb-30 {padding-bottom:30px !important;}
+.mpb-35 {padding-bottom:35px !important;}
+.mptb-20 {padding-top:20px !important;padding-bottom:20px !important;}
+.mptb-25 {padding-top:25px !important;padding-bottom:25px !important;}
+.mptb-30 {padding-top:30px !important;padding-bottom:30px !important;}
+.mpt-11 {padding-top:11px !important;}
+.mw-25 {width:25px !important;}
+.mb-none {border: none !important;}
+.mpt-0 {padding-top:0 !important;}
+.thold {display: table !important;width: 100% !important;}
+.thead {display: table-header-group !important;width: 100% !important;}
+.tfoot {display: table-footer-group !important;width: 100% !important;}
+.headline-24 {font-size: 24px !important;line-height: 30px !important; lett=
+er-spacing: 0.01em !important;}
+.mpt-25 {padding-top:25px !important;}
+.headline-18 {font-size: 18px !important;line-height: 26px !important;}
+.txt-left {text-align:left !important;}
+.txt-right {text-align: right !important;}
+.mpt-25 {padding-top:25px !important;}
+.headline-18 {font-size: 18px !important;line-height: 26px !important;}
+.headline-38 {font-size: 38px !important;line-height: 48px !important;}
+.btn-block {display:block;width:auto;}
+.headline-62 {font-size: 62px !important;line-height: 68px !important;}
+.mb-none {border: none !important;}
+.mbr-none {border-right: none !important;}
+.mbl-none {border-left: none !important;}
+.mbb {border-bottom:1px solid #e6e6e6 !important;}
+.w100-per {width:100% !important;}
+.headline-100 { font-size: 100px !important; line-height: 110px !important;=
+}
+}
+a {
+    text-decoration: none;
+}
+</style>
+<!--[if mso]>
+<style type=3D"text/css">
+p { mso-hyphenate: none;}
+table {
+    border: 0;
+    border-spacing: 0;
+    border-collapse: collapse;
+	mso-margin-bottom-alt: 0;
+	mso-margin-top-alt: 0;
+	mso-table-lspace: 0pt;
+	mso-table-rspace: 0pt;
+}
+table,
+td {
+    mso-table-lspace: 0pt !important;
+    mso-table-rspace: 0pt !important;
+}
+.mso-line-ht-rule {
+  mso-line-height-rule: exactly;
+}
+.mso-fw-normal {   =20
+    font-weight: normal !important;
+}
+.outlook-hidden{
+    display:none !important;line-height:0;}
+
+.outlook-active{
+   display:block !important;}
+
+</style>
+<![endif]-->
+
+   =20
+</head>
+   =20
+<body dir=3D"ltr" style=3D"margin:0;padding:0;min-width:100%;font-family:\2=
+7Segoe UI\27,Helvetica,Arial,sans-serif; font-size:12px; color:#505050;back=
+ground-color:#E6E6E6; line-height:20px; -webkit-text-size-adjust: none; -we=
+bkit-font-smoothing:antialiased !important;">
+
+<div style=3D"display:none;font-size:1px;color:#ffffff;line-height:1px;max-=
+height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;">Surface P=
+ro und Surface Laptop jetzt mit attraktiven Preisvorteilen</div>
+<!-- gmail app scaling fix -->
+<div style=3D"display:none;font-size:1px;color:#ffffff;line-height:1px;max-=
+height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;">
+	=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp=
+; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp;=CD=8F =E2=80=8C &nbsp;=
+ =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp;=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C =
+&nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nb=
+sp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp;=
+ =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp;=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp=
+; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp;=CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp=
+; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =
+=CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=
+=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F=
+ =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =
+=E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=
+=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=
+=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C=
+ &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &n=
+bsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp; =CD=8F =E2=80=8C &nbsp=
+;
+</div>
+<div class=3D"gmailfix" style=3D"white-space:nowrap; line-height:0;">
+    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &=
+nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &=
+nbsp; &nbsp; &nbsp; &nbsp;
+</div>
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" alig=
+n=3D"center" class=3D"wrapper" style=3D"background-color: #E6E6E6" role=3D"=
+presentation">
+    <tbody>
+    <tr>
+        <td>
+            <!-- parent table start -->
+            <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"660" align=3D"center" class=3D"wrapper" style=3D"width:660px; margin-bo=
+ttom: 60px; background-color: #E6E6E6" role=3D"presentation">
+                <tr>
+                    <td>
+                        <div class=3D"root responsivegrid">
+
+
+<div class=3D"aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+   =20
+    <div class=3D"store-header aem-GridColumn aem-GridColumn--default--12">
+=09
+=09
+=09
+		<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" ro=
+le=3D"presentation" style=3D"background-color:#ffffff;">
+			<tr>
+				<td>
+				=09
+				=09
+						<table class=3D"desktop-hidden" border=3D"0" cellspacing=3D"0" cellpa=
+dding=3D"0" width=3D"100%" role=3D"presentation">
+							<tr>
+								<td style=3D"padding-top:25px; padding-bottom:25px; padding-left:25=
+px; padding-right:25px;" align=3D"right">
+								=09
+										<a target=3D"_blank" href=3D"https://emea01.safelinks.protection.=
+outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3F=
+id%3Dh119b92f93%2C1b1aa5bd%2C1b150cfb%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTI=
+wX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DHv-5ldi4dkzNbYrQcWn=
+bs8Ttll95DaIud0w3gB3IQR8&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f=
+1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053376650%7CUn=
+known%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4=
+zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DOSzl2qsqy9U9=
+OMZGJCewElIQcIhCjfARSqAtjmfTK6I%3D&amp;reserved=3D0" originalsrc=3D"https:/=
+/t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150cfb&amp;=
+e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWx=
+lX2RlX0RF&amp;s=3DHv-5ldi4dkzNbYrQcWnbs8Ttll95DaIud0w3gB3IQR8"><img src=3D"=
+https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SA1_Microsoft-L=
+ogo_StoreCRM?scl=3D1&amp;fmt=3Dpng-alpha" alt=3D"Microsoft homepage" style=
+=3D"display:block; outline:none; -ms-interpolation-mode:bicubic; border:non=
+e;" border=3D"0" class=3D"header-img-mobile" width=3D"165">
+=09
+=09
+=09
+
+										</a>
+								=09
+								=09
+								</td>
+							</tr>
+						</table>
+					=09
+				=09
+					<table class=3D"mobile-hidden" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" width=3D"100%" role=3D"presentation">
+					=09
+					=09
+							<tr>
+								<td style=3D"padding-top:35px; padding-bottom:35px;">
+									<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"1=
+00%" role=3D"presentation">
+										<tr>
+											<td style=3D"padding-left:55px">
+											=09
+													<a target=3D"_blank" href=3D"https://emea01.safelinks.protecti=
+on.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F=
+%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150cfc%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0=
+MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DE1tACoFpsj06ES5E=
+7T0YiALuwzqDDR7tDJfP9lYMTdw&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08d=
+f0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053398459%7=
+CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJX=
+aW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DB4si4h%2B=
+7JdMHGhNX2hNXS6EloY5OVw0hBsQ8Bd50ibI%3D&amp;reserved=3D0" originalsrc=3D"ht=
+tps://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150cfc=
+&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc1=
+9zYWxlX2RlX0RF&amp;s=3DE1tACoFpsj06ES5E7T0YiALuwzqDDR7tDJfP9lYMTdw"><img sr=
+c=3D"https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SA1_Micros=
+oft-Logo_StoreCRM?scl=3D1&amp;fmt=3Dpng-alpha" alt=3D"Microsoft homepage" s=
+tyle=3D"display:block; outline:none; -ms-interpolation-mode:bicubic; border=
+:none;" border=3D"0" class=3D"header-img-mobile" width=3D"165">
+=09
+=09
+=09
+</a>
+											=09
+											=09
+											</td>
+										=09
+										</tr>
+									</table>
+								</td>
+							</tr>
+					=09
+					</table>
+				</td>
+			</tr>
+		</table>
+=09
+</div>
+<div class=3D"hero aem-GridColumn aem-GridColumn--default--12">
+  =20
+  =20
+  =20
+     =20
+	<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" rol=
+e=3D"presentation" style=3D"background-color: #f3f3f3">
+		<tr>
+			<td style=3D"padding-top:0px; padding-bottom:0px;">
+				<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" =
+role=3D"presentation">
+				=09
+						<tr>
+							<td style=3D"background-color:#f3f3f3;">
+							=09
+									<a target=3D"_blank" href=3D"https://emea01.safelinks.protection.o=
+utlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fi=
+d%3Dh119b92f93%2C1b1aa5bd%2C1b150cfd%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIw=
+X0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3Dv9GQrcHmC0FgpVC-_KOH=
+LudqNV6coZgu51Z-zaH0kyA&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1=
+cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053409141%7CUnk=
+nown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4z=
+MiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DS7fJE9AhLN2r7=
+0olFkm%2B9xT5sPch6F6t0PogNZvsHxk%3D&amp;reserved=3D0" originalsrc=3D"https:=
+//t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150cfd&amp=
+;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYW=
+xlX2RlX0RF&amp;s=3Dv9GQrcHmC0FgpVC-_KOHLudqNV6coZgu51Z-zaH0kyA"><img src=3D=
+"https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SA6551_FY26_Su=
+rfaceFamily_Dune_Jade_no_bkg_660x495_2x?scl=3D1&amp;fmt=3Dpng-alpha" alt=3D=
+"Surface Ger=C3=A4te neue Generation." title=3D"Surface Ger=C3=A4te neue Ge=
+neration." style=3D"width: 100%;display:block;outline:none; -ms-interpolati=
+on-mode:bicubic; border:none;" border=3D"0" class=3D"img-mobile" width=3D"6=
+60">
+=09
+=09
+=09
+</a>
+							=09
+							=09
+							</td>
+						</tr>
+				=09
+				=09
+						<tr>
+							<td style=3D"padding-top:40px;font-size:0; line-height:0;"></td>
+						</tr>
+				=09
+					<tr>
+						<td>
+							<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100=
+%" role=3D"presentation" style=3D"background-color:;">
+								<tr>
+									<td class=3D"mw-25" style=3D"width:55px"></td>
+									<td>
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td>
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%" role=3D"presentation">
+													=09
+														 <tr>
+															<td style=3D"padding-bottom:15px;">
+																<table cellspacing=3D"0" cellpadding=3D"0" role=3D"presenta=
+tion" border=3D"0" align=3D"left">
+																	<tr>
+																		<td align=3D"left" style=3D"font-family: Segoe UI, Helvet=
+ica, Arial, sans-serif;font-weight: normal !important;font-size: 18px;line-=
+height: 26px;letter-spacing: 0.01em;color:#000000;padding:1px 15px 3px;" bg=
+color=3D"#ffb900">
+																			<p>Sparen Sie bis zu 929 =E2=82=AC</p>
+																		</td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+													=09
+													=09
+													=09
+															<tr>
+																<td align=3D"left" style=3D"color:#000000;padding-bottom:15=
+px;">
+																=09
+   =20
+
+   =20
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+	   =20
+       =20
+
+       =20
+            <p class=3D"headline-38" style=3D"color:#000000;
+         font-family:Segoe UI, Helvetica, Arial, sans-serif;font-style: nor=
+mal;font-weight:600;mso-line-height-rule:exactly; font-size:48px;line-heigh=
+t:56px;letter-spacing:-0.015em;margin:0; padding:0;" role=3D"heading" aria-=
+level=3D"1"> Die n=C3=A4chste Generation von Surface ist da </p>
+       =20
+
+       =20
+	=09
+	=09
+	 =20
+   =20
+
+																</td>
+															</tr>
+													=09
+													=09
+													=09
+															<tr>
+																<td dir=3D"ltr" align=3D"left" style=3D"font-family: Segoe =
+UI, Helvetica, Arial, sans-serif;font-style: normal;font-weight: 400;font-s=
+ize: 18px;line-height:26px;letter-spacing: 0.01em; color:#000000;">
+																	<p>Erleben Sie das neue Surface Pro und Surface Laptop mit=
+ modernem Design, beeindruckender Performance und zeitlich begrenzten Preis=
+vorteilen.</p>
+																</td>
+															</tr>
+													=09
+													</table>
+												</td>
+											</tr>
+											<tr>
+												<td align=3D"left" style=3D"padding-bottom:60px;padding-top:40p=
+x;">
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=
+=3D"presentation" width=3D"100%" class=3D"mobile-hidden" align=3D"left" dir=
+=3D"ltr">
+													=09
+														=09
+																<tr>
+																=09
+=09
+	<td align=3D"left" valign=3D"middle">
+		<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"left" di=
+r=3D"ltr" role=3D"presentation">
+			<tr>
+			=09
+				=09
+					=09
+=09
+=09
+=09
+		<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Arial, sans-=
+serif; font-weight:normal !important; font-size:18px; line-height:26px; let=
+ter-spacing: 0.01em; padding:6px 21px 8px 25px;" bgcolor=3D"#000000">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150cfe%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DLWvZq-PMdqCPr29Xs-ICA3qqrIXqrRl51g0S3QQkxdI&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053418629%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DnNqLjxGOwM0vN544yq3L2hxMNWMRRAx2eKJSl=
+KYxCNE%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.micro=
+soft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150cfe&amp;e=3Db2NpZD1BSURfZW1hX1BST=
+19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DLWvZq-P=
+MdqCPr29Xs-ICA3qqrIXqrRl51g0S3QQkxdI" title=3D"Surface Pro 12 Editionentdec=
+ken" style=3D"text-decoration:none ; color : #ffffff;"><strong style=3D"col=
+or : #ffffff; text-decoration:none;mso-ansi-font-weight:normal!important;fo=
+nt-weight:normal !important;" dir=3D"ltr">Surface Pro 12 Edition
+entdecken</strong><strong style=3D"color : #ffffff; text-decoration:none;ms=
+o-ansi-font-weight:normal;font-weight:normal !important;mso-ansi-font-size:=
+12px;font-size:12px !important;line-height:19px !important;">&nbsp;&nbsp;=
+=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+
+				=09
+				=09
+				=09
+				=09
+				=09
+						<td style=3D"width:30px">&nbsp;</td>
+				=09
+			=09
+				=09
+				=09
+				=09
+				=09
+					=09
+=09
+		<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-serif; font-wei=
+ght:normal !important; font-size:18px; line-height:26px; letter-spacing: 0.=
+01em;" align=3D"left" dir=3D"ltr" valign=3D"middle">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150cff%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DXbYoYrqAFT41fwhtM6ppWS6DK_70S_xDfx0oaY0PSWM&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053428704%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D78z9lCSyq9l%2B%2FUoeHuIxsr6RGQHtB0iRW=
+ibhSohT5AE%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.m=
+icrosoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150cff&amp;e=3Db2NpZD1BSURfZW1hX=
+1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DXbY=
+oYrqAFT41fwhtM6ppWS6DK_70S_xDfx0oaY0PSWM" title=3D"Surface Laptop 8 Edition=
+entdecken" style=3D"text-decoration:none; color:#000000;"><strong style=3D"=
+color : #000000; text-decoration:none;mso-ansi-font-weight:600;font-weight:=
+600;" dir=3D"ltr">Surface Laptop 8 Edition
+entdecken</strong><strong style=3D"color : #000000; text-decoration:none;ms=
+o-ansi-font-weight:normal;font-weight:normal !important;mso-ansi-font-size:=
+12px;font-size:12px !important;line-height:19px !important;">&nbsp;&nbsp;=
+=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+=09
+=09
+
+				=09
+				=09
+			=09
+			</tr>
+		</table>
+	</td>
+
+																</tr>
+														=09
+														=09
+													=09
+													</table>
+													<!--[if !mso]><!-->
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=
+=3D"desktop-hidden" role=3D"presentation">
+													=09
+														=09
+=09
+=09
+	=09
+			<tr>
+				<td align=3D"left" valign=3D"middle">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=3D"presen=
+tation" align=3D"left" dir=3D"ltr">
+						<tr>
+						=09
+=09
+=09
+=09
+		<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Arial, sans-=
+serif; font-weight:normal !important; font-size:18px; line-height:26px; let=
+ter-spacing: 0.01em; padding:6px 21px 8px 25px;" bgcolor=3D"#000000">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d00%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DZ99h9S6PIO_2CAsHq9g6UYPKlqw8OPMPckVEoikm9rg&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053438058%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DfM0gn6ytLJNJHcz54vbiKMAT3Mp7KS4hghg5u=
+OU378M%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.micro=
+soft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d00&amp;e=3Db2NpZD1BSURfZW1hX1BST=
+19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DZ99h9S6=
+PIO_2CAsHq9g6UYPKlqw8OPMPckVEoikm9rg" title=3D"Surface Pro 12 Editionentdec=
+ken" style=3D"text-decoration:none ; color : #ffffff;"><strong style=3D"col=
+or : #ffffff; text-decoration:none;mso-ansi-font-weight:normal!important;fo=
+nt-weight:normal !important;" dir=3D"ltr">Surface Pro 12 Edition
+entdecken</strong><strong style=3D"color : #ffffff; text-decoration:none;ms=
+o-ansi-font-weight:normal;font-weight:normal !important;mso-ansi-font-size:=
+12px;font-size:12px !important;line-height:19px !important;">&nbsp;&nbsp;=
+=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+
+						</tr>
+					</table>
+				</td>
+			</tr>
+	=09
+	=09
+	=09
+	=09
+	=09
+			<tr>
+				<td style=3D"padding-bottom:15px"></td>
+			</tr>
+	=09
+=09
+	=09
+	=09
+	=09
+			<tr>
+				<td align=3D"left" valign=3D"middle">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=3D"presen=
+tation" align=3D"left" dir=3D"ltr">
+						<tr>
+						=09
+=09
+		<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-serif; font-wei=
+ght:normal !important; font-size:18px; line-height:26px; letter-spacing: 0.=
+01em;" align=3D"left" dir=3D"ltr" valign=3D"middle">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d01%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DQv20Wehy-x2d5yfyCynovjoVUXWjnQLaKd6by5GerG0&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053447363%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3Dtfgm3jR9QmlRo8Qm69um%2B%2BNHHjzV8WEMd=
+Uf5tBAY5Qc%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.m=
+icrosoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d01&amp;e=3Db2NpZD1BSURfZW1hX=
+1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DQv2=
+0Wehy-x2d5yfyCynovjoVUXWjnQLaKd6by5GerG0" title=3D"Surface Laptop 8 Edition=
+entdecken" style=3D"text-decoration:none; color:#000000;"><strong style=3D"=
+color : #000000; text-decoration:none;mso-ansi-font-weight:600;font-weight:=
+600;" dir=3D"ltr">Surface Laptop 8 Edition
+entdecken</strong><strong style=3D"color : #000000; text-decoration:none;ms=
+o-ansi-font-weight:normal;font-weight:normal !important;mso-ansi-font-size:=
+12px;font-size:12px !important;line-height:19px !important;">&nbsp;&nbsp;=
+=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+=09
+=09
+
+						</tr>
+					</table>
+				</td>
+			</tr>
+	=09
+	=09
+	=09
+=09
+
+													=09
+													</table>
+													<!--<![endif]-->
+												</td>
+											</tr>
+										=09
+										</table>
+									</td>
+									<td class=3D"mw-25" style=3D"width:55px"></td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+				=09
+						<tr>
+							<td style=3D"padding-bottom:0px;font-size:0; line-height:0;"></td>
+						</tr>
+				=09
+				=09
+				</table>
+			</td>
+		</tr>
+	</table>
+
+     =20
+     =20
+	 =20
+  =20
+</div>
+<div class=3D"hero aem-GridColumn aem-GridColumn--default--12">
+  =20
+  =20
+  =20
+     =20
+	<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" rol=
+e=3D"presentation" style=3D"background-color: #f3f3f3">
+		<tr>
+			<td style=3D"padding-top:0px; padding-bottom:0px;">
+				<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" =
+role=3D"presentation">
+				=09
+						<tr>
+							<td style=3D"background-color:#f3f3f3;">
+							=09
+									<a target=3D"_blank" href=3D"https://emea01.safelinks.protection.o=
+utlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fi=
+d%3Dh119b92f93%2C1b1aa5bd%2C1b150d02%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIw=
+X0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DDb8DdcjMGqcvfThKukUl=
+N587oysubIRy1_fKyo5FtIU&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1=
+cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053456971%7CUnk=
+nown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4z=
+MiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DxA7nA0lYml7%2=
+FGjT3Imvc92zxPhcFt%2FNlz2KzyEqppaY%3D&amp;reserved=3D0" originalsrc=3D"http=
+s://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d02&a=
+mp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19z=
+YWxlX2RlX0RF&amp;s=3DDb8DdcjMGqcvfThKukUlN587oysubIRy1_fKyo5FtIU"><img src=
+=3D"https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SA5992_Surf=
+acePro-12inch-Platinum-Keyboard_660x370-2x?scl=3D1&amp;fmt=3Dpng-alpha" alt=
+=3D"Surface Pro 11." title=3D"Surface Pro 11." style=3D"width: 100%;display=
+:block;outline:none; -ms-interpolation-mode:bicubic; border:none;" border=
+=3D"0" class=3D"img-mobile" width=3D"660">
+=09
+=09
+=09
+</a>
+							=09
+							=09
+							</td>
+						</tr>
+				=09
+				=09
+						<tr>
+							<td style=3D"padding-top:40px;font-size:0; line-height:0;"></td>
+						</tr>
+				=09
+					<tr>
+						<td>
+							<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100=
+%" role=3D"presentation" style=3D"background-color:;">
+								<tr>
+									<td class=3D"mw-25" style=3D"width:55px"></td>
+									<td>
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td>
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%" role=3D"presentation">
+													=09
+														 <tr>
+															<td style=3D"padding-bottom:15px;">
+																<table cellspacing=3D"0" cellpadding=3D"0" role=3D"presenta=
+tion" border=3D"0" align=3D"left">
+																	<tr>
+																		<td align=3D"left" style=3D"font-family: Segoe UI, Helvet=
+ica, Arial, sans-serif;font-weight: normal !important;font-size: 18px;line-=
+height: 26px;letter-spacing: 0.01em;color:#000000;padding:1px 15px 3px;" bg=
+color=3D"#ffb900">
+																			<p>Bis zu 594 =E2=82=AC sparen</p>
+																		</td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+													=09
+													=09
+													=09
+															<tr>
+																<td align=3D"left" style=3D"color:#000000;padding-bottom:15=
+px;">
+																=09
+   =20
+
+   =20
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+	   =20
+       =20
+            <p class=3D"headline-24" style=3D"color:#000000;
+         font-family:Segoe UI, Helvetica, Arial, sans-serif;font-style: nor=
+mal;font-weight:600;mso-line-height-rule:exactly; font-size:30px;line-heigh=
+t:38px;letter-spacing:-0.015em;margin:0; padding:0;" role=3D"heading" aria-=
+level=3D"1"> Surface Pro 11: Maximale Flexibilit=C3=A4t. Starke Leistung </=
+p>
+       =20
+
+       =20
+
+       =20
+	=09
+	=09
+	 =20
+   =20
+
+																</td>
+															</tr>
+													=09
+													=09
+													=09
+															<tr>
+																<td dir=3D"ltr" align=3D"left" style=3D"font-family: Segoe =
+UI, Helvetica, Arial, sans-serif;font-style: normal;font-weight: 400;font-s=
+ize: 18px;line-height:26px;letter-spacing: 0.01em; color:#000000;">
+																	<p>Arbeiten, kreativ sein und in Verbindung bleiben =E2=80=
+=93 ganz nach Ihren Vorstellungen. Wechseln Sie nahtlos zwischen Tablet und=
+ Laptop und profitieren Sie von KI-gest=C3=BCtzter Leistung der n=C3=A4chst=
+en Generation.</p>
+																</td>
+															</tr>
+													=09
+													</table>
+												</td>
+											</tr>
+											<tr>
+												<td align=3D"left" style=3D"padding-bottom:60px;padding-top:40p=
+x;">
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=
+=3D"presentation" width=3D"100%" class=3D"mobile-hidden" align=3D"left" dir=
+=3D"ltr">
+													=09
+														=09
+																<tr>
+																=09
+=09
+	<td align=3D"left" valign=3D"middle">
+		<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"left" di=
+r=3D"ltr" role=3D"presentation">
+			<tr>
+			=09
+				=09
+					=09
+=09
+=09
+=09
+		<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Arial, sans-=
+serif; font-weight:normal !important; font-size:18px; line-height:26px; let=
+ter-spacing: 0.01em; padding:6px 21px 8px 25px;" bgcolor=3D"#000000">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d03%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DMSisJSzqLBX4pLh6ntI1Lh4ggm1aEvkc-j1HSCo0LlQ&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053466462%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3Dud16y6GfPbGsH5CqDSpwf%2FCmpo1J8nEDw6L=
+1nByXWck%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.mic=
+rosoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d03&amp;e=3Db2NpZD1BSURfZW1hX1B=
+ST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DMSisJ=
+SzqLBX4pLh6ntI1Lh4ggm1aEvkc-j1HSCo0LlQ" title=3D"Surface Pro 11 (13-Zoll) e=
+ntdecken" style=3D"text-decoration:none ; color : #ffffff;"><strong style=
+=3D"color : #ffffff; text-decoration:none;mso-ansi-font-weight:normal!impor=
+tant;font-weight:normal !important;" dir=3D"ltr">Surface Pro 11 (13-Zoll) e=
+ntdecken</strong><strong style=3D"color : #ffffff; text-decoration:none;mso=
+-ansi-font-weight:normal;font-weight:normal !important;mso-ansi-font-size:1=
+2px;font-size:12px !important;line-height:19px !important;">&nbsp;&nbsp;=E2=
+=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+
+				=09
+				=09
+				=09
+				=09
+				=09
+			=09
+			</tr>
+		</table>
+	</td>
+
+																</tr>
+														=09
+														=09
+													=09
+													</table>
+													<!--[if !mso]><!-->
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=
+=3D"desktop-hidden" role=3D"presentation">
+													=09
+														=09
+=09
+=09
+	=09
+			<tr>
+				<td align=3D"left" valign=3D"middle">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=3D"presen=
+tation" align=3D"left" dir=3D"ltr">
+						<tr>
+						=09
+=09
+=09
+=09
+		<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Arial, sans-=
+serif; font-weight:normal !important; font-size:18px; line-height:26px; let=
+ter-spacing: 0.01em; padding:6px 21px 8px 25px;" bgcolor=3D"#000000">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d04%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3Dcr9Zqq4UTFOtxBo03ThIT4f_WeozdIX16YK0jhg9nnE&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053476044%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D6lFklyGJLgl7L6JnQ%2F5Xg089qjSxtKAQz0%=
+2FxPTLjhZQ%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.m=
+icrosoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d04&amp;e=3Db2NpZD1BSURfZW1hX=
+1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3Dcr9=
+Zqq4UTFOtxBo03ThIT4f_WeozdIX16YK0jhg9nnE" title=3D"Surface Pro 11 (13-Zoll)=
+ entdecken" style=3D"text-decoration:none ; color : #ffffff;"><strong style=
+=3D"color : #ffffff; text-decoration:none;mso-ansi-font-weight:normal!impor=
+tant;font-weight:normal !important;" dir=3D"ltr">Surface Pro 11 (13-Zoll) e=
+ntdecken</strong><strong style=3D"color : #ffffff; text-decoration:none;mso=
+-ansi-font-weight:normal;font-weight:normal !important;mso-ansi-font-size:1=
+2px;font-size:12px !important;line-height:19px !important;">&nbsp;&nbsp;=E2=
+=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+
+						</tr>
+					</table>
+				</td>
+			</tr>
+	=09
+	=09
+	=09
+	=09
+	=09
+=09
+
+													=09
+													</table>
+													<!--<![endif]-->
+												</td>
+											</tr>
+										=09
+										</table>
+									</td>
+									<td class=3D"mw-25" style=3D"width:55px"></td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+				=09
+						<tr>
+							<td style=3D"padding-bottom:0px;font-size:0; line-height:0;"></td>
+						</tr>
+				=09
+				=09
+				</table>
+			</td>
+		</tr>
+	</table>
+
+     =20
+     =20
+	 =20
+  =20
+</div>
+<div class=3D"hero aem-GridColumn aem-GridColumn--default--12">
+  =20
+  =20
+  =20
+     =20
+	<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" rol=
+e=3D"presentation" style=3D"background-color: #f3f3f3">
+		<tr>
+			<td style=3D"padding-top:0px; padding-bottom:0px;">
+				<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" =
+role=3D"presentation">
+				=09
+						<tr>
+							<td style=3D"background-color:#f3f3f3;">
+							=09
+									<a target=3D"_blank" href=3D"https://emea01.safelinks.protection.o=
+utlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fi=
+d%3Dh119b92f93%2C1b1aa5bd%2C1b150d05%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIw=
+X0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DmmOgVfYeiP8ikBWjZR_E=
+kvkKYSt31gUbBsbRxxSI2MI&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1=
+cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053485317%7CUnk=
+nown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4z=
+MiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DZZbdmUN79mGFy=
+JOfRIOKOKbJvRMGcXEeMHr%2BbipaBR0%3D&amp;reserved=3D0" originalsrc=3D"https:=
+//t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d05&amp=
+;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYW=
+xlX2RlX0RF&amp;s=3DmmOgVfYeiP8ikBWjZR_EkvkKYSt31gUbBsbRxxSI2MI"><img src=3D=
+"https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SA5711_Surface=
+Laptop_Platinum_660x370_2x?scl=3D1&amp;fmt=3Dpng-alpha" alt=3D"Surface Lapt=
+op 7." title=3D"Surface Laptop 7." style=3D"width: 100%;display:block;outli=
+ne:none; -ms-interpolation-mode:bicubic; border:none;" border=3D"0" class=
+=3D"img-mobile" width=3D"660">
+=09
+=09
+=09
+</a>
+							=09
+							=09
+							</td>
+						</tr>
+				=09
+				=09
+						<tr>
+							<td style=3D"padding-top:40px;font-size:0; line-height:0;"></td>
+						</tr>
+				=09
+					<tr>
+						<td>
+							<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100=
+%" role=3D"presentation" style=3D"background-color:;">
+								<tr>
+									<td class=3D"mw-25" style=3D"width:55px"></td>
+									<td>
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td>
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%" role=3D"presentation">
+													=09
+														 <tr>
+															<td style=3D"padding-bottom:15px;">
+																<table cellspacing=3D"0" cellpadding=3D"0" role=3D"presenta=
+tion" border=3D"0" align=3D"left">
+																	<tr>
+																		<td align=3D"left" style=3D"font-family: Segoe UI, Helvet=
+ica, Arial, sans-serif;font-weight: normal !important;font-size: 18px;line-=
+height: 26px;letter-spacing: 0.01em;color:#000000;padding:1px 15px 3px;" bg=
+color=3D"#ffb900">
+																			<p>Bis zu 599 =E2=82=AC sparen</p>
+																		</td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+													=09
+													=09
+													=09
+															<tr>
+																<td align=3D"left" style=3D"color:#000000;padding-bottom:15=
+px;">
+																=09
+   =20
+
+   =20
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+	   =20
+       =20
+
+       =20
+            <p class=3D"headline-38" style=3D"color:#000000;
+         font-family:Segoe UI, Helvetica, Arial, sans-serif;font-style: nor=
+mal;font-weight:600;mso-line-height-rule:exactly; font-size:48px;line-heigh=
+t:56px;letter-spacing:-0.015em;margin:0; padding:0;" role=3D"heading" aria-=
+level=3D"1"> Surface Laptop 7 f=C3=BCr Stil und Leistung </p>
+       =20
+
+       =20
+	=09
+	=09
+	 =20
+   =20
+
+																</td>
+															</tr>
+													=09
+													=09
+													=09
+															<tr>
+																<td dir=3D"ltr" align=3D"left" style=3D"font-family: Segoe =
+UI, Helvetica, Arial, sans-serif;font-style: normal;font-weight: 400;font-s=
+ize: 18px;line-height:26px;letter-spacing: 0.01em; color:#000000;">
+																	<p>Der Surface Laptop verbindet ein schlankes Design mit s=
+tarker Performance, langer Akkulaufzeit und KI-gest=C3=BCtzten Funktionen f=
+=C3=BCr Ihren Alltag.</p>
+																</td>
+															</tr>
+													=09
+													</table>
+												</td>
+											</tr>
+											<tr>
+												<td align=3D"left" style=3D"padding-bottom:60px;padding-top:40p=
+x;">
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=
+=3D"presentation" width=3D"100%" class=3D"mobile-hidden" align=3D"left" dir=
+=3D"ltr">
+													=09
+														=09
+																<tr>
+																=09
+=09
+	<td align=3D"left" valign=3D"middle">
+		<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"left" di=
+r=3D"ltr" role=3D"presentation">
+			<tr>
+			=09
+				=09
+					=09
+=09
+=09
+=09
+		<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Arial, sans-=
+serif; font-weight:normal !important; font-size:18px; line-height:26px; let=
+ter-spacing: 0.01em; padding:6px 21px 8px 25px;" bgcolor=3D"#000000">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d06%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DQ3tYQsiaPhmwrr53VJ6NZhoHpYRxkkZ8C58KxhLNXCE&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053494850%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DTIpjps9joIDKVXcgu%2F4nVEuhg%2BYn0%2Fe=
+Nx3r2c9GcFA4%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore=
+.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d06&amp;e=3Db2NpZD1BSURfZW1=
+hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DQ=
+3tYQsiaPhmwrr53VJ6NZhoHpYRxkkZ8C58KxhLNXCE" title=3D"13,8-Zoll Modell anseh=
+en" style=3D"text-decoration:none ; color : #ffffff;"><strong style=3D"colo=
+r : #ffffff; text-decoration:none;mso-ansi-font-weight:normal!important;fon=
+t-weight:normal !important;" dir=3D"ltr">13,8-Zoll Modell ansehen</strong><=
+strong style=3D"color : #ffffff; text-decoration:none;mso-ansi-font-weight:=
+normal;font-weight:normal !important;mso-ansi-font-size:12px;font-size:12px=
+ !important;line-height:19px !important;">&nbsp;&nbsp;=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+
+				=09
+				=09
+				=09
+				=09
+				=09
+						<td style=3D"width:30px">&nbsp;</td>
+				=09
+			=09
+				=09
+				=09
+				=09
+				=09
+					=09
+=09
+		<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-serif; font-wei=
+ght:normal !important; font-size:18px; line-height:26px; letter-spacing: 0.=
+01em;" align=3D"left" dir=3D"ltr" valign=3D"middle">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d07%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DMu0ZVlbLjRpAxBIPH9gJ26gmctEyGFBuCx-d-WRDq50&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053504285%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D9siLXpyAWU1ocE29fS%2FF7KxhLzBf4FivAmm=
+trZn84eM%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.mic=
+rosoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d07&amp;e=3Db2NpZD1BSURfZW1hX1B=
+ST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DMu0ZV=
+lbLjRpAxBIPH9gJ26gmctEyGFBuCx-d-WRDq50" title=3D"15-Zoll Modell ansehen" st=
+yle=3D"text-decoration:none; color:#000000;"><strong style=3D"color : #0000=
+00; text-decoration:none;mso-ansi-font-weight:600;font-weight:600;" dir=3D"=
+ltr">15-Zoll Modell ansehen</strong><strong style=3D"color : #000000; text-=
+decoration:none;mso-ansi-font-weight:normal;font-weight:normal !important;m=
+so-ansi-font-size:12px;font-size:12px !important;line-height:19px !importan=
+t;">&nbsp;&nbsp;=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+=09
+=09
+
+				=09
+				=09
+			=09
+			</tr>
+		</table>
+	</td>
+
+																</tr>
+														=09
+														=09
+													=09
+													</table>
+													<!--[if !mso]><!-->
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=
+=3D"desktop-hidden" role=3D"presentation">
+													=09
+														=09
+=09
+=09
+	=09
+			<tr>
+				<td align=3D"left" valign=3D"middle">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=3D"presen=
+tation" align=3D"left" dir=3D"ltr">
+						<tr>
+						=09
+=09
+=09
+=09
+		<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Arial, sans-=
+serif; font-weight:normal !important; font-size:18px; line-height:26px; let=
+ter-spacing: 0.01em; padding:6px 21px 8px 25px;" bgcolor=3D"#000000">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d08%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DG-e52c3UXSICjDh8J52dB7fd7akUmXHh_1tS2Graov0&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053513802%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3Dpcpui6ImhKwsV0UV5MKR9uSlPMJ3W3I9mdjEl=
+4W4LfE%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.micro=
+soft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d08&amp;e=3Db2NpZD1BSURfZW1hX1BST=
+19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DG-e52c3=
+UXSICjDh8J52dB7fd7akUmXHh_1tS2Graov0" title=3D"13,8-Zoll Modell ansehen" st=
+yle=3D"text-decoration:none ; color : #ffffff;"><strong style=3D"color : #f=
+fffff; text-decoration:none;mso-ansi-font-weight:normal!important;font-weig=
+ht:normal !important;" dir=3D"ltr">13,8-Zoll Modell ansehen</strong><strong=
+ style=3D"color : #ffffff; text-decoration:none;mso-ansi-font-weight:normal=
+;font-weight:normal !important;mso-ansi-font-size:12px;font-size:12px !impo=
+rtant;line-height:19px !important;">&nbsp;&nbsp;=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+
+						</tr>
+					</table>
+				</td>
+			</tr>
+	=09
+	=09
+	=09
+	=09
+	=09
+			<tr>
+				<td style=3D"padding-bottom:15px"></td>
+			</tr>
+	=09
+=09
+	=09
+	=09
+	=09
+			<tr>
+				<td align=3D"left" valign=3D"middle">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=3D"presen=
+tation" align=3D"left" dir=3D"ltr">
+						<tr>
+						=09
+=09
+		<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-serif; font-wei=
+ght:normal !important; font-size:18px; line-height:26px; letter-spacing: 0.=
+01em;" align=3D"left" dir=3D"ltr" valign=3D"middle">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d09%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DKICBkw1xX77K1ddzOuMV9N7x0b8re0QHurrJp9byifU&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053523450%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D5mjxj59SpD3QpddvWsyuQLlOTBc1qAjeqPnjU=
+LEmZQY%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.micro=
+soft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d09&amp;e=3Db2NpZD1BSURfZW1hX1BST=
+19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DKICBkw1=
+xX77K1ddzOuMV9N7x0b8re0QHurrJp9byifU" title=3D"15-Zoll Modell ansehen" styl=
+e=3D"text-decoration:none; color:#000000;"><strong style=3D"color : #000000=
+; text-decoration:none;mso-ansi-font-weight:600;font-weight:600;" dir=3D"lt=
+r">15-Zoll Modell ansehen</strong><strong style=3D"color : #000000; text-de=
+coration:none;mso-ansi-font-weight:normal;font-weight:normal !important;mso=
+-ansi-font-size:12px;font-size:12px !important;line-height:19px !important;=
+">&nbsp;&nbsp;=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+=09
+=09
+
+						</tr>
+					</table>
+				</td>
+			</tr>
+	=09
+	=09
+	=09
+=09
+
+													=09
+													</table>
+													<!--<![endif]-->
+												</td>
+											</tr>
+										=09
+										</table>
+									</td>
+									<td class=3D"mw-25" style=3D"width:55px"></td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+				=09
+						<tr>
+							<td style=3D"padding-bottom:0px;font-size:0; line-height:0;"></td>
+						</tr>
+				=09
+				=09
+				</table>
+			</td>
+		</tr>
+	</table>
+
+     =20
+     =20
+	 =20
+  =20
+</div>
+<div class=3D"hero aem-GridColumn aem-GridColumn--default--12">
+  =20
+  =20
+  =20
+     =20
+	<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" rol=
+e=3D"presentation" style=3D"background-color: #f3f3f3">
+		<tr>
+			<td style=3D"padding-top:0px; padding-bottom:0px;">
+				<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" =
+role=3D"presentation">
+				=09
+						<tr>
+							<td style=3D"background-color:#f3f3f3;">
+							=09
+									<a target=3D"_blank" href=3D"https://emea01.safelinks.protection.o=
+utlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fi=
+d%3Dh119b92f93%2C1b1aa5bd%2C1b150d0a%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIw=
+X0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DS5gwN-jPac6DSi-q_PFu=
+j3OIylVsLHidlaEK8VWoEUM&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1=
+cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053533969%7CUnk=
+nown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4z=
+MiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DyKi1Jz0o%2F3O=
+qEdKStm0x%2Bd6jrtcJZVroelVBD0LR3Uk%3D&amp;reserved=3D0" originalsrc=3D"http=
+s://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d0a&a=
+mp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19z=
+YWxlX2RlX0RF&amp;s=3DS5gwN-jPac6DSi-q_PFuj3OIylVsLHidlaEK8VWoEUM"><img src=
+=3D"https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SA5993_VSB_=
+SurfaceLaptop-SurfacePro-Platinum_660x370-2x?scl=3D1&amp;fmt=3Dpng-alpha" a=
+lt=3D"Surface Pro 12-Zoll und Surface Laptop 13-Zoll." title=3D"Surface Pro=
+ 12-Zoll und Surface Laptop 13-Zoll." style=3D"width: 100%;display:block;ou=
+tline:none; -ms-interpolation-mode:bicubic; border:none;" border=3D"0" clas=
+s=3D"img-mobile" width=3D"660">
+=09
+=09
+=09
+</a>
+							=09
+							=09
+							</td>
+						</tr>
+				=09
+				=09
+						<tr>
+							<td style=3D"padding-top:40px;font-size:0; line-height:0;"></td>
+						</tr>
+				=09
+					<tr>
+						<td>
+							<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100=
+%" role=3D"presentation" style=3D"background-color:;">
+								<tr>
+									<td class=3D"mw-25" style=3D"width:55px"></td>
+									<td>
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td>
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%" role=3D"presentation">
+													=09
+														 <tr>
+															<td style=3D"padding-bottom:15px;">
+																<table cellspacing=3D"0" cellpadding=3D"0" role=3D"presenta=
+tion" border=3D"0" align=3D"left">
+																	<tr>
+																		<td align=3D"left" style=3D"font-family: Segoe UI, Helvet=
+ica, Arial, sans-serif;font-weight: normal !important;font-size: 18px;line-=
+height: 26px;letter-spacing: 0.01em;color:#000000;padding:1px 15px 3px;" bg=
+color=3D"#ffb900">
+																			<p>Bis zu 109 =E2=82=AC sparen</p>
+																		</td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+													=09
+													=09
+													=09
+															<tr>
+																<td align=3D"left" style=3D"color:#000000;padding-bottom:15=
+px;">
+																=09
+   =20
+
+   =20
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+
+       =20
+	   =20
+       =20
+
+       =20
+            <p class=3D"headline-38" style=3D"color:#000000;
+         font-family:Segoe UI, Helvetica, Arial, sans-serif;font-style: nor=
+mal;font-weight:600;mso-line-height-rule:exactly; font-size:48px;line-heigh=
+t:56px;letter-spacing:-0.015em;margin:0; padding:0;" role=3D"heading" aria-=
+level=3D"1"> Kompakt in der Gr=C3=B6=C3=9Fe. Premium im Design. </p>
+       =20
+
+       =20
+	=09
+	=09
+	 =20
+   =20
+
+																</td>
+															</tr>
+													=09
+													=09
+													=09
+															<tr>
+																<td dir=3D"ltr" align=3D"left" style=3D"font-family: Segoe =
+UI, Helvetica, Arial, sans-serif;font-style: normal;font-weight: 400;font-s=
+ize: 18px;line-height:26px;letter-spacing: 0.01em; color:#000000;">
+																	<p>Das Surface Pro 12-Zoll und der Surface Laptop 13-Zoll =
+bieten modernes Design, starke Performance und KI-gest=C3=BCtzte Funktionen=
+ in einem besonders kompakten Format.</p>
+																</td>
+															</tr>
+													=09
+													</table>
+												</td>
+											</tr>
+											<tr>
+												<td align=3D"left" style=3D"padding-bottom:60px;padding-top:40p=
+x;">
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=
+=3D"presentation" width=3D"100%" class=3D"mobile-hidden" align=3D"left" dir=
+=3D"ltr">
+													=09
+														=09
+																<tr>
+																=09
+=09
+	<td align=3D"left" valign=3D"middle">
+		<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"left" di=
+r=3D"ltr" role=3D"presentation">
+			<tr>
+			=09
+				=09
+					=09
+=09
+=09
+=09
+		<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Arial, sans-=
+serif; font-weight:normal !important; font-size:18px; line-height:26px; let=
+ter-spacing: 0.01em; padding:6px 21px 8px 25px;" bgcolor=3D"#000000">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d0b%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DoidGBTMndjhjH6A0JukpqEJBHFeHVXkiYhtRE0upBMI&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053544508%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DoLqn1q8HpW9t%2FbOEqHkGTSqv%2F%2BaNmD%=
+2BPhzMVBaDGtQY%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftsto=
+re.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d0b&amp;e=3Db2NpZD1BSURfZ=
+W1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=
+=3DoidGBTMndjhjH6A0JukpqEJBHFeHVXkiYhtRE0upBMI" title=3D"Zum Surface Pro 12=
+-Zoll" style=3D"text-decoration:none ; color : #ffffff;"><strong style=3D"c=
+olor : #ffffff; text-decoration:none;mso-ansi-font-weight:normal!important;=
+font-weight:normal !important;" dir=3D"ltr">Zum Surface Pro 12-Zoll</strong=
+><strong style=3D"color : #ffffff; text-decoration:none;mso-ansi-font-weigh=
+t:normal;font-weight:normal !important;mso-ansi-font-size:12px;font-size:12=
+px !important;line-height:19px !important;">&nbsp;&nbsp;=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+
+				=09
+				=09
+				=09
+				=09
+				=09
+						<td style=3D"width:30px">&nbsp;</td>
+				=09
+			=09
+				=09
+				=09
+				=09
+				=09
+					=09
+=09
+		<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-serif; font-wei=
+ght:normal !important; font-size:18px; line-height:26px; letter-spacing: 0.=
+01em;" align=3D"left" dir=3D"ltr" valign=3D"middle">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d0c%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DVaTeEqI_EdkT3UpUVZasm6W2L1xrdV5ByXvqUjI9MGo&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053554675%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DMqBY7moMnRZAoeiaNgk%2FJhKkTDksjEw3Uqj=
+ar%2BNcNz8%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.m=
+icrosoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d0c&amp;e=3Db2NpZD1BSURfZW1hX=
+1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DVaT=
+eEqI_EdkT3UpUVZasm6W2L1xrdV5ByXvqUjI9MGo" title=3D"Zum Surface Laptop 13-Zo=
+ll" style=3D"text-decoration:none; color:#000000;"><strong style=3D"color :=
+ #000000; text-decoration:none;mso-ansi-font-weight:600;font-weight:600;" d=
+ir=3D"ltr">Zum Surface Laptop 13-Zoll</strong><strong style=3D"color : #000=
+000; text-decoration:none;mso-ansi-font-weight:normal;font-weight:normal !i=
+mportant;mso-ansi-font-size:12px;font-size:12px !important;line-height:19px=
+ !important;">&nbsp;&nbsp;=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+=09
+=09
+
+				=09
+				=09
+			=09
+			</tr>
+		</table>
+	</td>
+
+																</tr>
+														=09
+														=09
+													=09
+													</table>
+													<!--[if !mso]><!-->
+													<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=
+=3D"desktop-hidden" role=3D"presentation">
+													=09
+														=09
+=09
+=09
+	=09
+			<tr>
+				<td align=3D"left" valign=3D"middle">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=3D"presen=
+tation" align=3D"left" dir=3D"ltr">
+						<tr>
+						=09
+=09
+=09
+=09
+		<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Arial, sans-=
+serif; font-weight:normal !important; font-size:18px; line-height:26px; let=
+ter-spacing: 0.01em; padding:6px 21px 8px 25px;" bgcolor=3D"#000000">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d0d%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DQzyXXPToU4fgrVqY02Vf8bkb2x_2oA9Ro1eoeNvo51I&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053564396%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DgBjnLIyuazJTot0UIJ%2FINx8q7PtyYajyMay=
+X7DTasls%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.mic=
+rosoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d0d&amp;e=3Db2NpZD1BSURfZW1hX1B=
+ST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DQzyXX=
+PToU4fgrVqY02Vf8bkb2x_2oA9Ro1eoeNvo51I" title=3D"Zum Surface Pro 12-Zoll" s=
+tyle=3D"text-decoration:none ; color : #ffffff;"><strong style=3D"color : #=
+ffffff; text-decoration:none;mso-ansi-font-weight:normal!important;font-wei=
+ght:normal !important;" dir=3D"ltr">Zum Surface Pro 12-Zoll</strong><strong=
+ style=3D"color : #ffffff; text-decoration:none;mso-ansi-font-weight:normal=
+;font-weight:normal !important;mso-ansi-font-size:12px;font-size:12px !impo=
+rtant;line-height:19px !important;">&nbsp;&nbsp;=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+
+						</tr>
+					</table>
+				</td>
+			</tr>
+	=09
+	=09
+	=09
+	=09
+	=09
+			<tr>
+				<td style=3D"padding-bottom:15px"></td>
+			</tr>
+	=09
+=09
+	=09
+	=09
+	=09
+			<tr>
+				<td align=3D"left" valign=3D"middle">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=3D"presen=
+tation" align=3D"left" dir=3D"ltr">
+						<tr>
+						=09
+=09
+		<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-serif; font-wei=
+ght:normal !important; font-size:18px; line-height:26px; letter-spacing: 0.=
+01em;" align=3D"left" dir=3D"ltr" valign=3D"middle">
+			<a href=3D"https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%=
+3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5b=
+d%2C1b150d0e%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2Vf=
+ZGV2aWNlc19zYWxlX2RlX0RF%26s%3DxmPtKwtlQWjSdLVSnSmX9yN3Ce7bso57keOF10jgA_o&=
+amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C639246288053574258%7CUnknown%7CTWFpbGZsb3d8eyJFb=
+XB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldU=
+IjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DVmQTMsMe6buJtwu3HGNO1ILgZezzH4j6rIsaZ=
+sLu%2BzE%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoftstore.mic=
+rosoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d0e&amp;e=3Db2NpZD1BSURfZW1hX1B=
+ST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3DxmPtK=
+wtlQWjSdLVSnSmX9yN3Ce7bso57keOF10jgA_o" title=3D"Zum Surface Laptop 13-Zoll=
+" style=3D"text-decoration:none; color:#000000;"><strong style=3D"color : #=
+000000; text-decoration:none;mso-ansi-font-weight:600;font-weight:600;" dir=
+=3D"ltr">Zum Surface Laptop 13-Zoll</strong><strong style=3D"color : #00000=
+0; text-decoration:none;mso-ansi-font-weight:normal;font-weight:normal !imp=
+ortant;mso-ansi-font-size:12px;font-size:12px !important;line-height:19px !=
+important;">&nbsp;&nbsp;=E2=9D=AF</strong>
+			</a>
+		</td>
+=09
+=09
+=09
+=09
+
+						</tr>
+					</table>
+				</td>
+			</tr>
+	=09
+	=09
+	=09
+=09
+
+													=09
+													</table>
+													<!--<![endif]-->
+												</td>
+											</tr>
+										=09
+										</table>
+									</td>
+									<td class=3D"mw-25" style=3D"width:55px"></td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+				=09
+						<tr>
+							<td style=3D"padding-bottom:0px;font-size:0; line-height:0;"></td>
+						</tr>
+				=09
+				=09
+				</table>
+			</td>
+		</tr>
+	</table>
+
+     =20
+     =20
+	 =20
+  =20
+</div>
+<div class=3D"experiencefragment aem-GridColumn aem-GridColumn--default--12=
+">
+ =20
+   =20
+    <div class=3D"xfpage page basicpage">
+
+   =20
+<link rel=3D"stylesheet" href=3D"/libs/cq/experience-fragments/components/x=
+fpage/content.ACSHASH5797e8e7d68b9d8bf73ee762c36c2426.min.css" type=3D"text=
+/css">
+
+
+
+<div class=3D"xf-content-height">
+    <div class=3D"root responsivegrid">
+
+
+<div class=3D"aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+   =20
+    <div class=3D"store-navigation aem-GridColumn aem-GridColumn--default--=
+12">
+   =20
+=09
+       =20
+=09
+=09
+=09
+		<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" ro=
+le=3D"presentation" style=3D"background-color:#F4F3F5;">
+			<tr>
+				<td class=3D"mplr-25" style=3D"padding-top:20px;padding-bottom:5px;">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%"=
+ role=3D"presentation">
+					=09
+						=09
+								<tr>
+									<td class=3D"mobile-hidden" style=3D"padding-left: 30px;"></td>
+									<td class=3D"block" align=3D"left" valign=3D"top" width=3D"50%" st=
+yle=3D"padding-bottom:10px;">
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Ar=
+ial, sans-serif;font-weight:400;font-size:18px;line-height:26px; letter-spa=
+cing: 0.01em; padding:12px 15px 14px 25px;" bgcolor=3D"#ffffff">
+												=09
+														<a href=3D"https://emea01.safelinks.protection.outlook.com/?u=
+rl=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f9=
+3%2C1b1aa5bd%2C1b150d0f%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX=
+1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DZtEaLohGx0GD0UDf3n382lrgP8E59nHO3=
+U75OZnvlMk&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9=
+e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053583739%7CUnknown%7CTWFpbG=
+Zsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiT=
+WFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DrwQlW5D6zVaTE08bh4IRgKfuC7=
+0WbwGjVVozbc84hog%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoft=
+store.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d0f&amp;e=3Db2NpZD1BSU=
+RfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;=
+s=3DZtEaLohGx0GD0UDf3n382lrgP8E59nHO3U75OZnvlMk" title=3D"Surface" style=3D=
+"color:#2F2F2F;text-decoration:none;"><strong style=3D"color:#2F2F2F;font-w=
+eight:normal !important;" dir=3D"ltr">Surface</strong><strong style=3D"colo=
+r:#2F2F2F;font-weight:normal;vertical-align:baseline;text-decoration:none;m=
+so-ansi-font-weight:normal;mso-ansi-font-size:12px;font-size:12px !importan=
+t;line-height:19px !important;" dir=3D"ltr">&nbsp;&nbsp;=E2=9D=AF</strong>
+														</a>
+												=09
+												=09
+												</td>
+											</tr>
+										</table>
+									</td>
+									<td class=3D"mobile-hidden" style=3D"padding-right: 10px;"></td>
+									<td class=3D"block" align=3D"left" valign=3D"top" width=3D"50%" st=
+yle=3D"padding-bottom:10px;">
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Ar=
+ial, sans-serif;font-weight:400;font-size:18px;line-height:26px; letter-spa=
+cing: 0.01em; padding:12px 15px 14px 25px;" bgcolor=3D"#ffffff">
+												=09
+														<a href=3D"https://emea01.safelinks.protection.outlook.com/?u=
+rl=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f9=
+3%2C1b1aa5bd%2C1b150d10%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX=
+1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3Dcg2uQ3l9dwtrHw22lIT4LEkvqcnPPAnPm=
+K9xL7FKwGc&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9=
+e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053593410%7CUnknown%7CTWFpbG=
+Zsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiT=
+WFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D25Xl1wQTHJm1sV91utTpZ58cyL=
+TVaNNdNz6OokFJCcQ%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoft=
+store.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d10&amp;e=3Db2NpZD1BSU=
+RfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;=
+s=3Dcg2uQ3l9dwtrHw22lIT4LEkvqcnPPAnPmK9xL7FKwGc" title=3D"XBOX" style=3D"co=
+lor:#2F2F2F;text-decoration:none;"><strong style=3D"color:#2F2F2F;font-weig=
+ht:normal !important;" dir=3D"ltr">XBOX</strong><strong style=3D"color:#2F2=
+F2F;font-weight:normal; text-decoration:none;mso-ansi-font-weight:normal;ms=
+o-ansi-font-size:12px;font-size:12px !important;line-height:19px !important=
+;" dir=3D"ltr">&nbsp;&nbsp;=E2=9D=AF</strong>
+														</a>
+												=09
+												=09
+												</td>
+											</tr>
+										</table>
+									</td>
+									<td class=3D"mobile-hidden" style=3D"padding-right: 30px;"></td>
+								</tr>
+						=09
+						=09
+					=09
+						=09
+						=09
+					=09
+						=09
+								<tr>
+									<td class=3D"mobile-hidden" style=3D"padding-left: 30px;"></td>
+									<td class=3D"block" align=3D"left" valign=3D"top" width=3D"50%" st=
+yle=3D"padding-bottom:10px;">
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Ar=
+ial, sans-serif;font-weight:400;font-size:18px;line-height:26px; letter-spa=
+cing: 0.01em; padding:12px 15px 14px 25px;" bgcolor=3D"#ffffff">
+												=09
+														<a href=3D"https://emea01.safelinks.protection.outlook.com/?u=
+rl=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f9=
+3%2C1b1aa5bd%2C1b150d11%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX=
+1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DIWuMrXEjkUduc9YBRQTGNuoP6OYmZ64sL=
+7rnHRDWOP8&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9=
+e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053602868%7CUnknown%7CTWFpbG=
+Zsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiT=
+WFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DrPCDnftyFVw7tFKFbjOK6fVYB5=
+jwvX9GwK5IprlL0Os%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoft=
+store.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d11&amp;e=3Db2NpZD1BSU=
+RfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;=
+s=3DIWuMrXEjkUduc9YBRQTGNuoP6OYmZ64sL7rnHRDWOP8" title=3D"Microsoft 365" st=
+yle=3D"color:#2F2F2F;text-decoration:none;"><strong style=3D"color:#2F2F2F;=
+font-weight:normal !important;" dir=3D"ltr">Microsoft 365</strong><strong s=
+tyle=3D"color:#2F2F2F;font-weight:normal;vertical-align:baseline;text-decor=
+ation:none;mso-ansi-font-weight:normal;mso-ansi-font-size:12px;font-size:12=
+px !important;line-height:19px !important;" dir=3D"ltr">&nbsp;&nbsp;=E2=9D=
+=AF</strong>
+														</a>
+												=09
+												=09
+												</td>
+											</tr>
+										</table>
+									</td>
+									<td class=3D"mobile-hidden" style=3D"padding-right: 10px;"></td>
+									<td class=3D"block" align=3D"left" valign=3D"top" width=3D"50%" st=
+yle=3D"padding-bottom:10px;">
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Ar=
+ial, sans-serif;font-weight:400;font-size:18px;line-height:26px; letter-spa=
+cing: 0.01em; padding:12px 15px 14px 25px;" bgcolor=3D"#ffffff">
+												=09
+														<a href=3D"https://emea01.safelinks.protection.outlook.com/?u=
+rl=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f9=
+3%2C1b1aa5bd%2C1b150d12%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX=
+1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DB3nGqN-rb3JKZG7wy_AwhSTZtfCkh9Cd5=
+liMj6H3tNQ&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9=
+e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053612382%7CUnknown%7CTWFpbG=
+Zsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiT=
+WFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3Dd0qLfzhX%2B6lyQYIwlo5jvQXP=
+zpvZWUvplzGUiARUoPc%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microso=
+ftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d12&amp;e=3Db2NpZD1B=
+SURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&am=
+p;s=3DB3nGqN-rb3JKZG7wy_AwhSTZtfCkh9Cd5liMj6H3tNQ" title=3D"Apps" style=3D"=
+color:#2F2F2F;text-decoration:none;"><strong style=3D"color:#2F2F2F;font-we=
+ight:normal !important;" dir=3D"ltr">Apps</strong><strong style=3D"color:#2=
+F2F2F;font-weight:normal; text-decoration:none;mso-ansi-font-weight:normal;=
+mso-ansi-font-size:12px;font-size:12px !important;line-height:19px !importa=
+nt;" dir=3D"ltr">&nbsp;&nbsp;=E2=9D=AF</strong>
+														</a>
+												=09
+												=09
+												</td>
+											</tr>
+										</table>
+									</td>
+									<td class=3D"mobile-hidden" style=3D"padding-right: 30px;"></td>
+								</tr>
+						=09
+						=09
+					=09
+						=09
+						=09
+					=09
+						=09
+						=09
+								<tr>
+									<td class=3D"mobile-hidden" style=3D"padding-left: 30px;"></td>
+									<td class=3D"block mpb-10" align=3D"left" valign=3D"top" width=3D"=
+50%">
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Ar=
+ial, sans-serif;font-weight:400;font-size:18px;line-height:26px; letter-spa=
+cing: 0.01em; padding:12px 25px 14px 25px;" bgcolor=3D"#ffffff">
+												=09
+														<a href=3D"https://emea01.safelinks.protection.outlook.com/?u=
+rl=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f9=
+3%2C1b1aa5bd%2C1b150d13%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX=
+1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DoSSGNZ57ZHPQxzscgMrEjnVPWVMJ3Yhol=
+r0mx5fmuH0&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9=
+e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053621611%7CUnknown%7CTWFpbG=
+Zsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiT=
+WFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DTbPPKhUNwvFo2IZ0ppZNZWknH9=
+iLdtT7wTqSBGOOPGA%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoft=
+store.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d13&amp;e=3Db2NpZD1BSU=
+RfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;=
+s=3DoSSGNZ57ZHPQxzscgMrEjnVPWVMJ3Yholr0mx5fmuH0" title=3D"Digitale spiele" =
+style=3D"color:#2F2F2F;text-decoration:none;"><strong style=3D"color:#2F2F2=
+F;font-weight:normal !important;" dir=3D"ltr">Digitale spiele</strong><stro=
+ng style=3D"color:#2F2F2F;font-weight:normal; text-decoration:none;mso-ansi=
+-font-weight:normal;mso-ansi-font-size:12px;font-size:12px !important;line-=
+height:19px !important;" dir=3D"ltr">&nbsp;&nbsp;=E2=9D=AF</strong>
+														</a>
+												=09
+												=09
+												</td>
+											</tr>
+										</table>
+									</td>
+									<td class=3D"mobile-hidden" style=3D"padding-right: 10px;"></td>
+									<td class=3D"block" align=3D"left" valign=3D"top" width=3D"50%">
+										<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"=
+100%" role=3D"presentation">
+											<tr>
+												<td align=3D"left" style=3D"font-family:Segoe UI, Helvetica, Ar=
+ial, sans-serif;font-weight:400;font-size:18px;line-height:26px; letter-spa=
+cing: 0.01em; padding:12px 15px 14px 25px;" bgcolor=3D"#ffffff">
+												=09
+														<a href=3D"https://emea01.safelinks.protection.outlook.com/?u=
+rl=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92f9=
+3%2C1b1aa5bd%2C1b150d14%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX=
+1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DmZ3yrwcAqgHfO9TC6eF0GTY0dPkwwUhjR=
+hFf95x6Frw&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84df9=
+e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053631074%7CUnknown%7CTWFpbG=
+Zsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiT=
+WFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DiRtLGSF7X6BlfTzeg4fAnKZteW=
+wZ0gZdCod0pQG5urU%3D&amp;reserved=3D0" originalsrc=3D"https://t91.microsoft=
+store.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d14&amp;e=3Db2NpZD1BSU=
+RfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;=
+s=3DmZ3yrwcAqgHfO9TC6eF0GTY0dPkwwUhjRhFf95x6Frw" title=3D"Gesch=C3=A4ftskun=
+den" style=3D"color:#2F2F2F;text-decoration:none;"><strong style=3D"color:#=
+2F2F2F;font-weight:normal !important;" dir=3D"ltr">Gesch=C3=A4ftskunden</st=
+rong><strong style=3D"color:#2F2F2F;font-weight:normal; text-decoration:non=
+e;mso-ansi-font-weight:normal;mso-ansi-font-size:12px;font-size:12px !impor=
+tant;line-height:19px !important;" dir=3D"ltr">&nbsp;&nbsp;=E2=9D=AF</stron=
+g>
+														</a>
+												=09
+												=09
+												</td>
+											</tr>
+										</table>
+									</td>
+									<td class=3D"mobile-hidden" style=3D"padding-right: 30px;"></td>
+								</tr>
+						=09
+					=09
+						=09
+						=09
+					=09
+					</table>
+				</td>
+			</tr>
+		</table>
+=09
+
+       =20
+   =20
+
+</div>
+<div class=3D"iconbanner aem-GridColumn aem-GridColumn--default--12">
+  =20
+  =20
+     =20
+	<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" rol=
+e=3D"presentation" style=3D"background-color:#F4F3F5;">
+		<tr>
+			<td style=3D"padding-top:40px;padding-bottom:50px;">
+				<table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" border=3D"0" =
+role=3D"presentation">
+					<tr>
+						<td class=3D"mw-25" style=3D"width: 55px"></td>
+						<td>
+							<table class=3D"mobile-hidden" border=3D"0" cellspacing=3D"0" cellpa=
+dding=3D"0" width=3D"100%" role=3D"presentation">
+								<tr>
+									<td align=3D"left" class=3D"mobile-hidden" valign=3D"top" style=3D=
+"width:156px">
+										<table border=3D"0" class=3D"mobile-hidden" cellspacing=3D"0" cel=
+lpadding=3D"0" role=3D"presentation">
+										=09
+												<tr>
+													<td style=3D"padding-bottom:14px;">
+													=09
+															<a target=3D"_blank" href=3D"https://emea01.safelinks.protec=
+tion.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%=
+2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d15%26e%3Db2NpZD1BSURfZW1hX1BST19TRT=
+c0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DyrjExcOQw_p6ZR=
+s1O5DG405xDQgCNKftE-i-1cN296A&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc0=
+8df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053640575=
+%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOi=
+JXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DMmojdPy=
+4DhOmkPfi0jc%2BiBspKfnvwru50mOQoSXCkJk%3D&amp;reserved=3D0" originalsrc=3D"=
+https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d=
+15&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNl=
+c19zYWxlX2RlX0RF&amp;s=3DyrjExcOQw_p6ZRs1O5DG405xDQgCNKftE-i-1cN296A" style=
+=3D"display:block;"><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/ima=
+ge/microsoftcorp/SA8_Icon_Truck_DarkGray_56x56-2x?scl=3D1&amp;fmt=3Dpng-alp=
+ha" alt=3D"" style=3D"display:block; outline:none; -ms-interpolation-mode:b=
+icubic; border:none;" border=3D"0" width=3D"56">
+=09
+=09
+=09
+</a>
+													=09
+													=09
+													</td>
+												</tr>
+										=09
+										=09
+												<tr>
+													<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-seri=
+f; font-weight:normal !important; font-size:18px; line-height:26px;letter-s=
+pacing: 0.01em;margin:0;padding:0;color:#505050">
+													=09
+															<p>
+																<a target=3D"_blank" href=3D"https://emea01.safelinks.prote=
+ction.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr=
+%2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d16%26e%3Db2NpZD1BSURfZW1hX1BST19TR=
+Tc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DYdPzX6kEiFoYK=
+bONoRe1FgcUDQR9AuCCZNUeIFbBkuY&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc=
+08df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C63924628805365133=
+4%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiO=
+iJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3Dv7bqI7=
+YaEurb85LMlnIBPaiFEQoJJX3DG3GS0d6MNfQ%3D&amp;reserved=3D0" originalsrc=3D"h=
+ttps://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d1=
+6&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc=
+19zYWxlX2RlX0RF&amp;s=3DYdPzX6kEiFoYKbONoRe1FgcUDQR9AuCCZNUeIFbBkuY" style=
+=3D"display:block;text-decoration:none;color:#505050;">Kostenloser Versand<=
+/a>
+															</p>
+													=09
+													=09
+													</td>
+												</tr>
+										=09
+										</table>
+									</td>
+									<td class=3D"mobile-hidden" style=3D"padding-left:40px;"></td>
+									<td align=3D"left" class=3D"mobile-hidden" valign=3D"top" style=3D=
+"width:157px">
+										<table border=3D"0" class=3D"mobile-hidden" cellspacing=3D"0" cel=
+lpadding=3D"0" role=3D"presentation">
+										=09
+												<tr>
+													<td style=3D"padding-bottom:14px;">
+													=09
+															<a target=3D"_blank" href=3D"https://emea01.safelinks.protec=
+tion.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%=
+2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d17%26e%3Db2NpZD1BSURfZW1hX1BST19TRT=
+c0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3Dg9y4Xz0H74d5GA=
+DPCEnsO4hioh_N50sat_HC2RgXavc&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc0=
+8df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053661450=
+%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOi=
+JXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DPSTMYgz=
+vPOl%2Bb3Ryg75lzgNk3tqcLZEJqha0j9sHuAQ%3D&amp;reserved=3D0" originalsrc=3D"=
+https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d=
+17&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNl=
+c19zYWxlX2RlX0RF&amp;s=3Dg9y4Xz0H74d5GADPCEnsO4hioh_N50sat_HC2RgXavc" style=
+=3D"display:block;"><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/ima=
+ge/microsoftcorp/SA12_Icons_Returns_DarkGray_56x56-2x?scl=3D1&amp;fmt=3Dpng=
+-alpha" alt=3D"" style=3D"display:block; outline:none; -ms-interpolation-mo=
+de:bicubic; border:none;" border=3D"0" width=3D"56">
+=09
+=09
+=09
+</a>
+													=09
+													=09
+													</td>
+												</tr>
+										=09
+										=09
+												<tr>
+													<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-seri=
+f; font-weight:normal !important; font-size:18px; line-height:26px;letter-s=
+pacing: 0.01em;margin:0;padding:0;color:#505050">
+													=09
+															<p>
+																<a target=3D"_blank" href=3D"https://emea01.safelinks.prote=
+ction.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr=
+%2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d18%26e%3Db2NpZD1BSURfZW1hX1BST19TR=
+Tc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DpPR9OqXrKcLEZ=
+N8v8BUO3ogNHJ2Wjbd-axGKArKDTJI&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc=
+08df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C63924628805367116=
+3%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiO=
+iJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DqOG15i=
+6RY7Bd5Vot16xxQk8wK4YrJH5rEcZM%2FNzsgIE%3D&amp;reserved=3D0" originalsrc=3D=
+"https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150=
+d18&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWN=
+lc19zYWxlX2RlX0RF&amp;s=3DpPR9OqXrKcLEZN8v8BUO3ogNHJ2Wjbd-axGKArKDTJI" styl=
+e=3D"display:block;text-decoration:none;color: #505050;">																	K=
+ostenlose R=C3=BCckgabe
+																</a>
+															</p>
+													=09
+													=09
+													</td>
+												</tr>
+										=09
+										</table>
+									</td>
+									<td class=3D"mobile-hidden" style=3D"padding-left:40px;"></td>
+									<td align=3D"left" class=3D"mobile-hidden" valign=3D"top" style=3D=
+"width:157px">
+										<table border=3D"0" class=3D"mobile-hidden" cellspacing=3D"0" cel=
+lpadding=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;">
+										=09
+												<tr>
+													<td style=3D"padding-bottom:14px;">
+													=09
+															<a target=3D"_blank" href=3D"https://emea01.safelinks.protec=
+tion.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%=
+2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d19%26e%3Db2NpZD1BSURfZW1hX1BST19TRT=
+c0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DOb0aTAvyj3cSmz=
+4lhGRDJulvmlFHCOSnX0-XGc8o-gY&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc0=
+8df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053680609=
+%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOi=
+JXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D8DXYxX2=
+uMfdmWIOCo7sy0UXLO%2FOL%2FXspcfuyf8mJIDk%3D&amp;reserved=3D0" originalsrc=
+=3D"https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b=
+150d19&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2=
+aWNlc19zYWxlX2RlX0RF&amp;s=3DOb0aTAvyj3cSmz4lhGRDJulvmlFHCOSnX0-XGc8o-gY" s=
+tyle=3D"display:block;"><img src=3D"https://cdn-dynmedia-1.microsoft.com/is=
+/image/microsoftcorp/SA859_Icon_ExpertHelp_DarkGray_56x56-2x?scl=3D1&amp;fm=
+t=3Dpng-alpha" alt=3D"" style=3D"display:block; outline:none; -ms-interpola=
+tion-mode:bicubic; border:none;" border=3D"0" width=3D"56">
+=09
+=09
+=09
+</a>
+													=09
+													=09
+													</td>
+												</tr>
+										=09
+										=09
+												<tr>
+													<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-seri=
+f; font-weight:normal !important; font-size:18px; line-height:26px;letter-s=
+pacing: 0.01em;margin:0;padding:0;color:#505050">
+													=09
+															<p>
+																<a target=3D"_blank" href=3D"https://emea01.safelinks.prote=
+ction.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr=
+%2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d1a%26e%3Db2NpZD1BSURfZW1hX1BST19TR=
+Tc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DTT4rrekOY9XQ-=
+uaK9uzX0RYLqemkH7Gn3HvdY7gfz7c&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc=
+08df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C63924628805369173=
+8%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiO=
+iJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DilFt2X=
+utzHG%2B3%2B80c60gB4Fs3mPKHlco7WBDTmhly8c%3D&amp;reserved=3D0" originalsrc=
+=3D"https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b=
+150d1a&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2=
+aWNlc19zYWxlX2RlX0RF&amp;s=3DTT4rrekOY9XQ-uaK9uzX0RYLqemkH7Gn3HvdY7gfz7c" s=
+tyle=3D"display:block;text-decoration:none;color: #505050;">Kostenloser Kun=
+densupport</a>
+															</p>
+													=09
+													=09
+													</td>
+												</tr>
+										=09
+										</table>
+									</td>
+								</tr>
+							</table>
+							<!--[if !mso]> -->
+							<table class=3D"desktop-hidden" border=3D"0" cellspacing=3D"0" cellp=
+adding=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;" widt=
+h=3D"100%">
+								<tr>
+									<td style=3D"display:block;padding-bottom:25px">
+										<table class=3D"desktop-hidden" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0" role=3D"presentation">
+											<tr>
+											=09
+													<td valign=3D"middle" style=3D"padding-right:20px;">
+													=09
+															<a target=3D"_blank" href=3D"https://emea01.safelinks.protec=
+tion.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%=
+2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d1b%26e%3Db2NpZD1BSURfZW1hX1BST19TRT=
+c0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3Di1zV9_Y25G7M-Y=
+ubmEv0ovguDHs4eLsyTx0jndhtZYM&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc0=
+8df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053701290=
+%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOi=
+JXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D8jMNeGP=
+fx6O35j6FgMrAPbvocRO1OMnv1dMTbpwinsE%3D&amp;reserved=3D0" originalsrc=3D"ht=
+tps://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d1b=
+&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc1=
+9zYWxlX2RlX0RF&amp;s=3Di1zV9_Y25G7M-YubmEv0ovguDHs4eLsyTx0jndhtZYM" style=
+=3D"display:block;"><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/ima=
+ge/microsoftcorp/SA8_Icon_Truck_DarkGray_56x56-2x?scl=3D1&amp;fmt=3Dpng-alp=
+ha" alt=3D"" style=3D"display:block; outline:none; -ms-interpolation-mode:b=
+icubic; border:none;" border=3D"0" width=3D"40">
+=09
+=09
+=09
+</a>
+													=09
+													=09
+													</td>
+											=09
+											=09
+													<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-seri=
+f; font-weight:normal !important; font-size:18px; line-height:26px;letter-s=
+pacing: 0.01em;margin:0;padding:0;color:#505050">
+													=09
+															<p>
+																<a href=3D"https://emea01.safelinks.protection.outlook.com/=
+?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92=
+f93%2C1b1aa5bd%2C1b150d1c%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlR=
+TX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3D51vssLjNWQ5xqZmzT2emgiyyIXSNTYP=
+UIfc3j6kLOUY&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84d=
+f9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053710979%7CUnknown%7CTWFp=
+bGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjo=
+iTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DSwekEp8hIsiLFsWQOS3dbl77=
+4bKJkC%2FV9cnjYymf%2FGQ%3D&amp;reserved=3D0" originalsrc=3D"https://t91.mic=
+rosoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d1c&amp;e=3Db2Np=
+ZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0R=
+F&amp;s=3D51vssLjNWQ5xqZmzT2emgiyyIXSNTYPUIfc3j6kLOUY" style=3D"line-height=
+:26px !important;display:block;text-decoration:none;color: #505050;">Kosten=
+loser Versand</a>
+															</p>
+													=09
+													=09
+													</td>
+											=09
+											</tr>
+										</table>
+									</td>
+									<td style=3D"display:block;padding-bottom:25px">
+										<table class=3D"desktop-hidden" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0" role=3D"presentation">
+											<tr>
+											=09
+													<td valign=3D"middle" style=3D"padding-right:20px;">
+													=09
+															<a target=3D"_blank" href=3D"https://emea01.safelinks.protec=
+tion.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%=
+2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d1d%26e%3Db2NpZD1BSURfZW1hX1BST19TRT=
+c0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DiEdTl007lTynip=
+XKS7QsOlllUpL5muFobNPSaLbLQOU&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc0=
+8df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053720282=
+%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOi=
+JXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DcDJ5K8K=
+UFgH6%2F98yum5e4P6blCfk1DknXrT9t1ywvGI%3D&amp;reserved=3D0" originalsrc=3D"=
+https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d=
+1d&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNl=
+c19zYWxlX2RlX0RF&amp;s=3DiEdTl007lTynipXKS7QsOlllUpL5muFobNPSaLbLQOU" style=
+=3D"display:block;"><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/ima=
+ge/microsoftcorp/SA12_Icons_Returns_DarkGray_56x56-2x?scl=3D1&amp;fmt=3Dpng=
+-alpha" alt=3D"" style=3D"display:block; outline:none; -ms-interpolation-mo=
+de:bicubic; border:none;" border=3D"0" width=3D"40">
+=09
+=09
+=09
+</a>
+													=09
+													=09
+													</td>
+											=09
+											=09
+													<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-seri=
+f; font-weight:normal !important; font-size:18px; line-height:26px;letter-s=
+pacing: 0.01em;margin:0;padding:0;color:#505050">
+													=09
+															<p>
+																<a href=3D"https://emea01.safelinks.protection.outlook.com/=
+?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92=
+f93%2C1b1aa5bd%2C1b150d1e%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlR=
+TX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3D48W6aOPJfjqVxMWRjgNndKq8n5ya5gW=
+F74rtkOVF7Zk&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84d=
+f9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053729616%7CUnknown%7CTWFp=
+bGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjo=
+iTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DxHDCD1q7ur12IcDxfDsdNHz%=
+2B1JpW4NIgYEtOCSmev6E%3D&amp;reserved=3D0" originalsrc=3D"https://t91.micro=
+softstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d1e&amp;e=3Db2NpZD=
+1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&=
+amp;s=3D48W6aOPJfjqVxMWRjgNndKq8n5ya5gWF74rtkOVF7Zk" style=3D"line-height:2=
+6px !important;display:block;text-decoration:none;color: #505050;">Kostenlo=
+se R=C3=BCckgabe</a>
+															</p>
+													=09
+													=09
+													</td>
+											=09
+											</tr>
+										</table>
+									</td>
+									<td style=3D"display:block;">
+										<table class=3D"desktop-hidden" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0" role=3D"presentation">
+											<tr>
+											=09
+													<td valign=3D"middle" style=3D"padding-right:20px;">
+													=09
+															<a target=3D"_blank" href=3D"https://emea01.safelinks.protec=
+tion.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%=
+2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d1f%26e%3Db2NpZD1BSURfZW1hX1BST19TRT=
+c0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DW0KdoXQdo_EX40=
+lVHnYPkbT3iToo09OswGyIOfJyCY4&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc0=
+8df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053738840=
+%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOi=
+JXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DM6b6nKh=
+SXmZPue3ZyNaot5q0uNYE%2Bb%2BDFMP%2Byom7wCw%3D&amp;reserved=3D0" originalsrc=
+=3D"https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b=
+150d1f&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2=
+aWNlc19zYWxlX2RlX0RF&amp;s=3DW0KdoXQdo_EX40lVHnYPkbT3iToo09OswGyIOfJyCY4" s=
+tyle=3D"display:block;"><img src=3D"https://cdn-dynmedia-1.microsoft.com/is=
+/image/microsoftcorp/SA859_Icon_ExpertHelp_DarkGray_56x56-2x?scl=3D1&amp;fm=
+t=3Dpng-alpha" alt=3D"" style=3D"display:block; outline:none; -ms-interpola=
+tion-mode:bicubic; border:none;" border=3D"0" width=3D"40">
+=09
+=09
+=09
+</a>
+													=09
+													=09
+													</td>
+											=09
+											=09
+													<td style=3D"font-family:Segoe UI, Helvetica, Arial, sans-seri=
+f; font-weight:normal !important; font-size:18px; line-height:26px;letter-s=
+pacing: 0.01em;margin:0;padding:0;color:#505050">
+													=09
+															<p>
+																<a href=3D"https://emea01.safelinks.protection.outlook.com/=
+?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%3Dh119b92=
+f93%2C1b1aa5bd%2C1b150d20%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlR=
+TX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3D3GaYfjCGJ0h94ioGtfqDl4iVI7OSx0B=
+bai5-OXKSmfo&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb2ab%7C84d=
+f9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053748009%7CUnknown%7CTWFp=
+bGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjo=
+iTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3DyywfFJwfp8W7tEUCNsWRmEbH=
+UVF%2FmA2EGIUSKNuvWjo%3D&amp;reserved=3D0" originalsrc=3D"https://t91.micro=
+softstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150d20&amp;e=3Db2NpZD=
+1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF&=
+amp;s=3D3GaYfjCGJ0h94ioGtfqDl4iVI7OSx0Bbai5-OXKSmfo" style=3D"line-height:2=
+6px !important;display:block;text-decoration:none;color: #505050;">Kostenlo=
+ser Kundensupport</a>
+															</p>
+													=09
+													=09
+													</td>
+											=09
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+							<!-- <![endif]-->
+						</td>
+						<td class=3D"mw-25" style=3D"width: 55px"></td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+
+     =20
+  =20
+</div>
+<div class=3D"store-divider aem-GridColumn aem-GridColumn--default--12">
+=09
+=09
+=09
+		<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" role=3D"presentat=
+ion" width=3D"100%" style=3D"background: #f4f3f5;">
+			<tr>
+				<td class=3D"mplr-15" style=3D"padding-left:30px;padding-right:30px;">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%"=
+ role=3D"presentation">
+						<tr>
+							<td height=3D"3" style=3D"background: #d9d9d6; border: none; color: =
+#d9d9d6;font-size:0;mso-line-height-rule:exactly;line-height:1px;">&nbsp;
+							</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+=09
+</div>
+
+    <div class=3D"new newpar section aem-Grid-newComponent">
+
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+  </div>
+<div class=3D"store-footer aem-GridColumn aem-GridColumn--default--12">
+	=20
+=09
+=09
+		<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" ro=
+le=3D"presentation" style=3D"background-color:#F4F3F5;">
+			<tr>
+				<td valign=3D"top" class=3D"mpt-30 mpb-50" style=3D"padding-top:35px;pa=
+dding-bottom:55px;">
+					<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%"=
+ role=3D"presentation">
+						<tr>
+							<td valign=3D"top" align=3D"left" class=3D"mpb-17" style=3D"padding-=
+bottom:26px;">
+								<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"10=
+0%" role=3D"presentation">
+									<tr>
+									=09
+											<td class=3D"mfs-14 mplr-25" align=3D"left" style=3D"font-family=
+:Segoe UI, Helvetica, Arial, sans-serif;font-weight:normal;font-size:16px;l=
+ine-height:26px;color:#505050;padding-left:55px;padding-right:55px;">
+												<a title=3D"Im Browser ansehen" href=3D"https://emea01.safelink=
+s.protection.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.=
+com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d21%26e%3Db2NpZD1BSURfZW1hX1=
+BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RFJnAxPUBOak1fR=
+U9Cdi1HRlhrSlp6SGJBY181OFpqNkt6ZGs4blk5WjV2dXJYUTMzUHBJU2dxdFhuSmZyajlJV2dm=
+ZV9abi15dnkxQVZ1ZTE1Tnh1bjJPUXVCbm9VY2RYc3o1OXh4ZHFudFFKNmw4ZDFReEha%26s%3D=
+nQq3l3ZAxi3ElFADFhIWaMEI-2aNLmOHhVn9wirp544&amp;data=3D05%7C02%7C%7Ce94f915=
+6b9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C6392=
+46288053757404%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAu=
+MDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;s=
+data=3DuudT%2FvApOWbAhYSc591fY6bChbgwHTR526f3DFs22LQ%3D&amp;reserved=3D0" o=
+riginalsrc=3D"https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1=
+b1aa5bd,1b150d21&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cm=
+ZhY2VfZGV2aWNlc19zYWxlX2RlX0RFJnAxPUBOak1fRU9Cdi1HRlhrSlp6SGJBY181OFpqNkt6Z=
+Gs4blk5WjV2dXJYUTMzUHBJU2dxdFhuSmZyajlJV2dmZV9abi15dnkxQVZ1ZTE1Tnh1bjJPUXVC=
+bm9VY2RYc3o1OXh4ZHFudFFKNmw4ZDFReEha&amp;s=3DnQq3l3ZAxi3ElFADFhIWaMEI-2aNLm=
+OHhVn9wirp544" style=3D"color:#505050;text-decoration:underline;"><strong s=
+tyle=3D"color:#505050; text-decoration:underline;font-weight: normal;" dir=
+=3D"ltr">Im Browser ansehen</strong></a>
+											=09
+											</td>
+									=09
+									</tr>
+								</table>
+							</td>
+						</tr>
+					=09
+							<tr>
+								<td valign=3D"top" align=3D"left" class=3D"mpb-17" style=3D"padding=
+-bottom:26px;">
+									<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"1=
+00%" role=3D"presentation">
+										<tr>
+											<td align=3D"left" class=3D"mfs-14 mplr-25" style=3D"font-family=
+:Segoe UI, Helvetica, Arial, sans-serif;font-weight:normal;font-size:16px;l=
+ine-height:26px;color:#505050;padding-left:55px;padding-right:55px;">
+												<p>Kostenloser Standardversand. Lieferung innerhalb von 2-4 Wer=
+ktagen. Siehe <a class=3D"ms-rte-link" href=3D"https://emea01.safelinks.pro=
+tection.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2=
+Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150d22%26e%3Db2NpZD1BSURfZW1hX1BST19=
+TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3DMd00sNHudRN=
+TJmozND5yx-agiDQAwCX9trxMi_RFvpg&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3=
+cc08df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053766=
+732%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlA=
+iOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3D4aqz=
+5bIZlWU2%2BNbfCzRo7%2BRtykjtDXSNzCoJUc69xtY%3D&amp;reserved=3D0" originalsr=
+c=3D"https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1=
+b150d22&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV=
+2aWNlc19zYWxlX2RlX0RF&amp;s=3DMd00sNHudRNTJmozND5yx-agiDQAwCX9trxMi_RFvpg" =
+style=3D" color: rgb(80,80,80);">hier</a> f=C3=BCr mehr Informationen.</p>
+											</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+					=09
+					=09
+							<tr>
+								<td valign=3D"top" align=3D"left" class=3D"mpb-17" style=3D"padding=
+-bottom:26px;">
+									<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"1=
+00%" role=3D"presentation">
+										<tr>
+											<td class=3D"mfs-14 mplr-25" align=3D"left" style=3D"font-family=
+:Segoe UI, Helvetica, Arial, sans-serif;font-weight:normal;font-size:16px;l=
+ine-height:26px;color:#505050;padding-left:55px;padding-right:55px;">
+												<p>Zeitlich begrenzte Angebote, nur solange der Vorrat reicht. =
+Keine Nachbestellungen. Nur im Microsoft Store Deutschland verf=C3=BCgbar. =
+Nicht g=C3=BCltig f=C3=BCr bereits aufgegebene Bestellungen oder get=C3=A4t=
+igte K=C3=A4ufe; nicht =C3=BCbertragbar und nicht gegen Bargeld oder Gutsch=
+eincodes einl=C3=B6sbar. Eine Kombination mit anderen Angeboten ist m=C3=B6=
+glicherweise nicht m=C3=B6glich. Im Falle einer R=C3=BCckgabe wird der gew=
+=C3=A4hrte Rabatt ber=C3=BCcksichtigt. Preisnachl=C3=A4sse umfassen keine S=
+teuern, Versandkosten oder sonstige Geb=C3=BChren. Ung=C3=BCltig, wo gesetz=
+lich verboten oder eingeschr=C3=A4nkt. Microsoft beh=C3=A4lt sich das Recht=
+ vor, Angebote jederzeit zu =C3=A4ndern oder einzustellen. Es k=C3=B6nnen w=
+eitere Ausschl=C3=BCsse und Einschr=C3=A4nkungen gelten. Einzelheiten finde=
+n Sie auf der jeweiligen Angebotsseite.</p>
+											</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+					=09
+						<tr>
+							<td class=3D"mfs-14 mplr-25" valign=3D"top" align=3D"left" style=3D"=
+font-family:Segoe UI, Helvetica, Arial, sans-serif;font-weight:normal;font-=
+size:16px;line-height:26px;color:#505050;padding-left:55px;padding-right:55=
+px;">
+							=09
+							=09
+							=09
+							=09
+							=09
+							=09
+=09
+
+
+
+
+<table class=3D"" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0">
+
+   <!--Privacy text-->
+  =20
+    =20
+   =20
+   <tr>
+       <!--[if gte mso 9]>
+        <td class=3D"xboxfooterrtl" style=3D"color:#505050;font-family:Sego=
+e UI,Helvetica,Arial,sans-serif;font-size:16px;font-weight:normal;font-styl=
+e:normal;line-height:24px;word-break:break-word;word-wrap:break-word;overfl=
+ow-wrap:break-word;" align=3D"left">
+           <![endif]-->
+           <!--[if !gte mso 9]><!-- -->
+      <td class=3D"x-gutter body-text" style=3D"padding:0 40px 0 40px;color=
+:#505050;font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:16px;fon=
+t-weight:normal;font-style:normal;line-height:24px;" align=3D"left">
+         <!--<![endif]-->=20
+        =20
+
+
+<a title=3D"Abonnement k=C3=BCndigen" href=3D"https://emea01.safelinks.prot=
+ection.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2F=
+r%2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150e2c%26e%3Db2NpZD1BSURfZW1hX1BST19T=
+RTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RFJnAxPXByb2ZpbGUvdW5=
+zdWJzY3JpYmU_Q1RJRD0wJkVDSUQ9aGRJX3pHM2VVUy15RVMtaXBiRFZNME1DejhZN2k2V2VLRD=
+NHMGJYbG9BMCZLPWUwNjFmOTFhLTczMTctNGYyYi1hZjg3LTMyNDgzMWE2YTI3ZSZEPTYzOTI0N=
+DMzNjM5MTIxNzEzNSZQSUQ9MTgxMjkmVElEPTAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAw=
+MDAwMDAwMSZDTUlEPU1TRy1NQ08tR2VybWFueWRlREVDb25zdW1lck1vblByb2Q5MQ%26s%3Dpp=
+dvQox46S6GE8B3ycWy5d2s3UgHVBajc787HBzoi0U&amp;data=3D05%7C02%7C%7Ce94f9156b=
+9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246=
+288053776005%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMD=
+AwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sda=
+ta=3DU7T5nwmJolkgrvj%2BRtHv1uZWfNySNMy9S89WTBvPrxQ%3D&amp;reserved=3D0" ori=
+ginalsrc=3D"https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1=
+aa5bd,1b150e2c&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZh=
+Y2VfZGV2aWNlc19zYWxlX2RlX0RFJnAxPXByb2ZpbGUvdW5zdWJzY3JpYmU_Q1RJRD0wJkVDSUQ=
+9aGRJX3pHM2VVUy15RVMtaXBiRFZNME1DejhZN2k2V2VLRDNHMGJYbG9BMCZLPWUwNjFmOTFhLT=
+czMTctNGYyYi1hZjg3LTMyNDgzMWE2YTI3ZSZEPTYzOTI0NDMzNjM5MTIxNzEzNSZQSUQ9MTgxM=
+jkmVElEPTAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMSZDTUlEPU1TRy1NQ08t=
+R2VybWFueWRlREVDb25zdW1lck1vblByb2Q5MQ&amp;s=3DppdvQox46S6GE8B3ycWy5d2s3UgH=
+VBajc787HBzoi0U" _label=3D"Opt-out link" _type=3D"optout"><strong style=3D"=
+color:#505050;text-decoration:underline;font-weight:normal;">Abonnement k=
+=C3=BCndigen</strong></a> <span style=3D"color:#505050;"> | </span> =20
+
+
+
+<a title=3D"Datenschutzerkl=C3=A4rung=E2=80=8B" href=3D"https://emea01.safe=
+links.protection.outlook.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.micros=
+oft.com%2Fr%2F%3Fid%3Dh119b92f93%2C1b1aa5bd%2C1b150e2d%26e%3Db2NpZD1BSURfZW=
+1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3Dmf=
+y563RqGpFBSoSxC3Zlg3bl_hGpx50tu7ifxgA47UA&amp;data=3D05%7C02%7C%7Ce94f9156b=
+9b848b6a3cc08df0f1cb2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246=
+288053785825%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMD=
+AwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sda=
+ta=3D20PTPqbtlGqb0bB5FocbP%2BRJucehAahbNb1tL8V5yos%3D&amp;reserved=3D0" ori=
+ginalsrc=3D"https://t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1=
+aa5bd,1b150e2d&amp;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZh=
+Y2VfZGV2aWNlc19zYWxlX2RlX0RF&amp;s=3Dmfy563RqGpFBSoSxC3Zlg3bl_hGpx50tu7ifxg=
+A47UA" _label=3D"Privacy Link" _type=3D"Email click"><strong style=3D"color=
+:#505050;text-decoration:underline;font-weight: normal;">Datenschutzerkl=C3=
+=A4rung=E2=80=8B</strong></a><span style=3D"color:#505050;">&nbsp;|&nbsp;</=
+span><a title=3D"Impressum" href=3D"https://emea01.safelinks.protection.out=
+look.com/?url=3Dhttps%3A%2F%2Ft91.microsoftstore.microsoft.com%2Fr%2F%3Fid%=
+3Dh119b92f93%2C1b1aa5bd%2C1b150e2e%26e%3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0=
+ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYWxlX2RlX0RF%26s%3Djh9CxcD6BEvQ_T6eNTyoo7=
+h9zBhg6pKlCsBnqhNI3xo&amp;data=3D05%7C02%7C%7Ce94f9156b9b848b6a3cc08df0f1cb=
+2ab%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639246288053795196%7CUnkno=
+wn%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMi=
+IsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3Drgv7joypANazC71=
+OL%2B2IR9NbTkIDOoVrC%2FLqpCPhFtA%3D&amp;reserved=3D0" originalsrc=3D"https:=
+//t91.microsoftstore.microsoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1b150e2e&amp=
+;e=3Db2NpZD1BSURfZW1hX1BST19TRTc0MTIwX0ZZMjdfQlRTX1N1cmZhY2VfZGV2aWNlc19zYW=
+xlX2RlX0RF&amp;s=3Djh9CxcD6BEvQ_T6eNTyoo7h9zBhg6pKlCsBnqhNI3xo" _label=3D"P=
+rivacyMisc Link" _type=3D"Email click"><strong style=3D"color:#505050;text-=
+decoration:underline;font-weight: normal;">Impressum</strong></a>
+
+      </td>
+   </tr>
+  =20
+    <tr>
+       <td class=3D"x-gutter body-text" style=3D"padding:0 40px 0 40px;colo=
+r:#505050;font-family:Segoe UI,Helvetica,Arial,sans-serif;font-size:16px;fo=
+nt-weight:normal;font-style:normal;line-height:24px;" align=3D"left">
+         <p>Microsoft Corporation</p>
+         <p>One Microsoft Way</p>
+         <p>Redmond, WA 98052</p>
+         </p>
+      </td>
+   </tr>=20
+  =20
+  =20
+   <tr>
+     <td style=3D"line-height:1px; mso-line-height-rule:exactly;">
+       <img border=3D"0" src=3D"https://me-cam-pixel-tracker-prod.azure-api=
+.net/api/p91/track.png" height=3D"1" width=3D"1" style=3D"display:block;hei=
+ght:1px;">
+     </td>
+</tr>
+</table>
+
+
+
+							</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+=09
+
+</div>
+
+   =20
+</div>
+</div>
+
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table>
+<!-- parent table end -->
+<p style=3D"line-height:1px;">&nbsp;</p>
+
+<img height=3D"0" width=3D"0" alt=3D"" src=3D"https://t91.microsoftstore.mi=
+crosoft.com/r/?id=3Dh119b92f93,1b1aa5bd,1">
+</body>
+
+
+</html>
+

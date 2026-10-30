@@ -1,0 +1,511 @@
+Received: from GV1P193MB2039.EURP193.PROD.OUTLOOK.COM (2603:10a6:150:2d::20)
+ by PAXP193MB1902.EURP193.PROD.OUTLOOK.COM with HTTPS; Tue, 4 Oct 2022
+ 12:03:30 +0000
+Received: from OS6P279CA0129.NORP279.PROD.OUTLOOK.COM (2603:10a6:e10:3b::11)
+ by GV1P193MB2039.EURP193.PROD.OUTLOOK.COM (2603:10a6:150:2d::20) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.5676.31; Tue, 4 Oct
+ 2022 12:03:29 +0000
+Received: from HE1EUR04FT010.eop-eur04.prod.protection.outlook.com
+ (2603:10a6:e10:3b:cafe::81) by OS6P279CA0129.outlook.office365.com
+ (2603:10a6:e10:3b::11) with Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.5676.31 via Frontend
+ Transport; Tue, 4 Oct 2022 12:03:29 +0000
+Authentication-Results: spf=pass (sender IP is 46.253.16.46)
+ smtp.mailfrom=u195587.rmh1.net; dkim=pass (signature was verified)
+ header.d=rmh1.net;dmarc=none action=none header.from=hamburger-wollfabrik.de;
+Received-SPF: Pass (protection.outlook.com: domain of u195587.rmh1.net
+ designates 46.253.16.46 as permitted sender) receiver=protection.outlook.com;
+ client-ip=46.253.16.46; helo=m02.rmh5.net; pr=C
+Received: from m02.rmh5.net (46.253.16.46) by
+ HE1EUR04FT010.mail.protection.outlook.com (10.152.27.24) with Microsoft SMTP
+ Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.5676.17 via Frontend Transport; Tue, 4 Oct 2022 12:03:29 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:799ECF1FB9508EB02A53060EBF7DD4F24A378E4BD5F6378D3EA60FDF3FC2E68D;UpperCasedChecksum:0238ACE719D7A3FB1EB8B463D35CE455C12741DE2512AE05F2137E85B84C46B9;SizeAsReceived:1470;Count:18
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed; s=k; d=rmh1.net;
+ h=X-CSA-Complaints:Date:From:To:Subject:Message-ID:List-Unsubscribe:
+ List-Unsubscribe-Post:MIME-Version:Content-Type;
+ bh=FZrzbv9eKKI8/j7GylmkLs+UULS2mhbI2R053B21K8g=;
+ b=TnZPtVIWPpO4hVYtsNybAD4VTLDRCn6Mz5o0KQcFnrKdfpF79g+fX4C0+VnU6EwvBtQpbbMiOwyK
+   RCtXZAq6JAbiN9KiKT7h6+pUINiqAmgNWNgcg6pI3JWw4gK7TiHtN56kjKWFSK2K9qKrBOt2nq/3
+   ciNVIhDje1DswCWIP+XFzhX3laXu33M6mMa883dbiFTk3fN7iH/t+QDfAbjERbmgd+7jS/BexwGb
+   9Z4BmnRfmAfZvwOpdmoFaCz7dbQamRFoMx/VmUF0Ae2VGCGU3xbr90u84yW6H5bKw36A7MO0yDFv
+   W2ZMDgPUPK3g0A0H1V115Js99S/gj2t/1mNNRQ==
+X-CSA-Complaints: csa-complaints@eco.de
+Date: Tue, 04 Oct 2022 14:03:29 +0200
+From: "Hamburger Wollfabrik GmbH" <info@hamburger-wollfabrik.de>
+To: hdk-versand@outlook.de
+Subject: Sonderverkauf in Hamburg vom 24.10.2022 bis 29.10.2022
+X-Mailer: Framework::Mail
+x-sender: info@hamburger-wollfabrik.de
+x-receiver: hdk-versand@outlook.de
+Feedback-ID: 120:5854461:6861-41544943:rm
+Message-ID: <evaekmogouudamuaouuhuimafiea.iekgdiaguo@unknown>
+X-Complaints-To: abuse@rapidmail.de
+List-Unsubscribe: <https://td9f1277b.emailsys1a.net/120/5854461/6861/41544943/17321/4b6af23251/unsubscribe.html>, <mailto:unsubscribe-v2-c5a7373b6a5854461f17321@u195587.rmh1.net>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Precedence: bulk
+Content-Type: multipart/alternative;
+ boundary="b6abe1453c8c5fe18c37e4043c5db3ac2"
+X-IncomingHeaderCount: 18
+Return-Path: evaekmogouudamuaouuhuimafiea.iekgdiaguo@u195587.rmh1.net
+X-MS-Exchange-Organization-ExpirationStartTime: 04 Oct 2022 12:03:29.2760
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: dc20853e-93f4-42e6-1f41-08daa6007368
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: HE1EUR04FT010:EE_|GV1P193MB2039:EE_
+X-MS-Exchange-Organization-AuthSource: HE1EUR04FT010.eop-eur04.prod.protection.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 10/4/2022 11:24:40 AM
+X-MS-Office365-Filtering-Correlation-Id: dc20853e-93f4-42e6-1f41-08daa6007368
+X-MS-Exchange-EOPDirect: true
+X-Sender-IP: 46.253.16.46
+X-SID-PRA: INFO@HAMBURGER-WOLLFABRIK.DE
+X-SID-Result: NONE
+X-MS-Exchange-Organization-PCL: 2
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: 1
+X-Microsoft-Antispam: BCL:0;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 04 Oct 2022 12:03:29.1511
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: dc20853e-93f4-42e6-1f41-08daa6007368
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: HE1EUR04FT010.eop-eur04.prod.protection.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: GV1P193MB2039
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.5478992
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.5676.028
+X-Microsoft-Antispam-Mailbox-Delivery:
+	abwl:0;wl:0;pcwl:0;kl:0;iwl:0;ijl:0;dwl:0;dkl:0;rwl:0;ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:I;ENG:(5062000305)(90000117)(90012020)(91020020)(91040095)(5061607266)(5061608174)(9050020)(9100338)(2008001134)(4810004)(4910033)(8810097)(9575002)(10195002)(9320005);
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0xO0Q9MTtHRD0xO1NDTD0z
+X-Microsoft-Antispam-Message-Info:
+	=?Windows-1252?Q?ffYYd7v5tyJJIQUYryn9D0ufJ3X84ozxO2lbgyYXWjJZFNTAklKw+x1m?=
+ =?Windows-1252?Q?BQ+u6vVOfYh+JdyweTVAsOrJ1FIdHWhEm7gmKiY3DZvz5qH+lVLotf/c?=
+ =?Windows-1252?Q?DgrMRDeyYHqB/pDGGTib5UY/CjewmxUc1Da451039yfR+6T1BTvSnuvm?=
+ =?Windows-1252?Q?qd+U1qibP2S2IWdQtnd9/M75bWIWQJzm7Ve/K1JeJG/L3+uZgOgctqdo?=
+ =?Windows-1252?Q?Kj06Wl2PdMKia6V9hjtFTK0HqrTFonGUg2G9l2kLJXLmv2EN8gt0qd1O?=
+ =?Windows-1252?Q?Gz00ewABOh1eLAA/UssVAtGRK8xcqQhaHKafMuGfIu2Fd3c7T726FNXx?=
+ =?Windows-1252?Q?2vstzUW6i7tEqAeUxzt1/bpc4QYNk6wXTik0K7//kKzts7xH7OQVltZo?=
+ =?Windows-1252?Q?d0mjtM6jmJAwerP3//cKIr4jsb70U+rGYvJWryUnlb6MQ988OQOqMTGL?=
+ =?Windows-1252?Q?Q3MmPjrlJzc6khLJF6LOxOM4iJjx8lHZuw+EEfUjP32IBe6eBujYxsnV?=
+ =?Windows-1252?Q?agr5RY/vEqzsI86WmHAyKyLYRnntpAwTCitvfz7F20HZ5+KilRcK4vf8?=
+ =?Windows-1252?Q?YOnAw7Fa+csn7vkbnaHcvy5OQZtZM1xWHmehW4ttmSonsqlszlToYfRu?=
+ =?Windows-1252?Q?YTNu2rRvHP0scepGnipmgQ2zUPpuRZIF0hiEkxKRnwBALc8kVO4iWJ3d?=
+ =?Windows-1252?Q?uYLbC+OVipBuQXQ6hR4uq4bCshpKDjEs8wLG4IVXzBShGK3Qu9XiRcN0?=
+ =?Windows-1252?Q?kW1vxnKntawQxDvoSXTn6wpoE9YB6YcUVNVtwQBYcXouKGDXo94wxmmu?=
+ =?Windows-1252?Q?HUrdscWR4lQ8NAQYlsnI2R2I5HOkpiKrruLWaOfx+kJ/mGtaI20EdZy9?=
+ =?Windows-1252?Q?JVtliejUOurUtRoYSdH2WHrsA2UiAgBxPhRydTN0/NcpiU/EAFdsz/jC?=
+ =?Windows-1252?Q?PXckHhMpBeFukrOy7r26Pd8BG03UlqXdtbpCMLjV5sCbQp3V6GeA6T1t?=
+ =?Windows-1252?Q?11RrTCsCen6d8QucPyfihXkXYPtXT3mH513XFpZeAt8r50jKpZmAB3dZ?=
+ =?Windows-1252?Q?Ec4Y1/5mA/Vz9Dn1MDfLmUt1xFKddxWxb/ATUUO3H8ZSLmIN/9QSfNOB?=
+ =?Windows-1252?Q?voqJfbtek8V9yyqyPbYfkiYfx7Oz1Xx8zi57mgFUStfW/tHAQjZrc/Hc?=
+ =?Windows-1252?Q?jKt+qBn9ggnt9n9MtaHAxcEedephQqM6MbGEZd1lB9txIxQ83ju1e8az?=
+ =?Windows-1252?Q?YDwhC9/SAZZZC/rRCXieV7qea4z2b+d1+D8X4aDj82hJgrlx7SEXSq8r?=
+ =?Windows-1252?Q?CzHOr1toEplsdBN+TX+ONCLBcMlQlzCbEDKItbRrXw7CxzfsJJHrXXGn?=
+ =?Windows-1252?Q?FE2J6d6puyQM6fPpKZvCtT8VAfDwvTPanD/eDdvrzY8n5ydF+FAbp5hN?=
+ =?Windows-1252?Q?nAEndLZOZm1BPOgYR5CyWQDJtPIGFLuRznc5F7JtEG7BkpRXRPuCuLNa?=
+ =?Windows-1252?Q?3NbuLStA?=
+MIME-Version: 1.0
+
+--b6abe1453c8c5fe18c37e4043c5db3ac2
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Wenn dieser Newsletter nicht richtig angezeigt wird, klicken Sie bitte=0Ahi=
+er.=C2=A0<https://td9f1277b.emailsys1a.net/mailing/120/5854461/41544943/173=
+21/9d92cb1f2f/index.html>
+
+Sehr geehrte Kunden* innen,=0A=0Agern w=C3=BCrden wir Sie zu unserem n=C3=
+=A4chsten Sonderverkauf einladen.=0A=0A=0ADieser findet in der Zeit vom 24.=
+10.2022 bis zum 29.10.2022=0Ain der Zeit von=C2=A09.30 Uhr =E2=80=93 18.00 =
+Uhr in unserem=0ALadengesch=C3=A4ft am Brandshofer Deich 48=0Ain Hamburg st=
+att.=0A=0AFreuen Sie sich auf viele neue Qualit=C3=A4ten.=0AUnd auf Grund d=
+er verst=C3=A4rkten Nachfrage, freuen wir uns Ihnen mitteilen=0Azu k=C3=B6n=
+nen, dass es auch die diversen Mix-Garne (ca. 5 Tonnen) wieder=0Ageben wird=
+.=0A=0A=0A=0ASelbstverst=C3=A4ndlich gibt es auch wieder folgende Rabatte:=
+=0A=0A=C2=A0=C2=A0=C2=A0=C2=A0=0A=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=
+=C2=A0=C2=A0=C2=A0=0A=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=0A=C2=A0=C2=A0=C2=
+=A0=C2=A0=C2=A0=0Abis 149,-=E2=82=AC=C2=A0=0A=0A=0A=0A=0A10% Rabatt=0A=C2=
+=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=
+=C2=A0=C2=A0=C2=A0=C2=A0=0A=0A=C2=A0 150,-=E2=82=AC bis 499,-=E2=82=AC=C2=
+=A0=0A=0A=0A=0A=0A15% Rabatt=0A=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=
+=C2=A0=C2=A0=0A=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=
+=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=
+=A0 ab 500,-=E2=82=AC=C2=A0=0A=0A=0A=0A=0A=C2=A020% Rabatt=0A=0A=C2=A0=0AWi=
+r freuen uns auf Sie=0AIhr Team der Hamburger Wollfabrik=0A=0A=0A=0A=0A=0A=
+=0AHamburger Wollfabrik GmbH=C2=A0=0ABrandshofer Deich 46-48, 20539 Hamburg=
+=C2=A0=0ATel.-Nr. 040-78 78 45=C2=A0 info@hamburger-wollfabrik.de=C2=A0=0A=
+=0AEingetragen im HR Nr. 35 463=0ASt.-Nr. 46/727/01185=0AID-Nr. 118661312=
+=0AGesch=C3=A4ftsf=C3=BChrer: N. Nikkhah-Nejad
+
+Klicken Sie hier um sich aus dem Verteiler=0Aabzumelden.=C2=A0<https://td9f=
+1277b.emailsys1a.net/120/5854461/6861/41544943/17321/4b6af23251/unsubscribe=
+.html>
+--b6abe1453c8c5fe18c37e4043c5db3ac2
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns=3D"http://www.w3.=
+org/1999/xhtml" xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:sc=
+hemas-microsoft-com:office:office"><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><m=
+eta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0"=
+>=0A=
+<meta name=3D"color-scheme" content=3D"light only">=0A=
+<title></title>=0A=
+<!--[if gte mso 9]><xml>=0A=
+<o:OfficeDocumentSettings>=0A=
+<o:AllowPNG/>=0A=
+<o:PixelsPerInch>96</o:PixelsPerInch>=0A=
+</o:OfficeDocumentSettings>=0A=
+</xml><![endif]-->=0A=
+<style type=3D"text/css">=0A=
+body {height:100%!important;margin:0;padding:0;width:100%!important;mso-mar=
+gin-top-alt:0px;mso-margin-bottom-alt:0px;mso-padding-alt:0px 0px 0px 0px;}=
+=0A=
+#m--background-table {margin:0;padding:0;width:100%!important;mso-margin-to=
+p-alt:0px;mso-margin-bottom-alt:0px;mso-padding-alt:0px 0px 0px 0px;}=0A=
+table {mso-table-lspace:0pt;mso-table-rspace:0pt;}=0A=
+table, table th, table td {border-collapse:collapse;}=0A=
+a, img,a img {border:0;outline:none;text-decoration:none;}=0A=
+img {-ms-interpolation-mode:bicubic;}=0A=
+#outlook a {padding:0;}=0A=
+.ReadMsgBody {width:100%;}=0A=
+.ExternalClass {width:100%;display:block!important;}=0A=
+.ExternalClass,.ExternalClass p,.ExternalClass span,.ExternalClass font,.Ex=
+ternalClass th,.ExternalClass td,.ExternalClass div {line-height: 100%;}=0A=
+.yshortcuts,.yshortcuts a,.yshortcuts a:link,.yshortcuts a:visited,.yshortc=
+uts a:hover,.yshortcuts a span {color:black;text-decoration:none!important;=
+border-bottom:none!important;background:none!important;}=0A=
+body,table,td,th,p,a,li,blockquote{-ms-text-size-adjust:100%;-webkit-text-s=
+ize-adjust:100%;}=0A=
+@media only screen and (max-width: 580px) {=0A=
+table[class*=3Dm--hide], th[class*=3Dm--hide], td[class*=3Dm--hide], img[cl=
+ass*=3Dm--hide], p[class*=3Dm--hide], span[class*=3Dm--hide] {display:none!=
+important;}=0A=
+#m--background-table img {=0A=
+display:block;=0A=
+height:auto!important;=0A=
+line-height:100%;=0A=
+min-height:1px;=0A=
+width:100%!important;=0A=
+}=0A=
+#m--background-table img.nobreak,=0A=
+#m--background-table img[class*=3Dnobreak] {display:inline-block;}=0A=
+.m--base,=0A=
+.m--header,=0A=
+.m--footer,=0A=
+.m--section,=0A=
+.m--content,=0A=
+table[class*=3Dm--base],=0A=
+table[class*=3Dm--header],=0A=
+table[class*=3Dm--footer],=0A=
+table[class*=3Dm--section],=0A=
+table[class*=3Dm--content] {=0A=
+width:100%!important;=0A=
+}=0A=
+.m--base,=0A=
+table[class*=3Dm--base] {=0A=
+width:95%!important;=0A=
+}=0A=
+.m--base-fullwidth,=0A=
+.m--base-border,=0A=
+table[class*=3Dm--base-fullwidth],=0A=
+table[class*=3Dm--base-border] {=0A=
+width:100%!important;=0A=
+}=0A=
+.m--base-fullwidth .m--section-container,=0A=
+table[class*=3Dm--base-fullwidth] td[class*=3Dm--section-container] {=0A=
+padding-left:5px;=0A=
+padding-right:5px;=0A=
+}=0A=
+.m--base-fullwidth .m--section-container-fullwidth,=0A=
+table[class*=3Dm--base-fullwidth] td[class*=3Dm--section-container-fullwidt=
+h] {=0A=
+padding-left:0;=0A=
+padding-right:0;=0A=
+}=0A=
+.m--base-fullwidth .m--section-container-fullwidth .m--content-container,=
+=0A=
+table[class*=3Dm--base-fullwidth] td[class*=3Dm--section-container-fullwidt=
+h] td[class*=3Dm--content-container] {=0A=
+padding-left:5px;=0A=
+padding-right:5px;=0A=
+}=0A=
+.m--row-breakable .m--col,=0A=
+table[class*=3Dm--row-breakable] th[class*=3Dm--col] {=0A=
+display: block!important;=0A=
+width:100%!important;=0A=
+}=0A=
+}=0A=
+</style>=0A=
+<!--[if gte mso 15]>=0A=
+<style type=3D"text/css">=0A=
+.m--divider--inner {font-size:2px;line-height:2px;}=0A=
+</style>=0A=
+<![endif]-->=0A=
+</head>=0A=
+<body yahoo=3D"fix" style=3D"Margin:0;padding:0;-webkit-text-size-adjust:no=
+ne;-ms-text-size-adjust:none;background:#e6e6e6;">=0A=
+<table id=3D"m--background-table" cellpadding=3D"0" cellspacing=3D"0" borde=
+r=3D"0" width=3D"100%" style=3D"background:#e6e6e6;width:100%;">=0A=
+<tr>=0A=
+<td valign=3D"top" align=3D"center" bgcolor=3D"#e6e6e6" style=3D"border-col=
+lapse:collapse;">=0A=
+<table class=3D"m--header" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"=
+ align=3D"center" width=3D"580" style=3D"border-collapse:collapse;width:580=
+px;">=0A=
+<tr>=0A=
+<td class=3D"m--content-container" valign=3D"top" align=3D"center" style=3D=
+"border-collapse:collapse;">=0A=
+<table class=3D"m--content" border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" align=3D"center" width=3D"580" style=3D"width:580px;">=0A=
+<tr>=0A=
+<td class=3D"m--container" align=3D"center" valign=3D"top" bgcolor=3D"trans=
+parent" style=3D"border-collapse:collapse;padding:0px 10px 0px;">=0A=
+<table class=3D"m--row" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" wi=
+dth=3D"100%" style=3D"width:100%;">=0A=
+<tr>=0A=
+<th class=3D"m--col" align=3D"center" valign=3D"middle" width=3D"100%" styl=
+e=3D"border-collapse:collapse;padding:0;font-size:1px;line-height:1px;font-=
+weight:normal;width:100%;">=0A=
+<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" styl=
+e=3D"width:100%;">=0A=
+<tr>=0A=
+<td align=3D"center" valign=3D"middle" style=3D"border-collapse:collapse;fo=
+nt-size:1px;line-height:1px;padding:10px;">=0A=
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"100%" styl=
+e=3D"width:100%;">=0A=
+<tr>=0A=
+<td align=3D"center" class=3D"fallback-topfooterfont" style=3D"border-colla=
+pse:collapse;color:#999999;font-family:Arial, Helvetica, sans-serif;font-si=
+ze:10px;line-height:15px;">=0A=
+<a style=3D"text-decoration: none; color: #999999;" href=3D"https://nam12.s=
+afelinks.protection.outlook.com/?url=3Dhttps%3A%2F%2Ftd9f1277b.emailsys1a.n=
+et%2Fmailing%2F120%2F5854461%2F41544943%2F17321%2F9d92cb1f2f%2Findex.html&a=
+mp;data=3D05%7C01%7C%7Cdc20853e93f442e61f4108daa6007368%7C84df9e7fe9f640afb=
+435aaaaaaaaaaaa%7C1%7C0%7C638004818109489525%7CUnknown%7CTWFpbGZsb3d8eyJWIj=
+oiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7=
+C&amp;sdata=3Dn6waV%2Fa5bJ1cMdJhQ8PQo8HhHUQQ9aCeutL2SpEa5ik%3D&amp;reserved=
+=3D0" originalsrc=3D"https://td9f1277b.emailsys1a.net/mailing/120/5854461/4=
+1544943/17321/9d92cb1f2f/index.html" shash=3D"m3Xrzg5xUjsrrvqQRmLMtdnB6gAOC=
+jtePx/uq0iBHOkBQbo43VXXq83NMAbZy9REOeg4XXoJWN0u5ir41RMMNq2JUPJR18ggRJJS51kO=
+3RermRprdZUcV1VaBV2mPAM8a/RlP4g1v9I4wdWDk/upDDBIkBqGZ6DStsmwtx3eymY=3D" tit=
+le=3D"Web-Ansicht" target=3D"_blank">Wenn dieser Newsletter nicht richtig a=
+ngezeigt wird, klicken Sie bitte hier.</a>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</th>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+<tr>=0A=
+<td valign=3D"top" align=3D"center" bgcolor=3D"#e6e6e6" style=3D"border-col=
+lapse:collapse;">=0A=
+<table class=3D"m--base" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" a=
+lign=3D"center" width=3D"580" style=3D"border-collapse:separate;width:580px=
+;">=0A=
+<tr>=0A=
+<td valign=3D"top" align=3D"center" bgcolor=3D"#ffffff" style=3D"border-col=
+lapse:collapse;">=0A=
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"100%" styl=
+e=3D"border-collapse:collapse;width:100%;">=0A=
+<tr>=0A=
+<td class=3D"m--section-container" valign=3D"top" align=3D"center" style=3D=
+"border-collapse:collapse;">=0A=
+<table class=3D"m--section" cellspacing=3D"0" cellpadding=3D"0" border=3D"0=
+" width=3D"580" style=3D"border-collapse:collapse;width:580px;">=0A=
+<tr>=0A=
+<td valign=3D"top" align=3D"center" bgcolor=3D"#ffffff" style=3D"border-col=
+lapse:collapse;">=0A=
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"100%" styl=
+e=3D"border-collapse:collapse;width:100%;">=0A=
+<tr>=0A=
+<td class=3D"m--content-container" valign=3D"top" align=3D"center" style=3D=
+"border-collapse:collapse;">=0A=
+<table class=3D"m--content" border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" align=3D"center" width=3D"580" style=3D"width:580px;">=0A=
+<tr>=0A=
+<td class=3D"m--container" align=3D"center" valign=3D"top" bgcolor=3D"#ffff=
+ff" style=3D"border-collapse:collapse;padding:0px 10px 0px;">=0A=
+<table class=3D"m--row" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" wi=
+dth=3D"100%" style=3D"width:100%;">=0A=
+<tr>=0A=
+<th class=3D"m--col" align=3D"center" valign=3D"middle" width=3D"100%" styl=
+e=3D"border-collapse:collapse;padding:0;font-size:1px;line-height:1px;font-=
+weight:normal;width:100%;">=0A=
+<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" styl=
+e=3D"width:100%;">=0A=
+<tr>=0A=
+<td align=3D"center" valign=3D"middle" style=3D"border-collapse:collapse;fo=
+nt-size:1px;line-height:1px;padding:10px;">=0A=
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0">=0A=
+<tr>=0A=
+<td align=3D"left" class=3D"fallback-innerfont" style=3D"border-collapse:co=
+llapse;color:#000000;font-family:Arial, Helvetica, sans-serif;font-size:12p=
+x;line-height:18px;">=0A=
+<div style=3D"text-align:center"><br>=0A=
+<br>=0A=
+<strong>Sehr geehrte Kunden* innen,<br>=0A=
+&nbsp;<br>=0A=
+gern w=C3=BCrden wir Sie zu unserem n=C3=A4chsten Sonderverkauf einladen.<b=
+r>=0A=
+&nbsp;<br>=0A=
+&nbsp;<br>=0A=
+Dieser findet in der Zeit vom <span style=3D"color:#e74c3c">24.10.2022 bis =
+zum 29.10.2022</span><br>=0A=
+in der Zeit von&nbsp;9.30 Uhr =E2=80=93 18.00 Uhr in unserem<br>=0A=
+<span style=3D"color:#e74c3c">Ladengesch=C3=A4ft am Brandshofer Deich 48<br=
+>=0A=
+in Hamburg statt.</span><br>=0A=
+<br>=0A=
+Freuen Sie sich auf viele neue Qualit=C3=A4ten.<br>=0A=
+Und auf Grund der verst=C3=A4rkten Nachfrage, freuen wir uns Ihnen mitteile=
+n zu k=C3=B6nnen, dass es auch die <span style=3D"color:#e74c3c">diversen M=
+ix-Garne (ca. 5 Tonnen)</span> wieder geben wird.</strong></div>=0A=
+<div style=3D"text-align:center"><strong>&nbsp;</strong></div>=0A=
+<div style=3D"text-align:center"><strong>Selbstverst=C3=A4ndlich gibt es au=
+ch wieder folgende Rabatte:<br>=0A=
+&nbsp;<br>=0A=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n=
+bsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; bis 149,-=E2=82=AC&nbsp; &nbsp; &nbsp; &=
+nbsp; &nbsp; &nbsp; 10% Rabatt<br>=0A=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; 150,-=E2=82=AC bis 49=
+9,-=E2=82=AC&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 15% Rabatt<br>=0A=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&n=
+bsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp=
+;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ab 500,-=E2=82=AC&n=
+bsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;20% Rabatt<br>=0A=
+&nbsp;<br>=0A=
+&nbsp;&nbsp;<br>=0A=
+Wir freuen uns auf Sie<br>=0A=
+Ihr Team der Hamburger Wollfabrik<br>=0A=
+&nbsp;<br>=0A=
+&nbsp;<br>=0A=
+&nbsp;<br>=0A=
+<br>=0A=
+&nbsp;</strong></div>=0A=
+<div style=3D"line-height:13px"><span style=3D"font-size:8px">Hamburger Wol=
+lfabrik GmbH&nbsp; &nbsp;Brandshofer Deich 46-48, 20539 Hamburg&nbsp; &nbsp=
+; Tel.-Nr. 040-78 78 45&nbsp; info@hamburger-wollfabrik.de&nbsp; &nbsp;<br>=
+=0A=
+Eingetragen im HR Nr. 35 463<br>=0A=
+St.-Nr. 46/727/01185<br>=0A=
+ID-Nr. 118661312<br>=0A=
+Gesch=C3=A4ftsf=C3=BChrer: N. Nikkhah-Nejad</span></div>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</th>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+<tr>=0A=
+<td valign=3D"top" align=3D"center" bgcolor=3D"#e6e6e6" style=3D"border-col=
+lapse:collapse;">=0A=
+<table class=3D"m--footer" cellspacing=3D"0" cellpadding=3D"0" border=3D"0"=
+ align=3D"center" width=3D"580" style=3D"border-collapse:collapse;width:580=
+px;">=0A=
+<tr>=0A=
+<td class=3D"m--content-container" valign=3D"top" align=3D"center" style=3D=
+"border-collapse:collapse;">=0A=
+<table class=3D"m--content" border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" align=3D"center" width=3D"580" style=3D"width:580px;">=0A=
+<tr>=0A=
+<td class=3D"m--container" align=3D"center" valign=3D"top" bgcolor=3D"trans=
+parent" style=3D"border-collapse:collapse;padding:0px 10px 0px;">=0A=
+<table class=3D"m--row" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" wi=
+dth=3D"100%" style=3D"width:100%;">=0A=
+<tr>=0A=
+<th class=3D"m--col" align=3D"center" valign=3D"middle" width=3D"100%" styl=
+e=3D"border-collapse:collapse;padding:0;font-size:1px;line-height:1px;font-=
+weight:normal;width:100%;">=0A=
+<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" styl=
+e=3D"width:100%;">=0A=
+<tr>=0A=
+<td align=3D"center" valign=3D"middle" style=3D"border-collapse:collapse;fo=
+nt-size:1px;line-height:1px;padding:10px;">=0A=
+<table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"100%" styl=
+e=3D"width:100%;">=0A=
+<tr>=0A=
+<td align=3D"center" class=3D"fallback-topfooterfont" style=3D"border-colla=
+pse:collapse;color:#999999;font-family:Arial, Helvetica, sans-serif;font-si=
+ze:10px;line-height:15px;">=0A=
+<a style=3D"text-decoration: none; color: #999999;" href=3D"https://nam12.s=
+afelinks.protection.outlook.com/?url=3Dhttps%3A%2F%2Ftd9f1277b.emailsys1a.n=
+et%2F120%2F5854461%2F6861%2F41544943%2F17321%2F4b6af23251%2Funsubscribe.htm=
+l&amp;data=3D05%7C01%7C%7Cdc20853e93f442e61f4108daa6007368%7C84df9e7fe9f640=
+afb435aaaaaaaaaaaa%7C1%7C0%7C638004818109489525%7CUnknown%7CTWFpbGZsb3d8eyJ=
+WIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7=
+C%7C&amp;sdata=3D28bN6sL2r4vmEk3WP8Y90vc5oxe9Qwd78h4jbpJbVRc%3D&amp;reserve=
+d=3D0" originalsrc=3D"https://td9f1277b.emailsys1a.net/120/5854461/6861/415=
+44943/17321/4b6af23251/unsubscribe.html" shash=3D"z+3ljWK+20AfKKOxwPkXWw4Ma=
+5pNFWGBxLeA6GwD8IyHnFg0jlFNvcYDO/RT7KkJwOUAHk27BuP3lNbYKRv7LFp+zZzysBWQdIlY=
+3c8EIh/pVNbwMsdLPHKvAvbSgOnXoI5ZR/ehbDn2wWxQNuLyBqFugIyfZIjYKxu/gjlbrTo=3D"=
+ title=3D"Abmelden" target=3D"_blank">Klicken Sie hier um sich aus dem Vert=
+eiler abzumelden.</a>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</th>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+</td>=0A=
+</tr>=0A=
+</table>=0A=
+<img src=3D"https://td9f1277b.emailsys1a.net/o/120/5854461/6861/0/41544943/=
+17321/14beaf5d81.gif" width=3D"1" height=3D"1" style=3D"height:1px !importa=
+nt; width:1px !important;" alt=3D""></body>=0A=
+</html>=
+
+--b6abe1453c8c5fe18c37e4043c5db3ac2--

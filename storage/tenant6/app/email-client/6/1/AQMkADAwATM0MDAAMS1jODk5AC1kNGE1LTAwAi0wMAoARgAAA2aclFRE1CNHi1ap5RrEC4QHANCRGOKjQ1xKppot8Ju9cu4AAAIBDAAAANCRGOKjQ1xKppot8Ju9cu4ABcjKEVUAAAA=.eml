@@ -1,0 +1,185 @@
+Received: from PAXP193MB2425.EURP193.PROD.OUTLOOK.COM (2603:10a6:102:225::11)
+ by PAXP193MB1902.EURP193.PROD.OUTLOOK.COM with HTTPS; Wed, 7 Dec 2022
+ 17:51:11 +0000
+Received: from DUZPR01CA0039.eurprd01.prod.exchangelabs.com
+ (2603:10a6:10:468::17) by PAXP193MB2425.EURP193.PROD.OUTLOOK.COM
+ (2603:10a6:102:225::11) with Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.5880.14; Wed, 7 Dec
+ 2022 17:51:10 +0000
+Received: from DB8EUR05FT009.eop-eur05.prod.protection.outlook.com
+ (2603:10a6:10:468:cafe::11) by DUZPR01CA0039.outlook.office365.com
+ (2603:10a6:10:468::17) with Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.5880.14 via Frontend
+ Transport; Wed, 7 Dec 2022 17:51:10 +0000
+Authentication-Results: spf=pass (sender IP is 149.239.48.15)
+ smtp.mailfrom=deutschepost.de; dkim=none (message not signed)
+ header.d=none;dmarc=pass action=none
+ header.from=deutschepost.de;compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of deutschepost.de
+ designates 149.239.48.15 as permitted sender)
+ receiver=protection.outlook.com; client-ip=149.239.48.15;
+ helo=PPF01015.deutschepost.de; pr=C
+Received: from PPF01015.deutschepost.de (149.239.48.15) by
+ DB8EUR05FT009.mail.protection.outlook.com (10.233.238.149) with Microsoft
+ SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.5901.14 via Frontend Transport; Wed, 7 Dec 2022 17:51:10 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:25D31CED2F37E62EEF960B488E887A8C3544D7877174296F9B14B1E72A43B35B;UpperCasedChecksum:C89D5CB719B253D421AB42FE49685957DBF59B38BAE7261AFEC2FC36BA658CC3;SizeAsReceived:951;Count:11
+Received: from localhost (localhost [127.0.0.1])
+	by PPF01015.deutschepost.de (Postfix) with UTF8SMTP id 54AC41C14D9
+	for <hdk-versand@outlook.de>; Wed,  7 Dec 2022 18:51:05 +0100 (CET)
+Received: from PPF01015.deutschepost.de ([127.0.0.1])
+	by localhost (PPF01015.deutschepost.de [127.0.0.1]) (amavisd-new, port 10024)
+	with UTF8SMTP id GP04Ab28hXto for <hdk-versand@outlook.de>;
+	Wed,  7 Dec 2022 18:51:05 +0100 (CET)
+Received: from vls-prd-cd5476f8d-qrddb (unknown [10.187.35.114])
+	by PPF01015.deutschepost.de (Postfix) with UTF8SMTP id 9D3DB1C0DA1
+	for <hdk-versand@outlook.de>; Wed,  7 Dec 2022 18:51:03 +0100 (CET)
+Date: Wed, 7 Dec 2022 18:51:04 +0100
+From: no-reply@deutschepost.de
+To: <hdk-versand@outlook.de>
+Message-ID: <474615073.261171.1670435464496@vls-prd-cd5476f8d-qrddb>
+Subject: DHL SENDUNGSBENACHRICHTIGUNG
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+X-IncomingHeaderCount: 11
+Return-Path: no-reply@deutschepost.de
+X-MS-Exchange-Organization-ExpirationStartTime: 07 Dec 2022 17:51:10.9327
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: dedf3e2e-3667-4379-5066-08dad87ba05c
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: DB8EUR05FT009:EE_|PAXP193MB2425:EE_
+X-MS-Exchange-Organization-AuthSource: DB8EUR05FT009.eop-eur05.prod.protection.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/7/2022 1:30:11 PM
+X-MS-Office365-Filtering-Correlation-Id: dedf3e2e-3667-4379-5066-08dad87ba05c
+X-MS-Exchange-EOPDirect: true
+X-Sender-IP: 149.239.48.15
+X-SID-PRA: NO-REPLY@DEUTSCHEPOST.DE
+X-SID-Result: PASS
+X-MS-Exchange-Organization-PCL: 2
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: 2
+X-Microsoft-Antispam: BCL:3;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 07 Dec 2022 17:51:10.9015
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: dedf3e2e-3667-4379-5066-08dad87ba05c
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: DB8EUR05FT009.eop-eur05.prod.protection.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PAXP193MB2425
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:00.6278974
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.5880.014
+X-Microsoft-Antispam-Mailbox-Delivery:
+	abwl:0;wl:1;pcwl:1;kl:0;dwl:0;dkl:0;rwl:0;ucf:0;jmr:0;ex:0;auth:1;dest:I;OFR:TrustedSenderList;ENG:(5062000305)(90000117)(90012020)(91020020)(91040095)(5061607266)(5061608174)(9050020)(9100338)(4810004)(4910033)(8820095)(9910022)(9545005)(10170022)(9439006)(9310011)(9220031);
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0xO0Q9MTtHRD0xO1NDTD0tMQ==
+X-Microsoft-Antispam-Message-Info:
+	=?iso-8859-1?Q?LIK4BlBnJ6wUOGXkXnbAzEeERNsKkUCFHDqK85EMBQuXUjvLq9oirDa4fu?=
+ =?iso-8859-1?Q?tt38kU5F0GKDEVC0QxLmOWUb5H3oFYtFnRxWWdGFrLCV2xRjhVzU5VR0GF?=
+ =?iso-8859-1?Q?y8AMy1I3bhmkYwc4F4SrWEyxEzCu34g+bq5K74VC/ScGzPynnusa7zqoMy?=
+ =?iso-8859-1?Q?YvI4erPvN+6Ag/jkghpGaYiNwZA+Nl0RJlC+nZZ2n+wjRuCs3gsiwzLLth?=
+ =?iso-8859-1?Q?mnShEQ8QlZem8m5lRdob5c8fOewtwEh4i9/mWexAMkXOnF/fHQlHa3s5YY?=
+ =?iso-8859-1?Q?vc+KrY+CXDY1sE8Ixpvt95zbhMKxe372KuLDam43yOqoQ+4iMzCi3y206i?=
+ =?iso-8859-1?Q?/I2r1s3DS9dlStJPMQZx0ZMRngPDnSuH93XXvwdNgZxjLMF+80Gr6iLbNQ?=
+ =?iso-8859-1?Q?YUb8phhGVBmz60+tCtKL47bG+HXwPPYhX/D7tHKmY8RZxT/qUGK7j1qjcL?=
+ =?iso-8859-1?Q?+Epo0PRPK1HNVN8Fnke9DKms9rxKk1BIQGPIvtN8co5YsKVqm0ZIVU/wNc?=
+ =?iso-8859-1?Q?rhnnt8v8wAkqukPVBlqg/xE9yiNPMAOWei+rADduYY6manjI7mQ7p1R55v?=
+ =?iso-8859-1?Q?FIf4AEyarCg9nG5lQzbnKfSbggJZJ8ZVKMoP/2h16+ulIpE7XbQlmF1sa4?=
+ =?iso-8859-1?Q?CmCcYLqnTOOESV/CiRCayEp9rIRcX0n6mKW6khO/CjhZ5pb35PeVHTXrtV?=
+ =?iso-8859-1?Q?SdIVj2VZ8AvTshlWNJlth6Eyc07yrsLbjCSELlpP9IiJ3jqTjH606USEHC?=
+ =?iso-8859-1?Q?ducPXWGLQGrWOpoPKELds9U4+g4II6LKLX7gqOonm3tLaY4oTQvmGrb9EC?=
+ =?iso-8859-1?Q?d68vrR1VAWtmNaA5OCBX08gize7DU4xtDGXIN1jXcfogR6Z77dkWqZMjXB?=
+ =?iso-8859-1?Q?WV6kx8YFmynAzGWRp3SDfWlbBCXwJi7UQsoD2GGmaQKpaaCFQNCI+DS1rc?=
+ =?iso-8859-1?Q?d7SsI+7M06NY5ATG2AkA1ZwVdluMFwF5hi3aqyqdT7ZKEqtxxVVCn7GQ8K?=
+ =?iso-8859-1?Q?PxtdX/nBhBrYRMtKiHL3iqISsD9zOA5B/Kw2+V6s9p/OOzwD1Tt8tjFLtJ?=
+ =?iso-8859-1?Q?IfO76rA1SstB6G7y3FZaZZdHd67qWrkVZOTjPy5vNsAfqDLkTUwno3BWIR?=
+ =?iso-8859-1?Q?HfBxTw74gwQQ3hXblj7imxqEDqmDXRHfT8XhqJ18AchYI3R2hmYdvBx0K4?=
+ =?iso-8859-1?Q?TvuD+iDXyqu4kaIod78L28IzmM8npSb/coJ1aGbemV8xRWA84U0L4atRAC?=
+ =?iso-8859-1?Q?uax+D6cZcM9v4yKmY1w4XJl6IMXP50w5P9VpwsqkJ11xAQi3Pt7+qro8aL?=
+ =?iso-8859-1?Q?TcLSwIWj+zz431+YkXgryZTT3oDqL6b8knHDwx1hB6LQVK4psvdqDmDs1j?=
+ =?iso-8859-1?Q?18Ln49btu6QGU8NbhhjfDNcyO/H65JvJp3sUZacF6MznCewL7jOCwCDFPV?=
+ =?iso-8859-1?Q?z+Lop1ce9e7krEYuunTkbJ3oQWzjsbHDa4pjvwwX4A6TX3o1DmOK2wGNA4?=
+ =?iso-8859-1?Q?HU3MJsgltK4M53kgCN84c45BooyipBO5ED/1+sUyGfwydrhgdCDZkYAOli?=
+ =?iso-8859-1?Q?3Yk5brIZrDrwdEKMykwHfs+tZfZW8xt2/b+uBxZS9VsZJ9oC/zhxHY3LMT?=
+ =?iso-8859-1?Q?BaFZV5aQZGW2e5ywIaNsr85onnSDBHLjtOio6h3STu2z8oG8U1Cjz/QhPt?=
+ =?iso-8859-1?Q?pvdmsLR5gcLppnMJGgqKPhQwiryjHbFoJZZDYq2xZ/1rqbOzQu3y5CEkfH?=
+ =?iso-8859-1?Q?DJpyPLFERNsdEsDGNkq3o6M4YEW5hbrNAONHBPvAN2jLn2R02a4ktMAT0T?=
+ =?iso-8859-1?Q?hwEclS32UOk9Obzlr9LcjJiFE0+Kx+/R/vDikDjk82mZ8KwdhtoxCotCMO?=
+ =?iso-8859-1?Q?80CGu/ONWdWNExKHEPmxDGWBt+mj9faPAUmxAI0ScfFZP5BaELxwy6LNIg?=
+ =?iso-8859-1?Q?0dPViGRVwEOJxQi/O3DAXQTb8BDu+XC/lNoSTA067HAkVoot6EEGZ3S+AP?=
+ =?iso-8859-1?Q?diqx0kcn1GL/p3EVXOHaC9VREFxE1HQLPJLPB61y1iDANGt+IH8JixiaQs?=
+ =?iso-8859-1?Q?t4CVCNkLruxT1mOspevstvuhDcYvIRRjmtzYmkwbJQ2hyBv0pOyqGvHIQS?=
+ =?iso-8859-1?Q?0YTSxKtP05P1LvV4oS?=
+MIME-Version: 1.0
+
+Guten Tag HdK-Versand,
+Ihre Sendung ist heute am 07.12.2022 von Georg Zengerle GmbH mit der Sendun=
+gsnummer
+00340434294949566318 an DHL =C3=BCbergeben worden.
+
+Wenn Sie sich einen =C3=9Cberblick =C3=BCber den Sendungsstatus  verschaffe=
+n m=C3=B6chten, k=C3=B6nnen Sie auf unserer Internetseite https://emea01.sa=
+felinks.protection.outlook.com/?url=3Dhttp%3A%2F%2Fwww.dhl.de%2F&amp;data=
+=3D05%7C01%7C%7Cdedf3e2e36674379506608dad87ba05c%7C84df9e7fe9f640afb435aaaa=
+aaaaaaaa%7C1%7C0%7C638060322717183436%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wL=
+jAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;s=
+data=3DuuwYBa8YRsHWThLtrs6A6WlE%2FAztQqYo5CFiYRloPvk%3D&amp;reserved=3D0 ei=
+ne Sendungsanfrage mit der hier angegebenen Sendungsnummer sowie Ihrer PLZ =
+(bei nationalen Sendungen) starten oder auf den nachfolgenden Link klicken:
+https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%3A%2F%2Fnolp.d=
+hl.de%2Fnextt-online-public%2Fset_identcodes.do%3Flang%3Dde%26idc%3D0034043=
+4294949566318%26cid%3Dvlsmail&amp;data=3D05%7C01%7C%7Cdedf3e2e3667437950660=
+8dad87ba05c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C638060322717183436=
+%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haW=
+wiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=3DmaP%2BKidElR%2Bw6GJD2nVMYd3Wbl=
+h3HybfaafdgpTCg0Q%3D&amp;reserved=3D0 .
+
+Diese E-Mail an Sie wurde =C3=BCber DHL beauftragt.
+Wenn Sie Fragen zum Versanddatum oder dem Inhalt der Sendung haben, wenden =
+Sie sich bitte direkt an den Absender Ihrer Sendung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+
+Ihr DHL Team
+
+DHL Paket GmbH; Sitz Bonn; Registergericht Bonn; HRB 19565
+
+ __
+
+Gesch=C3=A4ftsf=C3=BChrung: Norman Chmiel, Dr. Ole Nordhoff, Dr. Christian =
+Schawel, Frank-Uwe Ungerer
+
+ __
+
+Vorsitzender des Aufsichtsrates: Uwe Brinks
+
+ __
+
+2021 (c) DHL - Alle Rechte vorbehalten
+
+Impressum: https://emea01.safelinks.protection.outlook.com/?url=3Dhttps%3A%=
+2F%2Fwww.dhl.de%2Fimpressum&amp;data=3D05%7C01%7C%7Cdedf3e2e36674379506608d=
+ad87ba05c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C638060322717183436%7=
+CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwi=
+LCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=3DPo04EC82bP%2F0815ifzPIyDfvMkWZlA=
+niG3MCvu7YP3E%3D&amp;reserved=3D0
+
+Datenschutzhinweis: https://emea01.safelinks.protection.outlook.com/?url=3D=
+https%3A%2F%2Fwww.dhl.de%2Fdatenschutz&amp;data=3D05%7C01%7C%7Cdedf3e2e3667=
+4379506608dad87ba05c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C638060322=
+717183436%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBT=
+iI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=3DyBR7OwrXEQavnXrR40oU6=
+IdZFg6e256sQTfuMaNuQfg%3D&amp;reserved=3D0
+
+ __
+
+Diese E-Mail wurde automatisch erzeugt. Bitte antworten Sie nicht =C3=BCber=
+ die entsprechende Funktion Ihres E-Mail-Programms. Das Absender-Postfach w=
+ird nicht ausgelesen.

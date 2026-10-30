@@ -1,0 +1,753 @@
+Received: from AM0P193MB0691.EURP193.PROD.OUTLOOK.COM (2603:10a6:20b:166::14)
+ by PAXP193MB1902.EURP193.PROD.OUTLOOK.COM with HTTPS; Fri, 5 Aug 2022
+ 13:13:12 +0000
+Received: from GV3P280CA0017.SWEP280.PROD.OUTLOOK.COM (2603:10a6:150:b::15) by
+ AM0P193MB0691.EURP193.PROD.OUTLOOK.COM (2603:10a6:20b:166::14) with Microsoft
+ SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.5504.14; Fri, 5 Aug 2022 13:13:11 +0000
+Received: from HE1EUR01FT023.eop-EUR01.prod.protection.outlook.com
+ (2603:10a6:150:b:cafe::40) by GV3P280CA0017.outlook.office365.com
+ (2603:10a6:150:b::15) with Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.5504.14 via Frontend
+ Transport; Fri, 5 Aug 2022 13:13:11 +0000
+Authentication-Results: spf=pass (sender IP is 178.77.121.166)
+ smtp.mailfrom=bounce-eu2.crsend.com; dkim=pass (signature was verified)
+ header.d=crsend.com;dmarc=none action=none header.from=artselect.de;
+Received-SPF: Pass (protection.outlook.com: domain of bounce-eu2.crsend.com
+ designates 178.77.121.166 as permitted sender)
+ receiver=protection.outlook.com; client-ip=178.77.121.166;
+ helo=004.de-mx.crsend.com; pr=C
+Received: from 004.de-mx.crsend.com (178.77.121.166) by
+ HE1EUR01FT023.mail.protection.outlook.com (10.152.0.162) with Microsoft SMTP
+ Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.5504.14 via Frontend Transport; Fri, 5 Aug 2022 13:13:11 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:4F4D901E1B4431ED197D75AF79A0B62AD248A77C217D48EED411ACE786F4993E;UpperCasedChecksum:F7AD28CF67144D2E0AA88880502681C3E7F7AD1D4FF4529DD22E2B7C99EEB6B4;SizeAsReceived:2122;Count:22
+Received: from ngw-pn.crsend.com (ngw-pn.crsend.com [52.50.216.172])
+	by 004.de-mx.crsend.com (Postfix) with ESMTP id 58DEE6644AD
+	for <hdk-versand@outlook.de>; Fri,  5 Aug 2022 15:12:45 +0200 (CEST)
+X-DKIM: OpenDKIM Filter v2.6.8 004.de-mx.crsend.com 58DEE6644AD
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=crsend.com; s=mail;
+	t=1659705165; r=y; bh=SU55s7CF+2Pt0CQYFM0/VgsEIlEkXHlzP2uB+BUxaKM=;
+	h=Date:Subject:List-Unsubscribe-Post:From:To:Message-ID:
+	 List-Unsubscribe:X-CSA-Complaints:Content-Type:From;
+	b=k1cuzbRpXwNmC2UNICWpFO+G5E+DIVsmHtNtcZzK1twZsC23A5whEVuPrdHFjpPhC
+	 8sUZk4cJmxM76wqT0SVhECq6wWGXujksLox0YsCPrbGsI9QYlm0t824YXX6jvtqYKq
+	 P5DKOed7wi3KghDGLnQa9NURjwkA3rgNgm5EnnUY=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed;
+ s=mail; d=104086.c.crsend.com; t=1659705191; x=1662335191;
+  h=subject:date:content-type:from:to:message-id:list-unsubscribe:
+ list-unsubscribe-post:list-id:x-email:x-csa-complaints:
+ require-recipient-valid-since:feedback-id;
+ bh=SU55s7CF+2Pt0CQYFM0/VgsEIlEkXHlzP2uB+BUxaKM=;
+ b=DydGKsHyChIq481jzH9TBIL103LzBIfQtfKsn4rpHXfo08LPPCPWEgXE4ndyJu3n0fLu5e
+ /KAGH3ShI2Ir10poGg+KZxgyx037HbrhkS0KzXaSfdwnnElKTgzyZ/pWjwPuN2kOZahDNv
+ yJn1moDyKw+nG9oDjNYYPzKbICWQ7MI=
+Date: Fri, 05 Aug 2022 15:13:11 +0200
+X-Mailing: 13778783
+X-Mailer: gomailer-v2.0.19-6-g8dbb9d8c
+Feedback-ID: 104086:13778783:1103:104086
+Subject: Preisanpassung - aktuelle Preisliste 09_2022 ART SELECT
+X-email: hdk-versand@outlook.de
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Id: <13778783.104086.crsend.com>
+Require-Recipient-Valid-Since: hdk-versand@outlook.de; Wed, 03 Mar 2021
+ 10:38:05 +0100
+From: "ART SELECT" <news@artselect.de>
+To: hdk-versand@outlook.de
+Message-ID: <20220805151311.104086.13778783.1103@bounce-eu2.crsend.com>
+X-Client: 104086
+X-Customer: 1103
+List-Unsubscribe: <https://104086.seu2.cleverreach.com/rmftlp.php?cid=0&mid=13778783&h=0-1991c75144f>
+X-CSA-Complaints: <csa-complaints@eco.de>
+Content-Type: multipart/alternative;
+ boundary=b39a7a9c8f764b7da7525fca0694ec5cd1b31f652a5376943d958ac7d226
+X-IncomingHeaderCount: 22
+Return-Path: bounce+104086@bounce-eu2.crsend.com
+X-MS-Exchange-Organization-ExpirationStartTime: 05 Aug 2022 13:13:11.5170
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 82f83b1e-d025-457d-736e-08da76e43f6e
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-Exchange-Organization-AuthSource: HE1EUR01FT023.eop-EUR01.prod.protection.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 8/5/2022 12:48:29 PM
+X-MS-Office365-Filtering-Correlation-Id: 82f83b1e-d025-457d-736e-08da76e43f6e
+X-MS-TrafficTypeDiagnostic: AM0P193MB0691:EE_
+X-MS-Exchange-EOPDirect: true
+X-Sender-IP: 178.77.121.166
+X-SID-PRA: NEWS@ARTSELECT.DE
+X-SID-Result: NONE
+X-MS-Exchange-Organization-PCL: 2
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: 1
+X-Microsoft-Antispam: BCL:0;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 05 Aug 2022 13:13:11.4545
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 82f83b1e-d025-457d-736e-08da76e43f6e
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: HE1EUR01FT023.eop-EUR01.prod.protection.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: AM0P193MB0691
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.0618267
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.5504.016
+X-Microsoft-Antispam-Mailbox-Delivery:
+	abwl:0;wl:0;pcwl:0;kl:0;iwl:0;ijl:0;dwl:0;dkl:0;rwl:0;ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:I;ENG:(5062000285)(90000117)(90012020)(91020020)(91040095)(5061607266)(5061608174)(9050020)(9100338)(2008001134)(4810004)(4910033)(9575002)(10195002)(9320005);
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0xO0Q9MTtHRD0xO1NDTD0z
+X-Microsoft-Antispam-Message-Info:
+	=?Windows-1252?Q?tISldORi6Z5HefqriujjNIzp+SzTHhQCah5ryvZj1+rPXOGAGtLI0W1k?=
+ =?Windows-1252?Q?KE3g40FZ1lZvwaiKvlb1RLXdSJYlDqZZDg08RgdO0lXPXJkKRUUsUpbu?=
+ =?Windows-1252?Q?ipUz4xQjySoiKuP1Ct1l4qK4Mu+XCWlgMk66jpMa1+u6VJEgHnCDDE0e?=
+ =?Windows-1252?Q?hMiD0IseoXu6L0AO/46cm1ygcuNRbjjIDe7tkIRHluTx1ANJqzy9nBxl?=
+ =?Windows-1252?Q?pn1STbZASIMlz7ovtu2Bij8qM/JQF11o/r0djc+c4dkyV72GnkWzKU5s?=
+ =?Windows-1252?Q?8YpaVvapNT2Ig9gQ69oV8px3bwFmsTX7D3gKQIm8kD7uP3UbTL8Gzmjy?=
+ =?Windows-1252?Q?tGvIxmpsqkvD6eAkjVnXix6vWoBduLVZJN2P/M4jiRHMkcV18h6eGK6t?=
+ =?Windows-1252?Q?AB1/yLQRWd4EwTnQipRBsgbZdQtXf1DdKac1wK25GTFUsYCir2MdBtc9?=
+ =?Windows-1252?Q?2vLU2wmntaftS5ysX1OvfZBDftx/OBDiiFIs6g9pLpNKDqb7X6uFabxl?=
+ =?Windows-1252?Q?zRESDL8aCiDdFzCZODY6Zd4oNPy8tf83wn7b12GZ2MaDjiNooJFbCgsR?=
+ =?Windows-1252?Q?2MyBN+2ZQauIXO65aIv+z7Rv5TlzA8jFDCqB0qtAoJGElGkN4rcYHc2E?=
+ =?Windows-1252?Q?usSOMyOBrFnIChqR+UZOcWj4Z1X8LWd56WO/BfsNtx1RB7mD6CFccMUQ?=
+ =?Windows-1252?Q?Rc8YScJDMpnj4a2NWwn76DOV26upiFAp20J0JuskEBD/MDZun77uvYxn?=
+ =?Windows-1252?Q?OOrIfSWbBXln1fYq75vQvwjAphIR+i+9agcxaJRDCQ/3kO2/GKrVlJNs?=
+ =?Windows-1252?Q?2bQOEmSODbM9JC5aQRKhOLf3LPBwbfCdVGF/NzaNJszN9/fyzBFszT8q?=
+ =?Windows-1252?Q?0meGgFVADRgVGFKgk85VNAPhLVC3Jm2OQ1jHmCruUUpoej3YZS+qe2Mg?=
+ =?Windows-1252?Q?k3/bYFNxWwmYUgiWVmFjdpsIQM2ulfJ2IM2DFjgSU0GvKZIS4qLG4/iS?=
+ =?Windows-1252?Q?FHhtiRHCupfUrZlFUN/pJNQPSAzO24h8etq1Zl4iPt+9vjlPXeDnDqNh?=
+ =?Windows-1252?Q?/Wf5CmS8IZuESXQlOe/VJqcgl8TdO4czVSvfOaZ5Mgt+kDN/f2C00EyI?=
+ =?Windows-1252?Q?MyZpn4ZKhBMZdnZq98akj8qVq/Zx03fPUM2N+8LJFAJOQhDgo94xoT/L?=
+ =?Windows-1252?Q?t7PcOHh5bnS8YR7rh44xIvxVzvKMe/tPPmMMIbAnOtMQFNemT0yRqUPC?=
+ =?Windows-1252?Q?O0Go53fRJfWlCTOZ3zHMTLAIO6U3tOkoQvr8hgya/61oabmJwkMspiso?=
+ =?Windows-1252?Q?oWKxjdQNdze7jtzawS30XQnLXnrpwTe4NK/ggD+krM0H5+1+ETO3qpKi?=
+ =?Windows-1252?Q?Eijwb4len+A8+CBLrKjwy37TVWHGvaNZLYQP61445xNBRaGywuFiCeFJ?=
+ =?Windows-1252?Q?/ZbWLdupONPNBDJKLyjxb1Izxe+BiZWU+rRVIQu/MuQkQD7h5W+PdVUN?=
+ =?Windows-1252?Q?N1AnJ6LfnzSrUt5aruftrdjHtcCIIgI5xoDCyHE4c4SCvCDjuuBzBizg?=
+ =?Windows-1252?Q?znIwdEvWVOZAr+ArgB2RgdumB1gX0IEJId7Y3XhlZcu+iusCtFBEKHqt?=
+ =?Windows-1252?Q?q9lOFi5SC4Qz5qP5ZSN+OvhiWPnZog56sZVrCMawR/aMiw=3D=3D?=
+MIME-Version: 1.0
+
+--b39a7a9c8f764b7da7525fca0694ec5cd1b31f652a5376943d958ac7d226
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=UTF-8
+
+Ihr E-Mail Programm unterst=C3=BCtzt leider keine HTML E-Mails.
+
+Hier finden Sie diesen Newsletter online:
+http://mailing.artselect-partner.com/m/13778783/0-19a7208a6a4778c0181c0a8f0=
+79bd9ea01a933510a35ce433a520c0aefed073578c4a14bc8a716fb037ef9b1094ca173
+-----------
+Wenn Sie diese E-Mail nicht mehr empfangen m=C3=B6chten, k=C3=B6nnen
+Sie diese kostenlos abbestellen:
+
+http://mailing.artselect-partner.com/rmftlp.php?cid=3D0&mid=3D13778783&h=3D=
+0-1991c75144f-rg58pz
+
+
+-----------
+ART SELECT
+=20
+Sch=C3=BCtzenstra=C3=9Fe 22=20
+21407 Deutsch Evern
+Deutschland
+
+
+news@artselect.de
+
+Tel.:  04131 24150
+Fax: 04131 24155
+
+
+--b39a7a9c8f764b7da7525fca0694ec5cd1b31f652a5376943d958ac7d226
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=UTF-8
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org=
+/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns=3D"http://www.w3.org/1999/xht=
+ml"><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><m=
+eta name=3D"viewport" content=3D"width=3Ddevice-width">
+<style hash=3D"d58d6121a08b2dbc459706c382253c8e">
+.background {background-color: #fffcff;}
+a {color: #0066ff;text-decoration: none;}
+.text {color: #505052;font-size: 12px;font-family: Verdana;}
+body {margin: 0px;padding: 0px;background-color: #fffcff;width: 100% ! impo=
+rtant;color: #505052;font-size: 12px;font-family: Verdana;min-width: 100%;-=
+webkit-text-size-adjust: 100%;-ms-text-size-adjust: 100%;}
+.ExternalClass {width: 100%;}
+.ExternalClass,.ExternalClass p,.ExternalClass span,.ExternalClass font,.Ex=
+ternalClass td,.ExternalClass div {line-height: 100%;}
+#backgroundTable {width: 100%!important;line-height: 100%!important;}
+img {outline: none;text-decoration: none;-ms-interpolation-mode: bicubic;di=
+splay: block;}
+center {width: 100%;min-width: 580px;}
+a img {border: none;}
+table {border-collapse: collapse;}
+td {word-break: break-word;-webkit-hyphens: auto;-moz-hyphens: auto;hyphens=
+: auto;border-collapse: collapse!important;}
+table,tr,td {vertical-align: top;text-align: left;}
+table.body {height: 100%;width: 100%;}
+table.container {width: 580px;margin: 0 auto;text-align: inherit;}
+table.row {padding: 0px;width: 100%;position: relative;}
+td.wrapper {padding: 0px 0px 0px 0px;position: relative;}
+table.columns,table.column {margin: 0 auto;}
+table.columns td,table.column td {padding: 0px 0px 0px;}
+table.columns td.sub-columns,table.column td.sub-columns,table.columns td.s=
+ub-column,table.column td.sub-column {padding-right: 10px;}
+td.sub-column,td.sub-columns {min-width: 0px;}
+table.row td.last,table.container td.last {padding-right: 0px;}
+table.one center {min-width: 30px;}
+table.two center {min-width: 80px;}
+table.three center {min-width: 130px;}
+table.four center {min-width: 180px;}
+table.five center {min-width: 230px;}
+table.six center {min-width: 280px;}
+table.seven center {min-width: 330px;}
+table.eight center {min-width: 380px;}
+table.nine center {min-width: 430px;}
+table.ten center {min-width: 480px;}
+table.eleven center {min-width: 530px;}
+table.twelve center {min-width: 580px;}
+table.one .panel center {min-width: 10px;}
+table.two .panel center {min-width: 60px;}
+table.three .panel center {min-width: 110px;}
+table.four .panel center {min-width: 160px;}
+table.five .panel center {min-width: 210px;}
+table.six .panel center {min-width: 260px;}
+table.seven .panel center {min-width: 310px;}
+table.eight .panel center {min-width: 360px;}
+table.nine .panel center {min-width: 410px;}
+table.ten .panel center {min-width: 460px;}
+table.eleven .panel center {min-width: 510px;}
+table.twelve .panel center {min-width: 560px;}
+.body .columns td.one,.body .column td.one {width: 8.333333%;}
+.body .columns td.two,.body .column td.two {width: 16.666666%;}
+.body .columns td.three,.body .column td.three {width: 25%;}
+.body .columns td.four,.body .column td.four {width: 33.333333%;}
+.body .columns td.five,.body .column td.five {width: 41.666666%;}
+.body .columns td.six,.body .column td.six {width: 50%;}
+.body .columns td.seven,.body .column td.seven {width: 58.333333%;}
+.body .columns td.eight,.body .column td.eight {width: 66.666666%;}
+.body .columns td.nine,.body .column td.nine {width: 75%;}
+.body .columns td.ten,.body .column td.ten {width: 83.333333%;}
+.body .columns td.eleven,.body .column td.eleven {width: 91.666666%;}
+.body .columns td.twelve,.body .column td.twelve {width: 100%;}
+td.offset-by-one {padding-left: 50px;}
+td.offset-by-two {padding-left: 100px;}
+td.offset-by-three {padding-left: 150px;}
+td.offset-by-four {padding-left: 200px;}
+td.offset-by-five {padding-left: 250px;}
+td.offset-by-six {padding-left: 300px;}
+td.offset-by-seven {padding-left: 350px;}
+td.offset-by-eight {padding-left: 400px;}
+td.offset-by-nine {padding-left: 450px;}
+td.offset-by-ten {padding-left: 500px;}
+td.offset-by-eleven {padding-left: 550px;}
+td.expander {visibility: hidden;width: 0px;padding: 0!important;}
+table.columns .text-pad,table.column .text-pad {padding-left: 10px;padding-=
+right: 10px;}
+table.columns .left-text-pad,table.columns .text-pad-left,table.column .lef=
+t-text-pad,table.column .text-pad-left {padding-left: 10px;}
+table.columns .right-text-pad,table.columns .text-pad-right,table.column .r=
+ight-text-pad,table.column .text-pad-right {padding-right: 10px;}
+.block-grid {width: 100%;max-width: 580px;}
+.block-grid td {display: inline-block;padding: 10px;}
+.two-up td {width: 270px;}
+.three-up td {width: 173px;}
+.four-up td {width: 125px;}
+.five-up td {width: 96px;}
+.six-up td {width: 76px;}
+.seven-up td {width: 62px;}
+.eight-up td {width: 52px;}
+table.center,td.center {text-align: center;}
+h1.center,h2.center,h3.center,h4.center,h5.center,h6.center {text-align: ce=
+nter;}
+span.center {display: block;width: 100%;text-align: center;}
+img.center {margin: 0 auto;float: none;}
+.show-for-small,.hide-for-desktop {display: none;}
+table.button,table.tiny-button,table.small-button,table.medium-button,table=
+.large-button {width: 100%;overflow: hidden;}
+table.button td,table.tiny-button td,table.small-button td,table.medium-but=
+ton td,table.large-button td {display: block;width: auto!important;text-ali=
+gn: center;background: #2ba6cb;border: 1px solid #2284a1;color: #ffffff;pad=
+ding: 8px 0;}
+.sub-grid table {width: 100%;}
+body.outlook p {display: inline!important;}
+#crHead {background-color: #ffffff;padding: 0;color: #ffffff;font-family: A=
+rial;}
+#crMainContent {background-color: #fff;}
+@media only screen and (max-width: 600px) {img {width: auto;max-width: 100%=
+;}
+.hide-for-small {display: none;}
+.show-for-desktop {display: none;}
+table[class=3D"body"] .columns td.force-twelve,table[class=3D"body"] .colum=
+n td.force-twelve {width: 100% !important;}
+table[class=3D"body"] img {width: auto!important;height: auto!important;}
+table[class=3D"body"] center {min-width: 0!important;}
+table[class=3D"body"] .container {width: 95%!important;}
+table[class=3D"body"] .wrapper {display: block!important;padding-right: 0!i=
+mportant;}
+table[class=3D"body"] .columns,table[class=3D"body"] .column {table-layout:=
+ fixed!important;float: none!important;width: 100%!important;padding-right:=
+ 0px!important;padding-left: 0px!important;xdisplay: block!important;}
+table[class=3D"body"] .wrapper.first .columns,table[class=3D"body"] .wrappe=
+r.first .column {display: table!important;}
+table[class=3D"body"] table.columns td,table[class=3D"body"] table.column t=
+d {width: 100%!important;}
+table[class=3D"body"] .columns td.one,table[class=3D"body"] .column td.one =
+{width: 8.333333%!important;}
+table[class=3D"body"] .columns td.two,table[class=3D"body"] .column td.two =
+{width: 16.666666%!important;}
+table[class=3D"body"] .columns td.three,table[class=3D"body"] .column td.th=
+ree {width: 25%!important;}
+table[class=3D"body"] .columns td.four,table[class=3D"body"] .column td.fou=
+r {width: 33.333333%!important;}
+table[class=3D"body"] .columns td.five,table[class=3D"body"] .column td.fiv=
+e {width: 41.666666%!important;}
+table[class=3D"body"] .columns td.six,table[class=3D"body"] .column td.six =
+{width: 50%!important;}
+table[class=3D"body"] .columns td.seven,table[class=3D"body"] .column td.se=
+ven {width: 58.333333%!important;}
+table[class=3D"body"] .columns td.eight,table[class=3D"body"] .column td.ei=
+ght {width: 66.666666%!important;}
+table[class=3D"body"] .columns td.nine,table[class=3D"body"] .column td.nin=
+e {width: 75%!important;}
+table[class=3D"body"] .columns td.ten,table[class=3D"body"] .column td.ten =
+{width: 83.333333%!important;}
+table[class=3D"body"] .columns td.eleven,table[class=3D"body"] .column td.e=
+leven {width: 91.666666%!important;}
+}
+</style>
+
+
+
+
+
+<meta name=3D"robots" content=3D"noindex,nofollow">
+
+
+<meta name=3D"robots" content=3D"noindex,nofollow">
+
+
+<meta name=3D"robots" content=3D"noindex,nofollow">
+
+
+<meta name=3D"robots" content=3D"noindex,nofollow">
+
+
+<meta name=3D"robots" content=3D"noindex,nofollow">
+
+<style data-source=3D"autogenerated google-fixes">
+u + #body a { color: #0066ff;text-decoration: none; }
+u + #body { margin: 0px;padding: 0px;background-color: #fffcff;width: 100% =
+! important;color: #505052;font-size: 12px;font-family: Verdana;min-width: =
+100%;-webkit-text-size-adjust: 100%;-ms-text-size-adjust: 100%; }
+</style>
+</head>
+<body>
+	<table class=3D"body">
+		<tr>
+			<td class=3D"center" align=3D"center" valign=3D"top" width=3D"600"><cent=
+er>
+				<p style=3D"text-align: center;" class=3D"text"><!--#online_version#-->=
+<!--[online version]--> Wird diese Nachricht nicht richtig dargestellt, kli=
+cken Sie bitte <a href=3D"https://nam12.safelinks.protection.outlook.com/?u=
+rl=3Dhttp%3A%2F%2Fmailing.artselect-partner.com%2Fm%2F13778783%2F0-2786a8a1=
+33a5b2c41bd099a7c73df6a1cea0eb35f7b7efbde86388d684e4482714928e8e8d66ef07f83=
+f857e61c3014a&amp;data=3D05%7C01%7C%7C82f83b1ed025457d736e08da76e43f6e%7C84=
+df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637953019927506981%7CUnknown%7CTWF=
+pbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D=
+%7C3000%7C%7C%7C&amp;sdata=3D%2F6nrEEQW%2BKljQfV6n9HsfPXVDN1lme5UQEPqGFhFk5=
+Q%3D&amp;reserved=3D0" originalsrc=3D"http://mailing.artselect-partner.com/=
+m/13778783/0-2786a8a133a5b2c41bd099a7c73df6a1cea0eb35f7b7efbde86388d684e448=
+2714928e8e8d66ef07f83f857e61c3014a" shash=3D"Q4QJup4TfK8y6MqfnH3mArOz794KEp=
+lENypFFCsCvI6QyBr4WATRTXDDU7gy8Hrd6e1G3JyYOmKDxW/eyYtInI27vlrcd/GwQUbocMbp1=
+cWdLtyAhoY/pZvcQgoExGP+l1Fs9PONqvt5IKFgWeAboBYlRHCG18HwqM+gsyRgIdc=3D"><str=
+ong>hier</strong></a>. <!--/[online version]--><!--#/online_version#--></p>
+
+        <center>
+
+          <table class=3D"row header" cellpadding=3D"0" cellspacing=3D"0">
+            <tr>
+              <td class=3D"center" align=3D"center">
+                <center>
+
+                  <table class=3D"container">
+                    <tr>
+                     =20
+                            <td data-cr-edit=3D"Head" id=3D"crHead">
+								=09
+									<table class=3D"row" style=3D"width: 100%;" cellspacing=3D"0" cell=
+padding=3D"0">
+										<tbody>
+											<tr>
+												<td style=3D"padding:0;" class=3D"wrapper last" valign=3D"top">
+													<table width=3D"100%" class=3D"twelve columns" cellspacing=3D"=
+0" cellpadding=3D"0">
+														<tbody>
+															<tr>
+																<td style=3D"padding-bottom:0;">
+																<!--#image#--><!--#/image#-->
+																</td>
+															=09
+															</tr>
+														</tbody>
+													</table>
+												</td>
+									=09
+								=09
+								=09
+								=09
+                        				</table>
+
+                      			</td>
+       			     </tr>
+                  </table>
+
+                </center>
+              </td>
+            </tr>
+          </table>
+		  <table data-cr-edit=3D"Main Content" id=3D"crMainContent" class=3D"cont=
+ainer" cellpadding=3D"0" cellspacing=3D"0">
+		  	<tr>
+								<td data-cr-edit=3D"Top Content" id=3D"crTopContent" style=3D"">
+									<!--#loop#--><!-- loop2 --><!--#loopitem#--><a data-title=3D"" id=
+=3D"cra-37228833092" name=3D"cra-37228833092" data-visible=3D"true"></a><ta=
+ble class=3D"row" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%">
+	<tr>
+		<td class=3D"wrapper last" valign=3D"top">
+			<table class=3D"twelve columns" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%">
+			  <tr>
+			    <td valign=3D"top" style=3D"padding:5px" class=3D"text">
+			    <center>
+					<!--#image#--><img style=3D"border-width: 0px;" src=3D"https://files.c=
+rsend.com/104000/104086/images/NL_kopf.jpg" alt=3D"" border=3D"0" height=3D=
+"75" width=3D"750"><!--#/image#-->
+				</center>
+				</td>
+			  </tr>
+			</table>
+		</td>
+	</tr>
+</table><!--#/loopitem#-->
+<!--#loopitem#--><a data-title=3D"Fineliner" id=3D"cra-76795795839" name=3D=
+"cra-76795795839" data-visible=3D"true"></a>=20
+									<table class=3D"row cred_loopitem_multiple" style=3D"width: 100%;"=
+ cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr><td style=3D"" class=3D"wrapper cred_is_frame first" valign=3D"top"=
+>
+													<table class=3D"columns six" style=3D"width: 100%;" cellpaddin=
+g=3D"0" cellspacing=3D"0"><tbody><tr><td style=3D"padding: 5px;" class=3D"t=
+ext" valign=3D"top"><!--#html#--><div><span style=3D"font-size: 1.6em;"><st=
+rong><span style=3D"font-size: 1.4em;">Aktuelle&nbsp;Preisliste</span></str=
+ong></span><br>
+<p class=3D"false"><span style=3D"font-size: 18px;">Sehr geehrte Kunden,</s=
+pan></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">die letzte Zeit hat uns=
+ allen sowohl privat als auch beruflich einiges abverlangt.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Dieses hat uns nicht da=
+von abgehalten all das Positive zu sch=C3=A4tzen, das uns unsere Branche bi=
+etet. Freude an der Kreativit=C3=A4t und spannende Neuheiten!</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Nun haben alle Herstell=
+er Ihre Preise aufgrund der gestiegenen Rohstoffpreise merklich erh=C3=B6ht=
+ und neben den immens gestiegenen Frachtkosten sind auch alle allgemeinen K=
+osten gestiegen. <br>Aus diesem Grund ist eine Preisanpassung unsererseits =
+nun unumg=C3=A4nglich geworden, um Ihnen weiterhin mit Zuversicht eine hohe=
+ Qualit=C3=A4t liefern zu k=C3=B6nnen und wettbewerbsf=C3=A4hig zu bleiben.=
+</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Die Preissicherheit ist=
+ f=C3=BCr unsere Kunden immer ein wichtiges Kriterium =E2=80=93 so haben wi=
+r auch dementsprechend versucht, Preisanpassungen in einem geringen Rahmen =
+zu halten.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Selbstverst=C3=A4ndlich=
+ werden wir weiterhin Aktionen durchf=C3=BChren, die eine Teilnahme preisli=
+ch attraktiv machen.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Unsere neuen Preise gel=
+ten ab dem 01. September 2022.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Wir danken Ihnen f=C3=
+=BCr Ihr Verst=C3=A4ndnis und hoffen, dass sich die Situation bald wieder e=
+ntspannt.<br></span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Vielen Dank f=C3=BCr di=
+e gute Zusammenarbeit.</span></p>
+<p class=3D"false">&nbsp;</p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Mit besten Gr=C3=BC=C3=
+=9Fen aus L=C3=BCneburg</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Ihr Team von ART SELECT=
+<br><br><br>---------------------------------------------------------------=
+--------------------------<br><br></span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Dear customers,</span><=
+/p>
+<p class=3D"false"><span style=3D"font-size: 18px;">the recent past has dem=
+anded a lot from all of us, both privately and professionally.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">However, this has not d=
+iscouraged us from appreciating the positive that our industry has to offer=
+: The joy of creativity and exciting new products!</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Now, all manufacturers =
+have noticeably increased their prices due to the rise in raw material cost=
+s as well as immensely increased international freight costs. Besides, supp=
+liers=E2=80=99 general costs have also risen. For this reason, a price adju=
+stment on our part has now become inevitable in order to continue to provid=
+e you with high quality and remain competitive.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Price security is alway=
+s an important criterion for our customers =E2=80=93 so, accordingly, we ha=
+ve tried to keep price adjustments to a minimum.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Of course, we will cont=
+inue to run promotions that make participation attractive.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Our new prices will be =
+effective from the September 1st 2022.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">We thank you for your u=
+nderstanding and hope that the situation will soon ease again.</span></p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Thank you for the great=
+ cooperation.</span></p>
+<p class=3D"false">&nbsp;</p>
+<p class=3D"false"><span style=3D"font-size: 18px;">Best regards,</span></p=
+>
+<p class=3D"false"><span style=3D"font-size: 18px;">Your ART SELECT team</s=
+pan></p>
+</div>
+<div>&nbsp;</div><!--#/html#--></td>
+															</tr></tbody></table></td><td style=3D"" class=3D"wrapper cr=
+ed_is_frame last" valign=3D"top">
+													<table class=3D"columns six" style=3D"width: 100%;" cellpaddin=
+g=3D"0" cellspacing=3D"0"><tbody><tr><td style=3D"padding: 5px;" class=3D"t=
+ext" valign=3D"top"><!--#html#--><div><br><br><br><br><br><br><br></div><!-=
+-#/html#--></td>
+															</tr></tbody></table></td>
+											</tr>
+  </tbody>
+</table><!--#/loopitem#-->
+<!--#loopitem#--><a data-title=3D"" id=3D"cra-83361884346" name=3D"cra-8336=
+1884346" data-visible=3D"true"></a><table class=3D"row" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+	<tr>
+		<td class=3D"wrapper last" valign=3D"top">
+			<table class=3D"twelve columns" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%">
+			  <tr>
+			    <td valign=3D"top" style=3D"padding:5px">
+			    	<!--#html#--><hr class=3D"editable" style=3D"background: transparen=
+t;" noshade=3D"noshade" size=3D"1"><!--#/html#-->
+				</td>
+			  </tr>
+			</table>
+		</td>
+	</tr>
+</table><!--#/loopitem#-->
+
+
+<!--#loopitem#--><a data-title=3D"" id=3D"cra-62870715651" name=3D"cra-6287=
+0715651" data-visible=3D"true"></a><table class=3D"row" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+	<tr>
+		<td class=3D"wrapper last" valign=3D"top">
+			<table class=3D"twelve columns" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%">
+			  <tr>
+			    <td valign=3D"top" style=3D"padding:5px" class=3D"text">
+					<!--#html#--><div align=3D"center"><span style=3D"font-size: 1.4em; co=
+lor: #ff0000;"><strong><br></strong></span><span style=3D"font-size: 1.6em;=
+ color: rgb(255, 0, 0);"><strong>Bei Fragen rufen Sie uns gerne an.</strong=
+></span><br><br><span style=3D"font-size: 1.2em;"><strong>Bestell- und Info=
+telefon: 04131 24150<br></strong><a href=3D"mailto:info@artselect.de" targe=
+t=3D"_blank" rel=3D"noopener noreferrer"><br>info@artselect.de</a></span><b=
+r><br></div><!--#/html#-->
+				</td>
+			  </tr>
+			</table>
+		</td>
+	</tr>
+</table><!--#/loopitem#-->
+<!--#loopitem#--><a data-title=3D"" id=3D"cra-51207817019" name=3D"cra-5120=
+7817019" data-visible=3D"true"></a><table class=3D"row" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+	<tr>
+		<td class=3D"wrapper last" valign=3D"top">
+			<table class=3D"twelve columns" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%">
+			  <tr>
+			    <td valign=3D"top" style=3D"padding:5px">
+			    	<!--#html#--><hr class=3D"editable" style=3D"background: transparen=
+t;" noshade=3D"noshade" size=3D"1"><!--#/html#-->
+				</td>
+			  </tr>
+			</table>
+		</td>
+	</tr>
+</table><!--#/loopitem#-->
+<!--#loopitem#--><a data-title=3D"" id=3D"cra-79146324982" name=3D"cra-7914=
+6324982" data-visible=3D"true"></a><table class=3D"row" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+	<tr>
+		<td class=3D"wrapper last" valign=3D"top">
+			<table class=3D"twelve columns" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%">
+			  <tr>
+			    <td valign=3D"top" style=3D"padding:5px" class=3D"text">
+			    <center>
+					<!--#image#--><img class=3D"center" src=3D"https://files.crsend.com/10=
+4000/104086/images/NL_Fuss_05_2021.jpg" align=3D"middle" border=3D"0" heigh=
+t=3D"190" width=3D"750" style=3D"border-width: 0px;"><!--#/image#-->
+				</center>
+				</td>
+			  </tr>
+			</table>
+		</td>
+	</tr>
+</table><!--#/loopitem#-->
+<!--#loopitem#--><a data-title=3D"" id=3D"cra-82931633852" name=3D"cra-8293=
+1633852" data-visible=3D"true"></a><table class=3D"row" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+	<tr>
+		<td class=3D"wrapper last" valign=3D"top">
+			<table class=3D"twelve columns" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%">
+			  <tr>
+			    <td valign=3D"top" style=3D"padding:5px">
+			    	<!--#html#--><hr class=3D"editable" style=3D"background: transparen=
+t;" noshade=3D"noshade" size=3D"1"><!--#/html#-->
+				</td>
+			  </tr>
+			</table>
+		</td>
+	</tr>
+</table><!--#/loopitem#-->
+<!--#loopitem#--><a data-title=3D"" id=3D"cra-50513294943" name=3D"cra-5051=
+3294943" data-visible=3D"true" class=3D"cred-index-anchor"></a><table class=
+=3D"row cred_loopitem_multiple" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%">
+  <tbody>
+    <tr><td class=3D"wrapper last cred_is_frame" valign=3D"top" style=3D"">
+			<table class=3D"twelve columns" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%"><tbody><tr><td valign=3D"top" style=3D"padding:5px" class=3D"tex=
+t">
+					<!--#html#--><div align=3D"center">Es gelten die AGBs der ART SELECT G=
+mbH &amp; Co KG L=C3=BCneburg (siehe <a href=3D"https://nam12.safelinks.pro=
+tection.outlook.com/?url=3Dhttp%3A%2F%2Fmailing.artselect-partner.com%2Fc%2=
+F74196016%2F1991c75144f-rg58pz&amp;data=3D05%7C01%7C%7C82f83b1ed025457d736e=
+08da76e43f6e%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C63795301992750698=
+1%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1ha=
+WwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=3D9mrKcHAkE56QLJCxo31bB973RHANQ=
+gj2hkROTGauaLo%3D&amp;reserved=3D0" originalsrc=3D"http://mailing.artselect=
+-partner.com/c/74196016/1991c75144f-rg58pz" shash=3D"yBej9X3KJZP9z5QEocfXYp=
+vSvL4LRNIWAYK+0ZGbLdSOtIkeWS8nu3iIjS036Bxvgg2mVUIhWMnTBEk6cz6ZTIJi3BJON32tG=
+1bUuPztOgLc5JDOCbWNjQ778Z9akyx5DpDqt6H7WPF/Rw96VgteVl/nD9zJ+QafV4LqQQNzIw4=
+=3D" target=3D"_blank" rel=3D"noopener noreferrer">AGB</a>)&nbsp;Preise ver=
+stehen sich rein netto zzgl. der gesetzlichen MwSt. und sind nicht mit ande=
+ren Aktionsangeboten kombinierbar</div><!--#/html#-->
+				</td>
+			  </tr></tbody></table></td>
+	</tr>
+  </tbody>
+</table><!--#/loopitem#-->
+<!--#loopitem#--><a data-title=3D"" id=3D"cra-66653029480" name=3D"cra-6665=
+3029480" data-visible=3D"true"></a><table class=3D"row" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+	<tr>
+		<td class=3D"wrapper last" valign=3D"top">
+			<table class=3D"twelve columns" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%">
+			  <tr>
+			    <td valign=3D"top" style=3D"padding:5px">
+			    	<!--#html#--><hr class=3D"editable" style=3D"background: transparen=
+t;" noshade=3D"noshade" size=3D"1"><!--#/html#-->
+				</td>
+			  </tr>
+			</table>
+		</td>
+	</tr>
+</table><!--#/loopitem#-->
+<!--#/loop#-->
+									</td>
+			</tr>
+		 =20
+            <tr>
+				<td style=3D"">
+              <!-- content start -->
+
+                <table class=3D"row">
+                  <tr>
+                    <td class=3D"wrapper" style=3D"padding:0px;">
+
+                      <table data-cr-edit=3D"Left Content" id=3D"crLeftCont=
+ent" style=3D"">
+                        <tr>
+                          <td>
+						  	<!--#loop#--><!-- loop3 --><!--#loopitem#--><a data-title=3D"" id=
+=3D"cra-93427881039" name=3D"cra-93427881039" data-visible=3D"true"></a><!-=
+- loop3 --><!--#/loopitem#-->
+<!--#/loop#-->
+                          =20
+
+                          </td>
+                          <td class=3D"expander"></td>
+                        </tr>
+                      </table>
+
+                    </td>
+                    <td class=3D"wrapper last" style=3D"padding: 0px;">
+
+                      <table data-cr-edit=3D"Right Content" id=3D"crRightCo=
+ntent" style=3D"">
+                        <tr>
+                          <td>
+						  	<!--#loop#--><!-- loop4 --><!--#loopitem#--><a data-title=3D"" id=
+=3D"cra-60941601824" name=3D"cra-60941601824" data-visible=3D"true"></a><!-=
+- loop4 --><!--#/loopitem#-->
+<!--#/loop#-->
+                          </td>
+                          <td class=3D"expander"></td>
+                        </tr>
+                      </table>
+
+                   =20
+
+                    </td>
+                  </tr>
+                </table>
+               =20
+               =20
+              </td>
+            </tr>
+          </table>
+			<p style=3D"text-align: center;" class=3D"text"><!--#unsubscribe#--><!--=
+[unsubscribe]--> Wenn Sie diese E-Mail (an: hdk-versand@outlook.de) nicht m=
+ehr empfangen m=C3=B6chten, k=C3=B6nnen Sie diese <a href=3D"https://nam12.=
+safelinks.protection.outlook.com/?url=3Dhttp%3A%2F%2Fmailing.artselect-part=
+ner.com%2Frmftlp.php%3Fcid%3D0%26mid%3D13778783%26h%3D0-1991c75144f-rg58pz&=
+amp;data=3D05%7C01%7C%7C82f83b1ed025457d736e08da76e43f6e%7C84df9e7fe9f640af=
+b435aaaaaaaaaaaa%7C1%7C0%7C637953019927506981%7CUnknown%7CTWFpbGZsb3d8eyJWI=
+joiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%=
+7C&amp;sdata=3Dnv8ioYzpbKLb%2BUGKCuhv6mqYYClNH4c%2BFI%2BAl8j7hTM%3D&amp;res=
+erved=3D0" originalsrc=3D"http://mailing.artselect-partner.com/rmftlp.php?c=
+id=3D0&amp;mid=3D13778783&amp;h=3D0-1991c75144f-rg58pz" shash=3D"c3wcHPBOij=
+YQnlwQ/zcP1xMtdF5oF7lgxU7KjOIpTQOBeuGeHfFxgbjzSCmz/vKU0ImKcoHRAzOOBeXTWUMgY=
+28WBJmFZAeuP223G/ga2Q+pmMUadaRRTMPa3lEdTQsi2nAIG4zX3JUs5m0Y9akngouvXijD8WdB=
+5BdMdNzP32A=3D"><strong>hier</strong></a> kostenlos abbestellen. <!--/[unsu=
+bscribe]--><!--#/unsubscribe#--></p>
+						<p>&nbsp;</p>
+						<p class=3D"text"><!--#aboutus#-->ART SELECT<br> <br>Sch=C3=BCtzenstr=
+a=C3=9Fe 22 <br>21407 Deutsch Evern<br>Deutschland<br><br><br>news@artselec=
+t.de<br><br>Tel.: 04131 24150<br>Fax: 04131 24155<!--#/aboutus#--></p>
+					</center>
+        </center>
+			</td>
+		</tr>
+	</table>
+=09
+=09
+	=09
+	=09
+	=09
+	=09
+	<img src=3D"https://stats-eu2.crsend.com/stats/mc_104086_13778783_1991c751=
+44f-rg58pz.gif" border=3D"0" alt=3D"" height=3D"1" width=3D"1"></body>
+	</html>=
+
+--b39a7a9c8f764b7da7525fca0694ec5cd1b31f652a5376943d958ac7d226--

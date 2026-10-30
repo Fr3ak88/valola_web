@@ -1,0 +1,568 @@
+Received: from AM9P193MB0919.EURP193.PROD.OUTLOOK.COM (2603:10a6:20b:1f4::13)
+ by PAXP193MB1902.EURP193.PROD.OUTLOOK.COM with HTTPS; Fri, 3 Jun 2022
+ 06:30:54 +0000
+Received: from AS9PR06CA0268.eurprd06.prod.outlook.com (2603:10a6:20b:45f::19)
+ by AM9P193MB0919.EURP193.PROD.OUTLOOK.COM (2603:10a6:20b:1f4::13) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.5314.12; Fri, 3 Jun
+ 2022 06:30:54 +0000
+Received: from VI1EUR04FT015.eop-eur04.prod.protection.outlook.com
+ (2603:10a6:20b:45f:cafe::79) by AS9PR06CA0268.outlook.office365.com
+ (2603:10a6:20b:45f::19) with Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.5314.14 via Frontend
+ Transport; Fri, 3 Jun 2022 06:30:53 +0000
+Authentication-Results: spf=pass (sender IP is 136.147.186.30)
+ smtp.mailfrom=bounce.email2.office.com; dkim=pass (signature was verified)
+ header.d=email2.office.com;dmarc=pass action=none
+ header.from=email2.office.com;compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of bounce.email2.office.com
+ designates 136.147.186.30 as permitted sender)
+ receiver=protection.outlook.com; client-ip=136.147.186.30;
+ helo=mta30.email2.microsoft.com; pr=C
+Received: from mta30.email2.microsoft.com (136.147.186.30) by
+ VI1EUR04FT015.mail.protection.outlook.com (10.152.28.148) with Microsoft SMTP
+ Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.5314.12 via Frontend Transport; Fri, 3 Jun 2022 06:30:53 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:74699F980320F144F0D02A13D28080D1AEBB028A7C0A57329C32B1A144C6208F;UpperCasedChecksum:C8C96BE079E3060F50F1775F68F815C3AE4D88061E9EB3FD5E5B8A63434A1936;SizeAsReceived:1522;Count:16
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=200608; d=email2.office.com;
+ h=From:To:Subject:Date:List-Help:MIME-Version:Reply-To:List-ID:
+ X-CSA-Complaints:Message-ID:Content-Type; i=Microsoft@email2.office.com;
+ bh=H9SwjxjvcPaw9gXhC5ubBx8TaXMVj0cCfdNZPdpOgCQ=;
+ b=mrMvs5fd0hnOv5kicfrvFbsNvD2q8ZNOdPZjXvn34uXr7fBqh95ImupkXrPxpBNPgty7rP9n3Kjg
+   AKdrd1Yh47S02o7ZCQOdBkAeDrq5wm9ZsGIU3325clq7r5ePmE+2G4eB/eow19kZwQEcw3B7zrQa
+   rujHVQ1IXRLfzm4qVz4=
+Received: by mta30.email2.microsoft.com id hj6l9q2fmd4g for <hdk-versand@outlook.de>; Fri, 3 Jun 2022 06:30:53 +0000 (envelope-from <bounce-27_HTML-1244300004-136136-7231649-1160@bounce.email2.office.com>)
+From: "Microsoft" <Microsoft@email2.office.com>
+To: <hdk-versand@outlook.de>
+Subject: =?UTF-8?Q?=C3=84nderung_bei_Excel_in_Microsoft_365?=
+Date: Fri, 03 Jun 2022 00:30:53 -0600
+List-Help: <https://click.email2.office.com/subscription_center.aspx?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiI3MjMxNjQ5IiwicyI6IjEyNDQzMDAwMDQiLCJsaWQiOiIyNyIsImoiOiIxMzYxMzYiLCJqYiI6IjExNjAiLCJkIjoiNzAxNzUifQ.x17WizNOoEYiVnXYqPabjTVmWB-NOMbVd64O1FU39gY>
+x-CSA-Compliance-Source: SFMC
+Reply-To: "NoReply" <reply-fecb15737365077b-27_HTML-1244300004-7231649-1160@email2.office.com>
+List-ID: <7227041.xt.local>
+X-CSA-Complaints: csa-complaints@eco.de
+X-SFMC-Stack: 7
+x-job: 7231649_136136
+Message-ID: <4cf6c7df-bbee-4cf9-a78f-d14acebca35d@atl1s07mta2728.xt.local>
+Content-Type: multipart/alternative;
+	boundary="sgn5WJelxNAo=_?:"
+X-IncomingHeaderCount: 16
+Return-Path: bounce-27_HTML-1244300004-136136-7231649-1160@bounce.email2.office.com
+X-MS-Exchange-Organization-ExpirationStartTime: 03 Jun 2022 06:30:53.8689
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 69360fb1-dee8-4b2f-6318-08da452a9c3f
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-Exchange-Organization-AuthSource: VI1EUR04FT015.eop-eur04.prod.protection.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 6/3/2022 5:50:18 AM
+X-MS-Office365-Filtering-Correlation-Id: 69360fb1-dee8-4b2f-6318-08da452a9c3f
+X-MS-TrafficTypeDiagnostic: AM9P193MB0919:EE_
+X-MS-Exchange-EOPDirect: true
+X-Sender-IP: 136.147.186.30
+X-SID-PRA: MICROSOFT@EMAIL2.OFFICE.COM
+X-SID-Result: PASS
+X-MS-Exchange-Organization-PCL: 2
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: 1
+X-Microsoft-Antispam: BCL:0;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 03 Jun 2022 06:30:53.5095
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 69360fb1-dee8-4b2f-6318-08da452a9c3f
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: VI1EUR04FT015.eop-eur04.prod.protection.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: AM9P193MB0919
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.4703720
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.5314.015
+X-Microsoft-Antispam-Mailbox-Delivery:
+	abwl:0;wl:0;pcwl:0;kl:0;iwl:0;ijl:0;dwl:0;dkl:0;rwl:0;ucf:0;jmr:0;ex:0;auth:1;dest:I;ENG:(5062000285)(90000117)(90010023)(91010020)(91040095)(5061607266)(5061608174)(9050020)(9100338)(4810004)(4910013)(9575002)(10195002)(9320005);
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0xO0Q9MTtHRD0xO1NDTD0z
+X-Microsoft-Antispam-Message-Info:
+	=?iso-8859-1?Q?wwJfWJe81KPpeadMHNTVZICIMsJTX2TQfRUDC7ri+JIj8J4X/EDGVoONHw?=
+ =?iso-8859-1?Q?pw46WJ+w6pk1OIeGQ199U90pNQ6meUaETzNOc6duMcyyhoOO1k4zWKX5lX?=
+ =?iso-8859-1?Q?k/mRL/EiC/Mfba+iStgcxxWrZL446Oyx85waw7jHHxHTkk8wRbebhLbeuk?=
+ =?iso-8859-1?Q?nDI1Uu60MDYemE+ZSyeetW5hzgkpHGmyVchZzi5GSDU3FQh7905wJdhAJp?=
+ =?iso-8859-1?Q?nBgxfXUNsfMUK3Js8zLdNA2v7OaEZyfZaz/vFPkKPpi4qHSv/3e8mHuMbM?=
+ =?iso-8859-1?Q?R/bqkmKSl3dhy+StXD18H3imKyHK8M38lvF8Enl12GazoD39H/yiHORYS2?=
+ =?iso-8859-1?Q?zT00RfHKFvDcwYQMnKO08CtJRivoqTvX+37OqO5bl62ka5Vpb2/lpLiaIV?=
+ =?iso-8859-1?Q?8ylIX4qslLgmm/i6mrpvK5m91bDMdK0OwXgqJZdBRIKhyweVYPwe49t5S+?=
+ =?iso-8859-1?Q?NCsWDYs6f43ZGwqVgYJu9SkhGEw5furvlmZ8KESL0WHv/FhtGW74Os/9fB?=
+ =?iso-8859-1?Q?1zhQia8nFBVniJK4jZb+buXVVfSE1oi8fbt7pWVOFb0HVzMf59cdi3F8sa?=
+ =?iso-8859-1?Q?ZpraiTTBR+r496g9iDYGh1c3S9PPHPCcwXbrtauTZ4NouYQ0zQAav6u+PX?=
+ =?iso-8859-1?Q?y1dxEh1BDP6OqxjT81FP0S/R+ppYSd0hm8D25ZCcUnmEIsWYMEbsU3eaom?=
+ =?iso-8859-1?Q?gEw4koQ+zGNwYs9AlMgnGMJunasxz66yse77ijQ0Ay0KYu8WgNAP8OEb27?=
+ =?iso-8859-1?Q?aK1/mHlVVFLrMM5t4Chl/RZDCj1nmUSlGN+cC0n4x7pAjY3AEM8cF1YjH4?=
+ =?iso-8859-1?Q?L10sZ2aayqg6JIC+NqNrveN2Hm80yQxwDQcGWh1YHr/3BMTfAC6QnYBep8?=
+ =?iso-8859-1?Q?ORZDzCyMPI8J4p3Ybnu3K747qBBNkgRUtcJXWwMrVtXXOLi02xJ0JjwrtL?=
+ =?iso-8859-1?Q?ENIGkP0Rp3BBC1yBofEdCG2S3RWWHOZeu/aVgWPdIVv8t+xcDSdVQmXz9m?=
+ =?iso-8859-1?Q?h4NTY30kL0FZYd4AuMAMpvS5EaUO00Onspp+gAn04tlVE9Lt7veUfkidtc?=
+ =?iso-8859-1?Q?cqTJ3NJE/3GdLbLtfw5TruwRWN091sY4z5K+PFN1/gRlI85/sRnyW+xc5G?=
+ =?iso-8859-1?Q?115hUTV92Yt1dvMFbZcwuPuxPyeHhg7Hhgxn0P2irR0h4V377UBH6on+RA?=
+ =?iso-8859-1?Q?P3eJmDrDut+OYvWOOR5yD1oqYU8Wm+Ji6e2LioZqfQ2MYe2U4bmLSySd0b?=
+ =?iso-8859-1?Q?ma9YeMpg7RCg+zxGfVPGg9jbOSNO6Sw40aRh4ZC0CmjCRdS/m83Au5LLEd?=
+ =?iso-8859-1?Q?cu+jUCA2e1cU2EarIQU/QPJnNgz+acyy6BKAaluaIWs5dYaGFfc2+KS2N2?=
+ =?iso-8859-1?Q?anF23tven3IrudPAU7ct0/xdvdFbnmhwzTvIKzirViBCetPNJM0VdKMIFG?=
+ =?iso-8859-1?Q?laFsNDbuhHfuSUa17phdq9u0+J4nX3MsJDed9GhP6cG+8PTF6zWZSgmiL1?=
+ =?iso-8859-1?Q?jnDX51McjuhHGQBPAAc5WYiQOzPlKt9gs1SKJZHmLQ1B5vAToKJTP9YcQj?=
+ =?iso-8859-1?Q?q0v4g2ONRzKZ2NqLV8QnfQ3X1ZgE4LUTOO4A26UhXuKOgT1kRU8Z3uu9wz?=
+ =?iso-8859-1?Q?Mp9+CZlwoiz+ZP9U+nJDjwgDW4/4/pDKOIvxhgU3qaLfP7b/oWB4IxlQ?=
+ =?iso-8859-1?Q?=3D=3D?=
+MIME-Version: 1.0
+
+--sgn5WJelxNAo=_?:
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Änderung bei Excel in Microsoft 365
+
+https://view.email2.office.com/?qs=258f561cf3061566dbab95858e2d999bd978040f2dede578791c7fec793db9646a248117e3acc46ce52ffcd9a58232231bf1ed2f5ef63122a624d6f558f7580a57a331425ca94ed5d9e234aee2bc5eb9 
+Im Browser anzeigen
+
+https://click.email2.office.com/?qs=7e584d4b166f9022ca95c9b8e8542ef595e968cbd2ae5522bb663c28144026d77d1dbdfa5b09dce1bb92f188501a2d7411334e8ab3caed2c 
+
+Microsoft arbeitet kontinuierlich an der Verbesserung Ihres <span style="white-space: nowrap;">Microsoft&nbsp;365</span>-Abonnements. Aus diesem Grund entfernen wir gelegentlich wenig genutzte Features und Extras. 
+
+
+
+
+ Ab dem 11. Juni 2023 werden wir den Support für <span style="white-space: nowrap;">
+https://click.email2.office.com/?qs=58fd937dde520025f5b1161c9d2631744120c3effaad7df2ca70ff16647c0ecf91dfaad849f44733ba8165e58806f9cc8db03dbac9e18ab9 
+Wolfram data types in Excel</span> einstellen. Sie können Ihre bestehenden Wolfram-Daten zwar beibehalten, aber Sie können keine neuen Wolfram-Datentypen hinzufügen, Daten aktualisieren, Links folgen, neue Images, Bilder anzeigen oder Vorlagen mit Wolfram-Daten herunterladen. Alle übrigen Datentypen funktionieren weiterhin wie gewohnt, einschließlich <span style="white-space: nowrap;">
+https://click.email2.office.com/?qs=58fd937dde520025ef48fdd074ab1056f2f1810b54b487b761aa7d3e27c0ceae2e7a2566029bf77d907dc46a0c78ca355af4326a73f61603 
+Organization data types</span> und <span style="white-space: nowrap;">
+https://click.email2.office.com/?qs=58fd937dde520025b25b738c2220b6cedf616bb30fc4b7e72ab18f39295be5173d3222f2d8e18db7609cafcf72437581a2ce0944addd7a7a 
+Power Query data types</span>.
+
+ 
+
+
+ Zur Erinnerung: Zu den <span style="white-space: nowrap;">
+https://click.email2.office.com/?qs=58fd937dde520025dbf582abb7617d9f3973e5c2644fbe1e877820b6ac498b85e10a2d9e4fe5e5e6bbc3f6e1005607f1af4d5d6a090203ea 
+your Microsoft 365 subscription benefits</span> gehören die Premium-Versionen von Word, Excel und PowerPoint, 1 TB OneDrive-Cloudspeicher zum Sichern von Dateien und Fotos, eine erweiterte IT-Sicherheit in OneDrive und Outlook sowie die Möglichkeit, während der gesamten Laufzeit Ihres Abonnements ohne zusätzliche Kosten per Chat oder Telefon mit dem Support in Kontakt zu treten, und vieles mehr.
+ 
+
+
+ Wenn Sie Ihr Microsoft 365-Abonnement nicht fortsetzen möchten, können Sie das Abonnement beenden, indem Sie sich in Ihrem Microsoft-Konto anmelden und die wiederkehrende Abrechnung deaktivieren. Weitere Informationen dazu finden Sie in unseren <span style="white-space: nowrap;">
+https://click.email2.office.com/?qs=58fd937dde5200258b9fb85166b4e3c095cfbd8044a06746314e88e35e63208a32becb70962ab22dcde32b71b085305f7cb780edad16da5a 
+FAQ</span>. Wenn Sie weitere Fragen haben, <span style="white-space: nowrap;">
+https://click.email2.office.com/?qs=58fd937dde520025735726a35fc54e360a69c6c6c41d60e4f2955dd8b4f130d0c2d210f6b46e4f65c0bd11ea81edf86ad8774b38e995911a 
+contact our support team</span>.
+ 
+
+
+
+
+ Diese E-Mail wurde von einem nicht überwachten Postfach gesendet.
+ 
+
+https://click.email2.office.com/?qs=7e584d4b166f90220c61c58fab2058fc5fac959e26b092d096c71b7319a3e1cd14de23034eb5c6428436b036cac1173e5f3d75f28ebb56c5b63729edccd4cede 
+Datenschutzerklärung | 
+https://click.email2.office.com/?qs=7e584d4b166f9022c74b381a3e8abfed7c10d7abab05dff4acaccf04030c9960a5f7a61e6ce9196121c56cb70a1f527c68e279e1231549cc0997e0ef8ea83672 
+Impressum
+
+ 
+
+
+
+
+ Microsoft Corporation, One Microsoft Way, Redmond, WA 98052
+ 
+
+https://click.email2.office.com/?qs=7e584d4b166f9022ca95c9b8e8542ef595e968cbd2ae5522bb663c28144026d77d1dbdfa5b09dce1bb92f188501a2d7411334e8ab3caed2c 
+
+
+
+
+
+
+--sgn5WJelxNAo=_?:
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="en" xml:lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="ROBOTS" content="NOINDEX, NOFOLLOW">
+    <meta name="referrer" content="no-referrer">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="date=no">
+    <meta name="format-detection" content="address=no">
+    <meta name="format-detection" content="email=no">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>Änderung bei Excel in Microsoft 365</title>
+
+<style media="all" type="text/css">
+  
+  #outlook a {padding:0;}
+  .ReadMsgBody {width:100%;} .ExternalClass{width:100%;}
+  .ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass font, .ExternalClass td, .ExternalClass div {line-height: 100%;}
+  body, table, td, a {-webkit-text-size-adjust:100%; -ms-text-size-adjust:100%;}
+  table, td {mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse: collapse;}
+  img {-ms-interpolation-mode:bicubic !important;}
+  .ExternalClass img[class^=Emoji] {width: 10px !important; height: 10px !important; display: inline !important;}
+  .ExternalClass .ecxhm {display: none !important;}
+  .ExternalClass .ecxhm2 {display: inline !important;}
+  
+  .appleBody a {color:#68440a; text-decoration: none;}
+  .appleFooter a {color:#999999; text-decoration: none;}
+  * [OWA] .outlookLink505050 span {color:#505050 !important; border-bottom-width:0 !important; border-bottom-style:none !important; cursor: default !important;}
+  * [OWA] .outlookLinkFFFFFF span {color:#ffffff !important; border-bottom-width:0 !important; border-bottom-style:none !important; cursor: default !important;}
+  .contextualExtensionHighlight, .ms-font-color-themePrimary, .ms-border-color-themePrimary {border-bottom-width:0 !important; border-bottom-style:none !important;}
+  a[x-apple-data-detectors] {color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important;}
+
+  
+  body { margin:0 !important; }
+  div[style*="margin: 16px 0"] { margin:0 !important; }
+  th { font-weight:normal; padding:0 }
+  body, div, span, td, p {Margin:0; padding:0;}
+  h1,h2,h3,h4,h5 {display:block; Margin: 0; padding: 0; font-size: inherit; font-weight: normal; color: inherit;}
+  img {border:0; height:auto; line-height:100%; outline:none; text-decoration:none; image-rendering: auto;}
+  table {border-collapse:collapse !important;}
+  table, th, td { font-weight:normal; }
+  body {height:100% !important; margin:0; padding:0; width:100% !important;}
+  a.tel, a.tel: link, a.tel:visited, a.tel:hover, a.tel:active {text-decoration: none !important; background-color: none !important; border: none !important; }
+  a.addr, a.addr: link, a.addr:visited, a.addr:hover, a.addr:active {text-decoration: none !important; background-color: none !important; border: none !important; }
+  a img {border:none;}
+  sup, sub { vertical-align: baseline; position: relative; top: -0.4em; }
+  sub { top: 0.4em; }
+  table[DIR="rtl"], table td[DIR="rtl"], table th[DIR="rtl"], span[DIR="rtl"], div[DIR="rtl"] {direction:RTL !important; unicode-bidi:embed !important;}
+  .brand a span {
+            color: #0078d7;
+        }
+  
+  #MessageViewBody, #MessageWebViewDiv { margin: 0 !important;  padding:0 !important; width:100% !important; }
+  
+</style>
+
+<style type="text/css">
+                html { width: 100%; min-width: 100%; overflow-x: hidden; padding: 0px; margin: 0px; } li {text-align:-webkit-match-parent; display:list-item;} body { width: 100% !important; min-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; background-color: #ffffff; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; } img { line-height: 100%; outline: none; text-decoration: none; border: none; height: auto; -ms-interpolation-mode: bicubic; } p { margin: 0 0 !important; } table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: collapse !important; } body, table, td, a { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; } .ReadMsgBody, .ExternalClass { width: 100%; background-color: #ffffff; }
+ .fullWidth { width: 500px; } .ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass font, .ExternalClass td, .ExternalClass div { line-height: 100%; } .ExternalClass a:visited, .ExternalClass span.ecxMsoHyperlinkFollowed { color: inherit; } div[style*="margin:16px 0"] { margin: 0 !important; } .phonefix, .phonefix a, .phonefix span a { color: #000000 !important; text-decoration: none; } .phonefix2 a, .phonefix2 span a { color: #717171 !important; text-decoration: none; } span.aBn { border: none; } button { display: block !important; } a { text-decoration: none; } a:visited { color: #0062b3 !important; } a > div { display: block !important; } a.fixLinkBlack:visited, .ExternalClass a.fixLinkBlack:visited { text-decoration: none !important; color: #100d0d !important; }
+ a.fixLinkGray, .ExternalClass a.fixLinkGray:visited { color: #717171 !important; } a.fixLinkWhite:visited, .ExternalClass a.fixLinkWhite:visited { text-decoration: none !important; color: #ffffff !important; } a.fixLinkBlue:visited, .ExternalClass a.fixLinkBlue:visited { color: #0078d7 !important; } a.fixLinkDarkBLue, .ExternalClass a.fixLinkDarkBLue:visited { color: #2947a9 !important; }, a.fixLinkGreen, .ExternalClass a.fixLinkGreen:visited { color: #008272 !important; } a[x-apple-data-detectors] { text-decoration: none !important; color: inherit !important; } #outlook a { padding: 0; text-decoration: none !important; } span.MsoHyperlink { mso-style-priority: 99; color: inherit; } span.MsoHyperlinkFollowed { mso-style-priority: 99; color: inherit; } .yshortcuts a { border-bottom: none
+ !important; } span.MsoHyperlink { mso-style-priority: 99 !important; color: inherit !important; } span.MsoHyperlinkFollowed { mso-style-priority: 99 !important; color: inherit !important; } body.theme-main { font-family: SegoeUI, "Segoe UI", Segoe, "Helvetica Neue", "Helvetica","Arial","sans-serif"; font-size: 16px; line-height: 20px; background: #333; font-weight: 400; }
+                @media screen { @font-face { font-family: "SegoeUI"; font-weight: 300; src: local("Segoe UI Regular"), local("Segoe Regular"), local("Segoe WP"), url("//i.s-microsoft.com/fonts/segoe-ui/westeuropean/normal/latest.eot?#iefix") format("embedded-opentype"), url("//i.s-microsoft.com/fonts/segoe-ui/westeuropean/normal/latest.woff") format("woff"), url("//i.s-microsoft.com/fonts/segoe-ui/westeuropean/normal/latest.ttf") format("truetype"), url("//i.s-microsoft.com/fonts/segoe-ui/westeuropean/normal/latest.svg#web") format("svg"); } @font-face { font-family: "SegoeUI"; font-weight: 500; src: local("Segoe UI"), local("Segoe"), local("Segoe WP"), url("//i.s-microsoft.com/fonts/segoe-ui/westeuropean/normal/latest.eot?#iefix") format("embedded-opentype"),
+ url("//i.s-microsoft.com/fonts/segoe-ui/westeuropean/normal/latest.woff") format("woff"), url("//i.s-microsoft.com/fonts/segoe-ui/westeuropean/normal/latest.ttf") format("truetype"), url("//i.s-microsoft.com/fonts/segoe-ui/westeuropean/normal/latest.svg#web") format("svg"); } }
+                @media only screen and (max-width:599px) { .responsive-cont { width: 94.1% !important; min-width: 320px !important; max-width: 599px !important; } 
+    
+    li::marker {font-size: 3vw !important;}
+    
+    .ul-margin-20 {margin: 0.1vw !important;} .padding-top-00 { padding-top: 0vw !important; } .padding-top-04 { padding-top: 0.6vw !important; } .padding-top-08 { padding-top: 1.3vw !important; } .padding-top-12 { padding-top: 1.9vw !important; } .padding-top-16 { padding-top: 2.4vw !important; } .padding-top-20 { padding-top: 3.1vw !important; } .padding-top-24 { padding-top: 3.8vw !important; } .padding-top-28 { padding-top: 4.4vw !important; } .padding-top-32 { padding-top: 5vw !important; } .padding-top-36 { padding-top: 5.7vw !important; } .padding-top-40 { padding-top: 6.3vw !important; } .padding-top-44 { padding-top: 6.9vw !important; } .padding-top-48 { padding-top: 7.5vw !important; } .padding-top-52 { padding-top: 8.1vw !important; } .padding-top-56 { padding-top: 8.7vw
+ !important; } .padding-top-60 { padding-top: 9.4vw !important; } .padding-top-64 { padding-top: 10.1vw !important; } .padding-right-00 { padding-right: 0px !important; } .padding-right-04 { padding-right: 0.6vw !important; } .padding-right-08 { padding-right: 1.3vw !important; } .padding-right-12 { padding-right: 1.9vw !important; } .padding-right-16 { padding-right: 2.4vw !important; } .padding-right-20 { padding-right: 3.1vw !important; } .padding-right-24 { padding-right: 3.8vw !important; } .padding-right-28 { padding-right: 4.4vw !important; } .padding-right-32 { padding-right: 5vw !important; } .padding-right-36 { padding-right: 5.7vw !important; } .padding-right-40 { padding-right: 6.3vw !important; } .padding-right-44 { padding-right: 6.9vw !important; } .padding-right-48 {
+ padding-right: 7.5vw !important; } .padding-right-52 { padding-right: 8.1vw !important; } .padding-right-56 { padding-right: 8.7vw !important; } .padding-right-60 { padding-right: 9.4vw !important; } .padding-bottom-00 { padding-bottom: 0vw !important; } .padding-bottom-04 { padding-bottom: 0.6vw !important; } .padding-bottom-08 { padding-bottom: 1.3vw !important; } .padding-bottom-12 { padding-bottom: 1.9vw !important; } .padding-bottom-16 { padding-bottom: 2.4vw !important; } .padding-bottom-20 { padding-bottom: 3.1vw !important; } .padding-bottom-24 { padding-bottom: 3.8vw !important; } .padding-bottom-28 { padding-bottom: 4.4vw !important; } .padding-bottom-32 { padding-bottom: 5vw !important; } .padding-bottom-36 { padding-bottom: 5.7vw !important; } .padding-bottom-40 {
+ padding-bottom: 6.3vw !important; } .padding-bottom-44 { padding-bottom: 6.9vw !important; } .padding-bottom-48 { padding-bottom: 7.5vw !important; } .padding-bottom-52 { padding-bottom: 8.1vw !important; } .padding-bottom-56 { padding-bottom: 8.7vw !important; } .padding-bottom-60 { padding-bottom: 9.4vw !important; } .padding-left-00 { padding-left: 0vw !important; } .padding-left-04 { padding-left: 0.6vw!important; } .padding-left-08 { padding-left: 1.3vw !important; } .padding-left-12 { padding-left: 1.9vw !important; } .padding-left-16 { padding-left: 2.4vw !important; } .padding-left-20 { padding-left: 3.1vw !important; } .padding-left-24 { padding-left: 3.8vw !important; } .padding-left-28 { padding-left: 4.4vw !important; } .padding-left-32 { padding-left: 5vw !important; }
+ .padding-left-36 { padding-left: 5.7vw !important; } .padding-left-40 { padding-left: 6.3vw !important; } .padding-left-44 { padding-left: 6.9vw !important; } .padding-left-48 { padding-left: 7.5vw !important; } .padding-left-52 { padding-left: 8.1vw !important; } .padding-left-56 { padding-left: 8.7vw !important; } .padding-left-60 { padding-left: 9.4vw !important; } .height-20 { height: 3.4vw!important; } .height-15 { height: 4.3vw !important; } .height-30 { height: 5.1vw !important; } .height-35 { height: 5.9vw !important; } .height-40 { height: 6.8vw !important; } .height-45 { height: 7.6vw !important; } .height-50 { height: 8.4vw !important; } .height-55 { height: 9.3vw !important; } .height-60 { height: 10.1vw !important; } .height-65 { height: 11vw !important; } .height-70 {
+ height: 11.8vw !important; } .height-75 { height: 12.6vw !important; } .height-80 { height: 13.5vw !important; } .height-85 { height: 14.3vw !important; } .height-90 { height: 15.1vw !important; } .height-95 { height: 16vw !important; } .height-100 { height: 16.8vw !important; } .height-125 { height: 21vw !important; } .height-150 { height: 25.1vw !important; } .height-175 { height: 29.3vw !important; } .height-200 { height: 33.5vw !important; } .font-size-12 { font-size: 2.2vw !important; } .font-size-14 { font-size: 2.4vw !important; } .font-size-16 { font-size: 2.6vw !important; } .font-size-18 { font-size: 3.0vw !important; } .font-size-20 { font-size: 3.3vw !important; } .font-size-22 { font-size: 3.6vw !important; } .font-size-24 { font-size: 4.0vw !important; } .font-size-26 {
+ font-size: 4.3vw !important; } .font-size-28 { font-size: 4.6vw !important; } .font-size-30 { font-size: 4.9vw !important; } .font-size-32 { font-size: 5.2vw !important; } .font-size-34 { font-size: 5.5vw !important; } .font-size-36 { font-size: 5.9vw !important; } .font-size-38 { font-size: 6.2vw !important; } .font-size-40 { font-size: 6.5vw !important; } .font-size-42 { font-size: 6.8vw !important; } .font-size-44 { font-size: 7.1vw !important; } .font-size-46 { font-size: 7.3vw !important; } .font-size-48 { font-size: 7.7vw !important; } .font-size-50 { font-size: 8.0vw !important; } .font-size-88 { font-size: 14.0vw !important; } .line-height-12 { line-height: 2.0vw !important; } .line-height-16 { line-height: 2.6vw !important; } .line-height-19 { line-height: 3.1vw !important; }
+ .line-height-20 { line-height: 3.3vw !important; } .line-height-24 { line-height: 4vw !important; } .line-height-28 { line-height: 4.4vw !important; } .line-height-31 { line-height: 5.0vw !important; } .line-height-32 { line-height: 5vw !important; } .line-height-36 { line-height: 5.7vw !important; } .line-height-40 { line-height: 6.3vw !important; } .line-height-44 { line-height: 6.9vw !important; } .line-height-48 { line-height: 7.5vw !important; } .line-height-50 { line-height: 8.0vw !important; } .line-height-52 { line-height: 8.1vw !important; } .line-height-56 { line-height: 8.7vw !important; } .line-height-92 { line-height: 14.3vw !important; } .responsive-table { width: 100% !important; min-width: 320px !important; max-width: 599px !important; } .responsive-img { width: 100%
+ !important; max-width: 599px !important; display: block !important; height: auto !important; } .responsive-logo { width: 100% !important; max-width: 204px !important; display: block !important; height: auto !important; } .responsive-logo-footer { width: 100% !important; max-width: 158px !important; display: block !important; height: auto !important; } .responsive-line { width: 46px !important; height: 164px !important; vertical-align: middle !important; } .responsive-icon { width: 100% !important; max-width: 250px !important; display: block !important; height: auto !important; } .responsive-star { width: 18.7px !important; height: 18.7px !important; } responsive-image-size-01 { max-width: 112px !important; height: 112px !important; } .image-icon-01 { width: 46px !important; height: 46px
+ !important; } .auto-height { height: 100% !important; } .responsive-ls { letter-spacing: 9.3px !important; } .social-icon-size-01 { height: 22.5px !important; width: 22.5px !important; } }
+                @media only screen and (max-width:499px) { .responsive-logo { width: 100% !important; max-width: 170px !important; display: block !important; height: auto !important; } .responsive-logo-footer { width: 100% !important; max-width: 130px !important; display: block !important; height: auto !important; } .responsive-line { width: 38px !important; height: 137px !important; vertical-align: middle !important; } .responsive-star { width: 15.6px !important; height: 15.6px !important; } .responsive-image-size-01 { max-width: 93px !important; height: 93px !important; } .image-icon-01 { width: 39px !important; height: 39px !important; } .responsive-ls { letter-spacing: 7.8px !important; } .social-icon-size-01 { height: 18.7px !important; width: 18.7px !important; } }
+                @media only screen and (max-width:415px) { .responsive-logo { width: 100% !important; max-width: 142px !important; display: block !important; height: auto !important; } .responsive-logo-footer { width: 100% !important; max-width: 110px !important; display: block !important; height: auto !important; } .responsive-line { width: 31px !important; height: 114px !important; vertical-align: middle !important; } .responsive-star { width: 13px !important; height: 13px !important; } .responsive-image-size-01 { max-width: 78px !important; height: 78px !important; } .image-icon-01 { width: 32px !important; height: 32px !important; } .responsive-ls { letter-spacing: 6.5px !important; } .social-icon-size-01 { height: 15.5px !important; width: 15.5px !important; } .font-size-12 {
+ font-size: 2.3vw !important; } .font-size-14 { font-size: 2.4vw !important; } .font-size-16 { font-size: 2.6vw !important; } .font-size-18 { font-size: 3vw !important; } .font-size-20 { font-size: 3.3vw !important; } .font-size-22 { font-size: 3.6vw !important; } .font-size-24 { font-size: 4vw !important; } .font-size-26 { font-size: 4.3vw !important; } .font-size-28 { font-size: 4.6vw !important; } .font-size-30 { font-size: 4.9vw !important; } .font-size-32 { font-size: 5.2vw !important; } .font-size-34 { font-size: 5.5vw !important; } .font-size-36 { font-size: 5.9vw !important; } .font-size-38 { font-size: 6.2vw !important; } .font-size-40 { font-size: 6.5vw !important; } .font-size-42 { font-size: 6.8vw !important; } .font-size-44 { font-size: 7.1vw !important; } .font-size-46 {
+ font-size: 7.4vw !important; } .font-size-48 { font-size: 7.7vw !important; } .font-size-50 { font-size: 8vw !important; } .font-size-88 { font-size: 14vw !important; } .line-height-12 { line-height: 2.4vw !important; } .line-height-16 { line-height: 2.9vw !important; } .line-height-20 { line-height: 3.6vw !important; } .line-height-24 { line-height: 4.3vw !important; } .line-height-28 { line-height: 4.9vw !important; } .line-height-32 { line-height: 5.5vw !important; } .line-height-36 { line-height: 6.2vw !important; } .line-height-40 { line-height: 6.8vw !important; } .line-height-44 { line-height: 7.5vw !important; } .line-height-48 { line-height: 8vw !important; } .line-height-52 { line-height: 8.6vw !important; } .line-height-56 { line-height: 9.2vw !important; } .line-height-92 {
+ line-height: 14.8vw !important; }
+    .brand a span {
+            color: #0078d7;
+        }
+    }
+ </style>
+<style media="screen" type="text/css">
+  @media screen and (max-width: 497px)  {
+    .container {width:100% !important; min-width:300px !important; max-width:480px !important; margin: 0; padding:0; word-wrap:normal;}
+    .container table {width:100% !important;}
+    .mobile-full-width {width: 100% !important; min-width: 300px !important;}
+    .hide {display:none !important; width: 0px; min-width: 0px; height: 0px; line-height: 0px;}
+    .heightauto { height:auto !important;}
+    .height1 { height:1px;}
+    .mobile-shown, .mobile-shown div {display: block !important; overflow: visible !important; width: auto !important; max-height:inherit !important; height:auto !important; visibility: visible !important;}
+    .drop {display:block !important; width: 100% !important;}
+    .photo img {width:100% !important; height:auto !important;}
+    .photo80 img {width:80% !important; height:auto !important;}
+    .photo50 img {width:50% !important; height:auto !important;}
+    .photo35 img {width:35% !important; height:auto !important;}
+    .buttonblck table {width:auto !important;}
+    .mobile-center table, .mobile-center, .mobile-center img {text-align: center !important; margin: 0 auto !important;}
+    .mobile-left table, .mobile-left, .mobile-left img {text-align: left !important;}
+    .mobile-no-padding {padding: 0px !important;}
+    .mobile-no-side-padding, .mobile-side-padding-0 {padding-left: 0px !important; padding-right: 0px !important;}
+    .mobile-no-top-padding {padding-top: 0px !important;}
+    .mobile-no-bottom-padding, .mobile-bottom-padding-0 {padding-bottom: 0px !important;}
+    .mobile-side-padding-5 {padding-left: 5px !important; padding-right: 5px !important;}
+    .mobile-side-padding-10 {padding-left: 10px !important; padding-right: 10px !important;}
+    .mobile-side-padding-15 {padding-left: 15px !important; padding-right: 15px !important;}
+    .mobile-side-padding-20 {padding-left: 20px !important; padding-right: 20px !important;}
+    .mobile-side-padding-25 {padding-left: 25px !important; padding-right: 25px !important;}
+    .mobile-side-padding-30 {padding-left: 30px !important; padding-right: 30px !important;}
+    .mobile-side-padding-35 {padding-left: 35px !important; padding-right: 35px !important;}
+    .mobile-side-padding-40 {padding-left: 40px !important; padding-right: 40px !important;}
+    .mobile-side-padding-45 {padding-left: 45px !important; padding-right: 45px !important;}
+    .mobile-side-padding-50 {padding-left: 50px !important; padding-right: 50px !important;}
+    .mobile-left-padding-10 {padding-left: 10px !important;}
+    .mobile-left-padding-20 {padding-left: 20px !important;}
+    .mobile-left-padding-30 {padding-left: 30px !important;}
+    .mobile-left-padding-40 {padding-left: 40px !important;}
+    .mobile-left-padding-50 {padding-left: 50px !important;}
+    .mobile-right-padding-10 {padding-right: 10px !important;}
+    .mobile-right-padding-20 {padding-right: 20px !important;}
+    .mobile-right-padding-30 {padding-right: 30px !important;}
+    .mobile-right-padding-40 {padding-right: 40px !important;}
+    .mobile-right-padding-50 {padding-right: 50px !important;}
+    .mobile-top-padding-10 {padding-top: 10px !important;}
+    .mobile-top-padding-20 {padding-top: 20px !important;}
+    .mobile-top-padding-21 {padding-top: 21px !important;}
+    .mobile-top-padding-30 {padding-top: 30px !important;}
+    .mobile-top-padding-40 {padding-top: 40px !important;}
+    .mobile-top-padding-50 {padding-top: 50px !important;}
+    .mobile-bottom-padding-10 {padding-bottom: 10px !important;}
+    .mobile-bottom-padding-15, .mobile-padding-bottom-15 {padding-bottom: 15px !important;}
+    .mobile-bottom-padding-20, .mobileimagepaddingbottom20 {padding-bottom: 20px !important;}
+    .mobile-bottom-padding-30 {padding-bottom: 30px !important;}
+    .mobile-bottom-padding-40 {padding-bottom: 40px !important;}
+    .mobile-bottom-padding-50 {padding-bottom: 50px !important;}
+    .mobile-font-56 {font-size: 56px !important; line-height: 61px !important;}
+    .mobile-font-40 {font-size: 40px !important; line-height: 45px !important;}
+    .mobile-font-37 {font-size: 37px !important; line-height: 47px !important;}
+    .mobile-width-174 { width: 174px !important; height:auto !important}
+    .mobile-width-171 { width: 171px !important; height:auto !important}
+    .mobile-width-156 { width: 156px !important; height:auto !important}
+    .mobile-width-133 { width: 133px !important; height:auto !important}
+    .mobile-width-129 { width: 129px !important; height:auto !important}
+    .mobile-width-118 { width: 118px !important; height:auto !important}
+    .mobile-width-117 { width: 117px !important; height:auto !important}
+    .mobile-width-112 { width: 112px !important; height:auto !important}
+    .mobile-width-110 { width: 110px !important; height:auto !important}
+    .mobile-width-103 { width: 103px !important; height:auto !important}
+    .mobile-width-100 { width: 100px !important; height:auto !important}
+    .mobile-width-98 { width: 98px !important; height:auto !important}
+    .mobile-width-89 { width: 89px !important; height:auto !important}
+    .mobile-width-88 { width: 88px !important; height:auto !important}
+    .mobile-width-87 { width: 87px !important; height:auto !important}
+    .mobile-width-86 { width: 86px !important; height:auto !important}
+    .mobile-width-85 { width: 85px !important; height:auto !important}
+    .mobile-width-84 { width: 84px !important; height:auto !important}
+    .mobile-width-81 { width: 81px !important; height:auto !important}
+    .mobile-width-79 { width: 79px !important; height:auto !important}
+    .mobile-width-75 { width: 75px !important; height:auto !important}
+    .mobile-width-69 { width: 69px !important; height:auto !important}    
+    .mobile-width-62 { width: 62px !important; height:auto !important}
+    .mobile-width-60 { width: 60px !important; height:auto !important}
+    .mobile-width-59 { width: 59px !important; height:auto !important}
+    .mobile-width-58 { width: 58px !important; height:auto !important}
+    .mobile-width-57 { width: 57px !important; height:auto !important}
+    .mobile-width-54 { width: 54px !important; height:auto !important}
+    .mobile-width-53 { width: 53px !important; height:auto !important}
+    .mobile-width-52 { width: 52px !important; height:auto !important}
+    .mobile-width-39 { width: 39px !important; height:auto !important}    
+    .mobile-width-38 { width: 38px !important; height:auto !important}    
+    .mobile-width-34 { width: 34px !important; height:auto !important}    
+    .mobile-width-20 { width: 20px !important; height:auto !important}
+ .brand a span {
+            color: #0078d7;
+        }
+  }
+</style>  
+    
+      
+      
+    <!--[if gte mso 9]><xml>       <o:OfficeDocumentSettings>         <o:AllowPNG/>         <o:PixelsPerInch>96</o:PixelsPerInch>       </o:OfficeDocumentSettings>     </xml><![endif]-->
+</head>
+<body bgcolor="#ffffff" topmargin="0" leftmargin="0" style="margin:0; padding:0; -webkit-font-smoothing:antialiased !important; width:100%; -webkit-text-size-adjust:none;">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%" class="container" role="presentation">
+
+        <tr>
+            <td align="center" bgcolor="#ffffff">
+                <table border="0" cellpadding="0" cellspacing="0" width="640" align="center" class="mobile-full-width" style="width: 640px; min-width: 640px; margin:0 auto;" role="presentation">
+                    <tr>
+                        <td align="left" valign="top">
+
+
+
+
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation">
+                                <tr>
+                                    <td bgcolor="#F0F0F0">
+                                        <table width="100%" cellspacing="0" cellpadding="0" border="0" role="presentation">
+
+                                            <tr>
+                                                <td bgcolor="#F0F0F0" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:20px; color:#505050; padding-top:10px; padding-left:20px; padding-right:20px; text-align:center; letter-spacing:-0.02em;" class="mobile-side-padding-20">
+                                                    <p style="Margin:0; padding:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:20px; color:#505050; text-align:center; letter-spacing:-0.02em;">
+                                                        <a href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fview.email2.office.com%2F%3Fqs%3D258f561cf3061566dbab95858e2d999bd978040f2dede578791c7fec793db9646a248117e3acc46ce52ffcd9a58232231bf1ed2f5ef63122a624d6f558f7580a04685cef8f59f95edbda2113220bf0df&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=c4QthgFi%2BgNIsjTYcKOpb0oZk0IhEzgjwTGGw8yXhAE%3D&amp;reserved=0" originalsrc="https://view.email2.office.com/?qs=258f561cf3061566dbab95858e2d999bd978040f2dede578791c7fec793db9646a248117e3acc46ce52ffcd9a58232231bf1ed2f5ef63122a624d6f558f7580a04685cef8f59f95edbda2113220bf0df" shash="RUafxzPZe9kiB5eH0QR7LNUvZXtJNTwJln/gODUY0RROxr0aARMtAqwdNn43mQNzb7bPmY8IP/eOiZpg5rXloYEoWgNTDgwGG20TiG2L/eeLnxCqGS7hyiQmNHahPpuALyWL0YbVSn25qmWieP8cLl5SNTHuC18VJQ9T9htN8Zk=" style="color:#505050; text-decoration:underline;"><strong style="color:#0078d7; text-decoration:underline; font-weight:normal;"><span style="color:#505050; text-decoration:underline;">Im Browser anzeigen</span></strong></a>
+                                                    </p>
+                                                </td>
+                                            </tr>
+
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+
+
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="left" valign="top">
+
+
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation">
+                                <tr>
+                                    <td align="left" bgcolor="#FFFFFF" style="vertical-align:top;" valign="top">
+                                        <table width="100%" cellspacing="0" cellpadding="0" border="0" role="presentation">
+                                            <tr>
+                                                <td valign="top" align="left" bgcolor="F0F0F0" style="padding-top:24px; padding-bottom:20px;" class="mobile-top-padding-20 mobile-bottom-padding-20">
+                                                    <table width="100%" cellspacing="0" cellpadding="0" border="0" role="presentation">
+                                                        <tr>
+                                                            <td align="left" bgcolor="F0F0F0" style="padding-left:20px; padding-right:20px;" class="Padding-left-20 Padding-right-20"><a target="_blank" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D58fd937dde52002511536ff7bbe71dcbc76fefab97ca220f6b101713645568eb83fe59b7f0de578dc2e88d9eee9e3941baacc7d4712884e3&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=5KhUojapd8h53%2BOprKQq0tt7hx%2FQjC3hwEBaRMlrttw%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=58fd937dde52002511536ff7bbe71dcbc76fefab97ca220f6b101713645568eb83fe59b7f0de578dc2e88d9eee9e3941baacc7d4712884e3" shash="FtnPYZR4iURyzYgYp8/kg/KFt/oRcHobYSddmuqK9FiwNhHMLe5DVlltpJ7eC7sFwkd3f1Q2K74NxVLJKoteaxauBBIlqd77YEjkrVt/V1fhYjU9pjNUBauwVRRjd6+GdAjujb3o/OldKsiH3OhpNhCVXmaJWeRXKN2qos13ixM="><img border="0" alt="Microsoft Logo" src="https://image.engage.windows.com/lib/fe831372726d0d7870/m/2/MSFT_logo_c_C-Gray.png" width="100" style="display:block; outline:none; -ms-interpolation-mode:bicubic; border:none; border-width:0;" align="left" class="mobile-width-109"></a></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td align="left" valign="top">
+
+
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation">
+                                <tr>
+                                    <td bgcolor="#FFFFFF" style="padding-bottom:40px;">
+                                        <table width="100%" cellspacing="0" cellpadding="0" border="0" role="presentation">
+
+
+
+
+                                            <tr>
+                                                <td bgcolor="#FFFFFF" align="left" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; mso-line-height-rule:exactly; line-height:24px; color:#000000; padding-top:20px; padding-left:48px; padding-right:48px;  letter-spacing:0.0em;" class="font-size-16  line-height-24 padding-top-20 padding-left-48 padding-right-48">
+                                                    <p style="Margin:0; padding:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; line-height:24px; color:#000000;  letter-spacing:0.0em; font-weight:normal;">Microsoft arbeitet kontinuierlich an der Verbesserung Ihres <span style="white-space: nowrap;">Microsoft&nbsp;365</span>-Abonnements. Aus diesem Grund entfernen wir gelegentlich wenig genutzte Features und Extras. </p>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td bgcolor="#FFFFFF" class="brand font-size-16 line-height-24 padding-top-20 padding-left-48 padding-right-48" align="left" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; mso-line-height-rule:exactly; line-height:24px; color:#000000; padding-top:20px; padding-left:48px; padding-right:48px;  letter-spacing:0.0em;">
+                                                    <p style="Margin:0; padding:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; mso-line-height-rule:exactly; line-height:24px; color:#000000;   letter-spacing:0.0em;">
+
+
+                                                        Ab dem 11. Juni 2023 werden wir den Support für <span style="white-space: nowrap;"><a target="_blank" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D58fd937dde5200254124e405cecfe7bb37a7716ce66f16e6fec2aa2932811ff6f0dc65abb81c16fd4fca2fade4e800e1da4fff90398e0560&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=wJ7MyxHooVM%2FQlVt4XqJ6Lerh7aBqRXGPZuq1oNZ%2FZc%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=58fd937dde5200254124e405cecfe7bb37a7716ce66f16e6fec2aa2932811ff6f0dc65abb81c16fd4fca2fade4e800e1da4fff90398e0560" shash="QwHbIc0ccIHSSAZY70bQqDYzvoJpuDkVDRA9j3lq7nAg01kO95YWvIUrWF8gSdFWUzycVD0bxbIuTccW4wps72PaEDm/95w2qdz/Z2vo/2xXj7fNW7HydZUHxEb4o6KVrld1tx8TWPauVovv37qxkoTxX9AUv1kBkZFIh/k5GSI=" style="color:#0078d7; text-decoration:underline;" class="fixLinkBlue"><strong style="color:#0078d7; text-decoration:underline; font-weight:normal;">Wolfram data types in Excel</strong></a></span> einstellen. Sie können Ihre bestehenden Wolfram-Daten zwar beibehalten, aber Sie können keine neuen Wolfram-Datentypen hinzufügen, Daten aktualisieren, Links folgen, neue Images, Bilder anzeigen oder Vorlagen mit Wolfram-Daten herunterladen. Alle übrigen Datentypen funktionieren weiterhin wie gewohnt, einschließlich <span style="white-space: nowrap;">
+<a target="_blank" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D58fd937dde520025ad3f5cb112e8ae2d4473db0001db1902a5db76af993bd95f7620699cb31c9c21d56d4953ccb9413ab67b60cf74ee8f5f&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=GY0p5n6xVMpqUm5Q4nLb0u0aoLj2wTfvp3MGXbaniKk%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=58fd937dde520025ad3f5cb112e8ae2d4473db0001db1902a5db76af993bd95f7620699cb31c9c21d56d4953ccb9413ab67b60cf74ee8f5f" shash="U6k1izzJJ02W2B9vki/idv7E6uT03B115Fkrni2fTVgRsIMeq+FuGwj4bxx/RP016FIHkRl02ZToRn1IIrhdcn0EmphYjYAvRLR/rNdbILrCvnnOrjROVFGF1luvO5Yl9m4uwWN4sx6mZhZhIW21GCeHHcIplefDLE9cjXbXGMs=" style="color:#0078d7; text-decoration:underline;" class="fixLinkBlue"><strong style="color:#0078d7; text-decoration:underline; font-weight:normal;">Organization data types</strong></a></span> und <span style="white-space: nowrap;"><a target="_blank" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D58fd937dde52002519472cf5e8f8930d645bd6a33982e257077dd11ec4dd2cc62900b078055a5d44f4ffed467752a72f2650dc965104492c&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=mXqPF59JtU4qsORKHpne7HlKQGRTt3JbBCsJe0nk9oE%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=58fd937dde52002519472cf5e8f8930d645bd6a33982e257077dd11ec4dd2cc62900b078055a5d44f4ffed467752a72f2650dc965104492c" shash="VHVx3EZ6vCh5a5nWL6z8cFotEmb8qQ3HZcUFFdv67ufpUOXjQgum5WFCY+MgHX01tLY6sItIHJZTJyjO5BIAcTS1LEVzxf1X+37NMZmnjww7dHR+13/Gle1JyzE+U9SW3GJolw+zbXeBmjtNFrZlWERuLoLHVKWtcey+MY3Ufsg=" style="color:#0078d7; text-decoration:underline;" class="fixLinkBlue"><strong style="color:#0078d7; text-decoration:underline; font-weight:normal;">Power Query data types</strong></a></span>.
+
+                                                    </p>
+                                                </td>
+                                            </tr>
+
+      <!--                <tr>                                                 <td bgcolor="#FFFFFF" align="left" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; mso-line-height-rule:exactly; line-height:24px; color:#000000; padding-top:20px; padding-left:48px; padding-right:48px;  letter-spacing:0.0em;" class="font-size-16  line-height-24 padding-top-20 padding-left-48 padding-right-48">                                                     <p style="Margin:0; padding:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; mso-line-height-rule:exactly; line-height:24px; color:#000000;   letter-spacing:0.0em;" >                                                                                                                 </p>                                                 </td>                                             </tr>   -->
+           
+           <tr>
+                                                <td bgcolor="#FFFFFF" align="left" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; mso-line-height-rule:exactly; line-height:24px; color:#000000; padding-top:20px; padding-left:48px; padding-right:48px;  letter-spacing:0.0em;" class="font-size-16  line-height-24 padding-top-20 padding-left-48 padding-right-48">
+                                                    <p style="Margin:0; padding:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; mso-line-height-rule:exactly; line-height:24px; color:#000000;   letter-spacing:0.0em;">
+                                                        Zur Erinnerung: Zu den <span style="white-space: nowrap;"><a target="_blank" class="brand" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D58fd937dde5200257e0e4651b49db7e77c597e25306135a63c94b4595c52ac72aa84d1e624ab70e4bcb66beeef91ad0cee1855c0aaa02a53&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=piKK34tIQ%2FxlwwglBlHaek9nPqrQ%2FiXjlPijzG6qPYA%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=58fd937dde5200257e0e4651b49db7e77c597e25306135a63c94b4595c52ac72aa84d1e624ab70e4bcb66beeef91ad0cee1855c0aaa02a53" shash="zCBr1zJYzaz7TojeAi8i1XAPOEvnpTJFRr24xQomdI/DbR9vHZrd6W3lIYNd1BpRWkZXnlmSZ8hEeMTQMXbTpNnPCB09Uyr1RFcctaUvPucBy/Q21ImjpPeDbcIORY9I34xJFTQSoAeUaE5BuJxvxlBQQoMX8Q/wvl+Ax0VDVPg=" style="color:#0078d7; text-decoration:underline;" class="fixLinkBlue"><strong style="color:#0078d7; text-decoration:underline; font-weight:normal;">your Microsoft 365 subscription benefits</strong></a></span> gehören die Premium-Versionen von Word, Excel und PowerPoint, 1 TB OneDrive-Cloudspeicher zum Sichern von Dateien und Fotos, eine erweiterte IT-Sicherheit in OneDrive und Outlook sowie die Möglichkeit, während der gesamten Laufzeit Ihres Abonnements ohne zusätzliche Kosten per Chat oder Telefon mit dem Support in Kontakt zu treten, und vieles mehr.
+                                                    </p>
+                                                </td>
+                                            </tr>
+           
+           
+                                            <tr>
+                                                <td bgcolor="#FFFFFF" align="left" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; mso-line-height-rule:exactly; line-height:24px; color:#000000; padding-top:20px; padding-left:48px; padding-right:48px;  letter-spacing:0.0em;" class="font-size-16  line-height-24 padding-top-20 padding-left-48 padding-right-48 fixLinkBlue">
+                                                    <p style="Margin:0; padding:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:16px; mso-line-height-rule:exactly; line-height:24px; color:#000000;   letter-spacing:0.0em;">
+                                                        Wenn Sie Ihr Microsoft 365-Abonnement nicht fortsetzen möchten, können Sie das Abonnement beenden, indem Sie sich in Ihrem Microsoft-Konto anmelden und die wiederkehrende Abrechnung deaktivieren. Weitere Informationen dazu finden Sie in unseren <span style="white-space: nowrap;"><a target="_blank" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D58fd937dde52002555acccdfdbddd6d2023ec5c6dcbe84a198e9362c2668529d7d4736397f5d5bfd4d9719452885c5d22232d103c06aeea0&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=iObFbF6TJJiKCIvNEp%2BUZY3nsMu7yn1f6Td%2BbvLcfjA%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=58fd937dde52002555acccdfdbddd6d2023ec5c6dcbe84a198e9362c2668529d7d4736397f5d5bfd4d9719452885c5d22232d103c06aeea0" shash="FYogvjswtFgxr8cHUeoKp5wplXT4Oq7ebWlHMzSgsLWuiafkdBT0pkVOC/5sGJDYnsA+KPq+Meof2FdSxsYYIRZLlfhQBwwu1UO0/LYkU8ujZtKFJEDMdA6MH4l/ZYMwoGgYdEURqswsphAYfn7n4RHAhapyIqUCRhdWK9507aU=" style="color:#0078d7; text-decoration:underline;" class="fixLinkBlue"><strong style="color:#0078d7; text-decoration:underline; font-weight:normal;">FAQ</strong></a></span>. Wenn Sie weitere Fragen haben, <span style="white-space: nowrap;">
+<a target="_blank" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D58fd937dde520025c4a8e82f8e6a254a3b4ac79169da230039eadc3ef6f14af2fa49c704bf4c5d41de99fbf6ab9698acdb55029cca0eb09d&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=1rc3XdeS2LCWrsvYSGTjPPfsgENAF0Ed9wpwL17%2BW6s%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=58fd937dde520025c4a8e82f8e6a254a3b4ac79169da230039eadc3ef6f14af2fa49c704bf4c5d41de99fbf6ab9698acdb55029cca0eb09d" shash="FNkSwmHgUXAl4jLxnjq61gElnKM5uhdL4BEGvQQSYqABa66TWUq9ABJLBbZB3OJxK2ONOgAkdbYZwZIlk51ezu6Ocz/5lEPrB5KKTPUL9zHXzyjapTg9M/bRv0FOsn86pMQAIolf9kEOkpUdQdTq9ZEYsgNgY1RYsX8gXz9S38U=" style="color:#0078d7; text-decoration:underline;" class="fixLinkBlue"><strong style="color:#0078d7; text-decoration:underline; font-weight:normal;">contact our support team</strong></a></span>.
+                                                    </p>
+                                                </td>
+                                            </tr>
+
+
+
+
+
+
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+
+
+                        </td>
+                    </tr>
+
+                    <!--Account Summary Starts -->
+                    <!--Account Summary Ends -->
+                    <tr>
+                        <td align="left" valign="top">
+
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation">
+                                <tr>
+                                    <td bgcolor="#F0F0F0" style="vertical-align:top; padding-top:20px;" valign="top">
+                                        <table width="100%" cellspacing="0" cellpadding="0" border="0" role="presentation">
+
+                                            <tr>
+                                                <td bgcolor="#F0F0F0" align="left" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:16px; color:#6b6b6b; padding-top:0px; padding-left:20px; padding-right:20px;  letter-spacing:0.0em;" class="mobile-side-padding-20">
+                                                    <p style="padding:0; margin:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:16px; color:#6b6b6b; letter-spacing:0.0em;">
+
+
+                                                        Diese E-Mail wurde von einem nicht überwachten Postfach gesendet.
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                  <!--  <tr>                                                 <td bgcolor="#F0F0F0" align="left" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:16px; color:#6b6b6b; padding-top:20px; padding-left:20px; padding-right:20px;  letter-spacing:0.0em;" class="mobile-side-padding-20">                                                     <p style="padding:0; margin:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:16px; color:#6b6b6b; letter-spacing:0.0em;">                                                                                                                </p>                                                 </td>                                             </tr>       -->
+
+                                            <tr><td bgcolor="#F0F0F0" align="left" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:20px; color:#6b6b6b; padding-top:20px; padding-left:20px; padding-right:20px; letter-spacing:0.0em;" class="mobile-side-padding-20"><p style="padding:0; margin:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:20px; color:#6b6b6b; letter-spacing:0.0em;"><a target="_blank" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D58fd937dde520025249e55753a97d7f20f7742b6e545e489e11ea7ac3b079fe306d30648dc5e98b236e2f675debe2a8f42900cc872149907cc9a85e6f06a2fa6&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=HpgFm4x4K6B6aAr6c2%2BnYQECZjnddAD1O3HnJAUgeWo%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=58fd937dde520025249e55753a97d7f20f7742b6e545e489e11ea7ac3b079fe306d30648dc5e98b236e2f675debe2a8f42900cc872149907cc9a85e6f06a2fa6" shash="VdZmy3AuKB34dFd03g+LQuYY7OAdIFRj/iJor+K0S0D0H+JQio9MyjgHQ9skcu7GAujxZ2tDpCCf7XBIuwmlZtBWJuIO6SFtRAyl7dPBjdBf8b8ImqLF4lTVG5PQsRvmMzngfM3YTK1JFBlC/7y2gdOc8t3/9CtDlZvbSXl5czU=" style="color:#6b6b6b; text-decoration:underline;"><strong style="font-weight:normal; color:#6b6b6b; text-decoration:underline;">Datenschutzerklärung</strong></a>&nbsp;| 
+<a target="_blank" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D7e584d4b166f9022da501c0d0852d848c40171a7cabb434caec7a039c2374243ee03ae8d3344e834d4872ae907e67fa182e6eb52a500e6762ea66dfce52a4828&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=wGzP59TrVsQvsd0MKhhFawNuxRFTFGzafASHHFsX1As%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=7e584d4b166f9022da501c0d0852d848c40171a7cabb434caec7a039c2374243ee03ae8d3344e834d4872ae907e67fa182e6eb52a500e6762ea66dfce52a4828" shash="wRvBupHvMaVn9vqEw7oYsK6j2J4hy22RH9nwE4W2Q/ZaB0AZuoV35KdUU5khzaqaxjqVwtGaDsawYoF4Sd/L1IfbmEisVbYteFR4qhu+pjbBQzH2u339YhdV3L/Jv6Afua0zo73iRnbquysSloPEFfxWoYTSO6g3o7qALMYZh14=" style="color:#6b6b6b; text-decoration:underline;"><strong style="font-weight:normal; color:#6b6b6b; text-decoration:underline;">Impressum</strong></a></p></td>
+  </tr>
+
+                                            <tr>
+                                                <td bgcolor="#F0F0F0" align="left" style="font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:16px; color:#6b6b6b; padding-top:20px; padding-left:20px; padding-right:20px;  letter-spacing:0.0em;" class="mobile-side-padding-20">
+                                                    <p style="padding:0; margin:0; font-family:'Segoe UI', SUWR, Verdana, sans-serif; font-weight:normal;  font-size:14px; mso-line-height-rule:exactly; line-height:16px; color:#6b6b6b; letter-spacing:0.0em;">
+
+
+                                                        Microsoft Corporation, One Microsoft Way, Redmond, WA 98052
+                                                    </p>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="left" bgcolor="#F0F0F0" style="padding-top:20px; padding-bottom:30px; padding-left:20px; padding-right:20px;" class="Padding-top-20 Padding-left-20 padding-right-20 padding-bottom-28 ">
+                                                    <table cellspacing="0" cellpadding="0" border="0" role="presentation">
+                                                        <tr>
+                                                            <td align="left" bgcolor="#F0F0F0"><a target="_blank" href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fclick.email2.office.com%2F%3Fqs%3D58fd937dde52002511536ff7bbe71dcbc76fefab97ca220f6b101713645568eb83fe59b7f0de578dc2e88d9eee9e3941baacc7d4712884e3&amp;data=05%7C01%7C%7C69360fb1dee84b2f631808da452a9c3f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637898346555891342%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=5KhUojapd8h53%2BOprKQq0tt7hx%2FQjC3hwEBaRMlrttw%3D&amp;reserved=0" originalsrc="https://click.email2.office.com/?qs=58fd937dde52002511536ff7bbe71dcbc76fefab97ca220f6b101713645568eb83fe59b7f0de578dc2e88d9eee9e3941baacc7d4712884e3" shash="FtnPYZR4iURyzYgYp8/kg/KFt/oRcHobYSddmuqK9FiwNhHMLe5DVlltpJ7eC7sFwkd3f1Q2K74NxVLJKoteaxauBBIlqd77YEjkrVt/V1fhYjU9pjNUBauwVRRjd6+GdAjujb3o/OldKsiH3OhpNhCVXmaJWeRXKN2qos13ixM="><img border="0" alt="Microsoft" src="https://image.email2.office.com/lib/fe8f1372766502797c/m/1/9ac78e9c-e42c-48bc-9823-b853d9bb7ea5.png" width="100" style="display:block; outline:none; -ms-interpolation-mode:bicubic; border:none; border-width:0;"></a></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+
+
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <img src="https://click.email2.office.com/open.aspx?ffcb10-fecb15737365077b-fdf915747266077b75107977-fe8f1372766502797c-ff961677-fe0d15727160077d75147071-ff3715717364&amp;d=70175&amp;bmt=0" width="1" height="1" alt=""></custom>
+</body>
+</html>
+
+
+
+
+--sgn5WJelxNAo=_?:--

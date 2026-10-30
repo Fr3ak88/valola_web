@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'client_title' => 'E-Mail-Client', 'client_subtitle' => 'Postfach und E-Mail-Kommunikation', 'accounts' => 'Konten', 'mailbox' => 'Postfach',
+    'sync_mailbox' => 'Postfach synchronisieren', 'storage' => 'Speicher', 'email_accounts' => 'E-Mail-Konten', 'unlimited_free' => 'Unbegrenzt im Free-Tarif',
+    'available_in_plan' => ':count von :limit im Tarif verfügbar', 'unknown_sender' => 'Unbekannter Absender', 'delete_confirm' => 'E-Mail wirklich löschen?',
+    'delete_email' => 'E-Mail löschen', 'no_messages' => 'Noch keine E-Mails gespeichert. Starte die Synchronisierung.', 'inbox' => 'Posteingang',
+    'connect_mailbox' => 'Verbinde zuerst ein Postfach (Google/Microsoft-Konto oder IMAP) in den :settings.', 'settings' => 'E-Mail-Client-Einstellungen',
+    'connect_first' => 'Verbinde zuerst ein E-Mail-Konto.', 'saved' => ':count E-Mails gespeichert.', 'storage_limit_reached' => 'Das Speicherlimit wurde erreicht.',
+    'deleted' => 'E-Mail gelöscht.', 'sent' => 'E-Mail gesendet.', 'back_to_mailbox' => 'Zurück zum Postfach', 'reply' => 'Antworten', 'forward' => 'Weiterleiten',
+    'delete' => 'Löschen', 'recipient' => 'Empfänger', 'message' => 'Nachricht', 'cancel' => 'Abbrechen', 'send' => 'Senden', 'html_email' => 'HTML-E-Mail',
+    'reply_compose' => 'Antwort schreiben', 'forward_compose' => 'E-Mail weiterleiten',
+    'account_access_expired' => 'Der Zugriff auf das verbundene E-Mail-Konto ist abgelaufen. Bitte verbinde das Konto erneut.',
+    'message_delete_failed' => 'Die E-Mail konnte beim Anbieter nicht gelöscht werden.',
+    'message_send_failed' => 'Die E-Mail konnte nicht gesendet werden.',
+    'imap_credentials_missing' => 'Für dieses Konto fehlen die IMAP-Zugangsdaten.',
+    'smtp_credentials_missing' => 'Für dieses Konto fehlen die SMTP-Zugangsdaten.',
+    'provider_connection_cancelled' => 'Die Verbindung mit dem E-Mail-Anbieter wurde abgebrochen.',
+    'microsoft_offline_access_missing' => 'Microsoft hat keinen Offlinezugriff bestätigt. Bitte gib die Verbindung erneut frei.',
+    'provider_connected' => ':provider-Konto erfolgreich verbunden.',
+    'provider_disconnected' => ':provider-Konto getrennt.',
+    'oauth_code_failed' => 'Der OAuth-Code konnte nicht eingelöst werden: :error',
+    'unknown_microsoft_error' => 'Unbekannter Microsoft-Fehler',
+    'storage_purchase_failed' => 'Der Speicher-Kauf konnte nicht gestartet werden.',
+];

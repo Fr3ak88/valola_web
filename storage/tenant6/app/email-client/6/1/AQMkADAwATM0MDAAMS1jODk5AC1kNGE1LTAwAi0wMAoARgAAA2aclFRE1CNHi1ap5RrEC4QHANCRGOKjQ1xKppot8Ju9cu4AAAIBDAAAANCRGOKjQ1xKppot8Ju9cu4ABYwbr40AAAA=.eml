@@ -1,0 +1,284 @@
+Received: from DU2P193MB2324.EURP193.PROD.OUTLOOK.COM (2603:10a6:10:2fd::22)
+ by PAXP193MB1902.EURP193.PROD.OUTLOOK.COM with HTTPS; Sun, 4 Sep 2022
+ 18:44:56 +0000
+Received: from DB3PR06CA0006.eurprd06.prod.outlook.com (2603:10a6:8:1::19) by
+ DU2P193MB2324.EURP193.PROD.OUTLOOK.COM (2603:10a6:10:2fd::22) with Microsoft
+ SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.5588.10; Sun, 4 Sep 2022 18:44:53 +0000
+Received: from DBAEUR03FT022.eop-EUR03.prod.protection.outlook.com
+ (2603:10a6:8:1:cafe::e3) by DB3PR06CA0006.outlook.office365.com
+ (2603:10a6:8:1::19) with Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.5588.10 via Frontend
+ Transport; Sun, 4 Sep 2022 18:44:53 +0000
+Authentication-Results: spf=pass (sender IP is 66.163.184.201)
+ smtp.mailfrom=aol.com; dkim=pass (signature was verified)
+ header.d=aol.com;dmarc=pass action=none header.from=aol.com;compauth=pass
+ reason=100
+Received-SPF: Pass (protection.outlook.com: domain of aol.com designates
+ 66.163.184.201 as permitted sender) receiver=protection.outlook.com;
+ client-ip=66.163.184.201; helo=sonic301-32.consmr.mail.ne1.yahoo.com; pr=C
+Received: from sonic301-32.consmr.mail.ne1.yahoo.com (66.163.184.201) by
+ DBAEUR03FT022.mail.protection.outlook.com (100.127.142.217) with Microsoft
+ SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.5588.10 via Frontend Transport; Sun, 4 Sep 2022 18:44:53 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:B8650055C42C686C93BEC06260DAD7762FE98752E5957971E95DE583EF147F6E;UpperCasedChecksum:70ED8F50BA549941BCE357FD5FC1DFFFC2B087EB5686589E4356830932ECB138;SizeAsReceived:4171;Count:16
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=aol.com; s=a2048; t=1662317092; bh=4NXm/H8lHVFFuqnyFMwgTGWw5RDGcbA6azgl+KR0JIU=; h=Date:From:Reply-To:To:Subject:References:From:Subject:Reply-To; b=NXrGMConNx/GBLVN4k3rahAC0Kmfd3spQVUPNDuO9uy1O99jo3DVzBcWS6KNYejio1iiiw3h37Iq8K5OC5YsiZ6OlGHPtmgsBJBOQc/cu5/dBIZYzSK3k7nwgTpssb/gm6PrGGC+Ew1tkIqgRkwSGCCZsAamYm/J5VdAr8v/AtvZFsCt7CokdbSH8MMOpEbHkSt2rmwgDaF8NlcG+vhoGc10ivHY0rkt144TxGBTIYRdIQ9RBSLZKNjwa7CYFMYZaIOWsVYOsB+hnP/HdPLmZ7gtmXd1fx6JEfQmk/G+gyAE/3+BlJHD0+3GFwlXyA3rLP5Rjs4YfuC940vA65/9Ng==
+X-SONIC-DKIM-SIGN: v=1; a=rsa-sha256; c=relaxed/relaxed; d=yahoo.com; s=s2048; t=1662317092; bh=7mU/3qgOmbxHJQjHEdzF+DfI2axM6qnn6JgdRTWnvV/=; h=X-Sonic-MF:Date:From:To:Subject:From:Subject; b=SQi8U5i+u//oFjfrX7AI0en58mALeL78v8717otEA6HGejrFlbQFSL2oCu1vG/R/3V2gnfQIvy1er6mNFwot02rGqafkZnugcd2UASEwazSQ9QvMaDG2TTwct3k+y65n+JkRsKV7J6RplMHX3ngwLuAB7G9eycHPr5cD1VV1xaXO3N6Y7jrCC3DeXLxdopfyKP+qh7b0Nx/FdZzyc9jw4SB63p0wY+7ic6bzn0hqXEEZyWtEe+whQDJOoTNH3BPxbeBdJj8dKf0qQ5zrqs+H2X2RmvmWbdxWw21hVgGcmxyJs/695pB0MyQmaPIv7s8Gi7Chw68JIKqqADqtSCqWbA==
+X-YMail-OSG: hRP2JtcVM1mtlxcs2b7rbjB5mzCpJMhVsvUE7Qp9CJ62mrqr7eYPtcJsKWGBImZ
+ iDtIiES5HcjIaHEw1qK35FuEnPmFOtqJy2sG0kXI93zBb5KhD_kkiQKNB6qPrI5fLQKPbWA9Fjxr
+ IQbK_EK1w_7kohnF5QCRkyRQ2sFAATDzzbKYCOKiYU7tGAo2VpvwphsyYTYiKqY0BV2Y5SFyEY6h
+ 2ENONus_lFxRAeCvkTrXDXBeDljVHEhd84hDh2bldHd0Ws7hjXxJXOOpaYuxxk.pvWzoa89K3Pja
+ dWPZs61Y5wrM.NhoSnvIwgFhWjopLc5XHmOT.rR.mAmeKDbUBwLYoTGsaEEM5kzOA7g8hSvGpy_d
+ NsYT5JIf2R2clTMIeTX5o0le81sOYRA2pV0WOj00q8nQYlRkN9MViNXevbHKp7U5CG7kiK_MnR38
+ kvswhhZ3Wpf29i1.XDn_pD05uJ3xWkSh2LUiV0a8P1rXXMDf_kkROIXaP4RueStOWdbJvxjglvTe
+ eeYnqXZ6STxBCygAR1eJ.6XWPNR48C4WMOZxidx5bRcHBSwVKePHd0B1vcDzSVSi6yaH32PjxtXN
+ C5utAyOgbuSrZx5c8ulJMXdyr_pWN4n8o5eoL0bIcfs_qtKjAkw9K2jf1vZvaUvnGacxkHY9JcdG
+ UjjtdndVmEswg3N9vooEbIMMyYx6XRYfh3hPKP9VZIGnb4nQG5091HrLl8NQIAAh6.atL4WvipUV
+ UlPWuUsCblYfpaafvzr53UHIkl.we1dr2YT4pGaifptsbPJrIGbE28UosQi99zhR.HFViEFtT4TT
+ uxhUmO3cq7tBQ.2LwDqVzYEMnyFLmJJUrhQ3yJEko5iJj_fJEu6tIRu5Rk1lZ4Hwqo0pP5uwqlNJ
+ TZ1_bqKVszRlZsuZxugUxpweyBZ8vssRuUtb7ZRn77ifHzx1JDt3XD0Sd.VwGsRGS48O3aF1rlG8
+ 9kDA4LSx3Q1P9uKzDGcMFPEHfgjx4BKf8v5NrTqhAfAo3eAQaOp3Xz_nJLE0abkpiwVqtNuB.2CQ
+ m1r2Fq3qyHHwhtWdPCUcB3rI.w2g.5.ONSDiFcNIOEE.q6CIfN8znMO0ylB8GWhe4aB_Xsg.7Q_a
+ 7YuokeR9TcpXv6iZ_j35VzeKkYKqxmRod8qEuL8f72ck8HcQcAWayXtqdcXTxBn4e4TYDYnRVCi0
+ bwlJPSl_nxFgujRrWuhF78G.TZwLu56S46qLuqORfCJ49tCYdpFWZ7EOzm52TEzVv_IGUCwBvJk2
+ OFi7wfxWAmqOhbTjIBtzqGViCZPFowEn4Mo1ySk9tJiqoj7PQipnrvGLrCNYMVNgUQFle8Th3ulW
+ M_CU9D7kVTrweDpsj4UgFan9Hxi8dwYoV_OIx56fw4qNohTAexOaibK0LuIK5AViikfDMd2N.V1P
+ DgNqgT.jxiTvCEUOazT.9fPuOEwGQmu6oIOIhsDlQ.tG7.fgW5EcVZ6lWe0vUgpYkxBDrT67_jqV
+ 0GvdasU4JlVJ5ck4G1teVX7FW8sW97lcixnejMLTIwrNCojlrAOcahbwETQ8a_a6nM1sMVw1yGap
+ zqmv5zwcdDEPSaVM.AhlFD0ds5AsXoSQH3wgZPPdISGuwSmwt5.vSfkP0vWdCZ6eXGeJJiADZkAh
+ VagFOqMRudzk3aaV135DQrTb5XXvZPsmSFqGyPfCoyulcggQgvP9Zhmzo7CKx5M9oCn9EidZ.W35
+ RW49A_VfvvZbVEpptrlnteZQRku_xw.X_0ySeqnRmMVJVcTWx3dTWS8QRguWOo1u6BYHAFHplaRM
+ hoOCzAWISmlBAb.b_7g5WHrD1mj4iOPBAqsV7MFs5cT9qoQYS.B4ksBhGHVh0BCRHih9jG63_9FX
+ uTojgiEZPKcS_OiS8SIDIrWugQ7SsMU9l3xtvL5.Ogj.3e2GMuSoNbq1.09xXAuJIaaIdludGhgC
+ U2A9jWUyYlNOdigIHkIvNpvoLZG_bNSTF51JKs1BOkF9JlX9vKRDQaOBih6VpwBI6umifrYwHe4i
+ ilEDbbzuShKPDrcBP_yu1Ib4e6aLa.exkgwnTbcPwjjYXjDGX13wkUc76kFs6hrdmfRkUKPEENrN
+ OmLDgKR2KScS3MCOr0PjHpRRCJD0vhy6_GvNcziXKhfdAbwHEqric7qqG8B.6BvV51kUBfdIw986
+ RjcSKNb3mFp4yEGSGnMydfcC4aTiHyR6UZRH8ZmC45DZbKQ49YatYpfe306QcqTMynnU_SsWC_gs
+ DUomeKQJO79v44cg-
+X-Sonic-MF: <khlossen@aol.com>
+Received: from sonic.gate.mail.ne1.yahoo.com by sonic301.consmr.mail.ne1.yahoo.com with HTTP; Sun, 4 Sep 2022 18:44:52 +0000
+Date: Sun, 4 Sep 2022 18:44:48 +0000 (UTC)
+From: K-H Lossen <khlossen@aol.com>
+Reply-To: K-H Lossen <khlossen@aol.com>
+To: "hdk-versand@outlook.de" <hdk-versand@outlook.de>
+Message-ID: <360826356.4155994.1662317088513@mail.yahoo.com>
+Subject: =?UTF-8?Q?Gru=C3=9F_aus_G=C3=BCdingen?=
+Content-Type: multipart/alternative;
+	boundary="----=_Part_4155993_53443255.1662317088512"
+References: <360826356.4155994.1662317088513.ref@mail.yahoo.com>
+X-Mailer: WebService/1.1.20595 aolwebmail
+Content-Length: 4239
+X-IncomingHeaderCount: 16
+Return-Path: khlossen@aol.com
+X-MS-Exchange-Organization-ExpirationStartTime: 04 Sep 2022 18:44:53.7407
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: ca62cd75-3af1-4b06-49c6-08da8ea58e79
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-Exchange-Organization-AuthSource: DBAEUR03FT022.eop-EUR03.prod.protection.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 9/4/2022 5:35:17 PM
+X-MS-Office365-Filtering-Correlation-Id: ca62cd75-3af1-4b06-49c6-08da8ea58e79
+X-MS-TrafficTypeDiagnostic: DU2P193MB2324:EE_
+X-MS-Exchange-EOPDirect: true
+X-Sender-IP: 66.163.184.201
+X-SID-PRA: KHLOSSEN@AOL.COM
+X-SID-Result: PASS
+X-MS-Exchange-Organization-PCL: 2
+X-MS-Exchange-AtpMessageProperties: SA|SL
+X-MS-Exchange-Organization-SCL: 1
+X-Microsoft-Antispam: BCL:0;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 04 Sep 2022 18:44:53.3970
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: ca62cd75-3af1-4b06-49c6-08da8ea58e79
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: DBAEUR03FT022.eop-EUR03.prod.protection.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: DU2P193MB2324
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.7848181
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.5588.018
+X-Microsoft-Antispam-Mailbox-Delivery:
+	abwl:0;wl:0;pcwl:0;kl:0;iwl:0;ijl:0;dwl:0;dkl:0;rwl:0;ucf:0;jmr:0;ex:0;auth:1;dest:I;ENG:(5062000305)(90000117)(90005022)(91005020)(91035115)(5061607266)(5061608174)(9050020)(9100338)(2008001134)(2008121020)(4810004)(4910033)(8810097)(9575002)(10195002)(9320005);
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0xO0Q9MTtHRD0xO1NDTD0z
+X-Microsoft-Antispam-Message-Info:
+	=?utf-8?B?eUtyMkUwTnYyNHpnYUVIdENCaXNObS9nM1l4amJFT3lRSUt0OUNnckhPQnFz?=
+ =?utf-8?B?UGpkYmJVRDVtMWgreFJLNjMyd1RuSE03UXhhMzZXNStmZms5U3pTQVlia1pp?=
+ =?utf-8?B?b1cwblRINzJOdHFtUG5HRHdUMVFTZFcxQU95NUZYL2tTME1MOWRNZzJVM1Zh?=
+ =?utf-8?B?WUJTS3hrMUFVcmZFK0RIc3JLTUFEbFZadTdlUzhvYmNFRldwUTFkUnlLaXBL?=
+ =?utf-8?B?WldVemxtT1FJRjNOWkxZaUs4SnE2b0pqaUFwelpOT05WYlBwcFJWRTUwN01s?=
+ =?utf-8?B?ZzJEWUdGM0dMbThRY3dsbWdnVkIrSFMxbDJKV0M0dlUvUjFNd0RWZFUxNzlL?=
+ =?utf-8?B?UCtFbEg4S0xBd1grajJ4UnFxTU1pbmpDc3VoOUlMUTBjNlFqTlpkODJoVHdY?=
+ =?utf-8?B?RmJNRUJoaXZwWGxuVjgwVGduQnZhUnVoMk0zNFAxb0hwUm9YYjBpbUVjRWxn?=
+ =?utf-8?B?SC91SGxEay94Tk5lRWVpNmpZV0hXRVI5UzFmeHdPSGJlQ09PeVREL0NJUGcv?=
+ =?utf-8?B?SC9RdExmRzUrRWpQTUVSZTI3ZitaYitON01YRUJ1Njd0SGtkRWM0cjhReENu?=
+ =?utf-8?B?cUFGY0psR0QwVU9MdU4yUzljQlNXOHJzNjhsbWJXS05rcjNudHRXYXdjMzNr?=
+ =?utf-8?B?QUU4SUoyZ2ZGcU4vdjBYeE92R29DWSs2SVJNdjhWYVVWZDM5ck9KL1lNK0Z2?=
+ =?utf-8?B?UTNkRldnS2NUWHV3Rkx2bityVUhDeHIvYTdMT3BOVHB2MW9RWU9EN2h5aFBp?=
+ =?utf-8?B?SVRuZ056blZ1R2JlTFhPQ1htWUlubFVUaFc5aEhpZUNUdGJnZGhLOU9LVURq?=
+ =?utf-8?B?TDVERkRVWUdab3FESlhFZ3UxMXNocXNyRE9VT2UvdjNzQmZwTkhpNWI2K016?=
+ =?utf-8?B?bEF0OUpmMWpBZzdDRkxTa2tSanpDUEZPYVQrMFdGM015T3F6NDBGUWxWbXRV?=
+ =?utf-8?B?WXYzUEttUEY1aXVtYVBYMlMvZ01ubWJXdDZPQzN6TW9iaEZoZWMwenNlcEgv?=
+ =?utf-8?B?ekVNYkRHTjNlSXJKMG5CZlR6dzVxUjVWa2txcW05bUNwbjFrMCtXZ0lmd0U3?=
+ =?utf-8?B?djhFVWwyUytVMmhYNmR0L3JGTEwvbkNGWjlFclRYdGNGSGJuY1I0Q3RjSVdn?=
+ =?utf-8?B?bUsxVTJlbmRVa21POEdMaDZDaVorMXRRMTRBVTJvYTF2TXl2V2ZRSEltK21Z?=
+ =?utf-8?B?cVpQV3FJVStSVmw4M3NEVW5sRlN2YjQ4OVhtQjV1aHYxVy9CRFQ4MEM5WCtk?=
+ =?utf-8?B?YnA4M1RHelgrM3FIUTFCMzNCMWQ4ZUFjSGhFOTF4azJQY0E5Q0RIZXF4SG9R?=
+ =?utf-8?B?enFkM2lmd0ozdGtrWEFHVzhURmpvL2lia05NOHVxMUtPYWNZWGYrNTlTd3M0?=
+ =?utf-8?B?eXRLVkljM0F4Y2FWV3d6eEFXa0JZU3R4UHVKS3AvcThFUE9Na2s2Qk02NVJK?=
+ =?utf-8?B?cGJTM1psci9OUU1XNmxVVFc5cUtabzByN2ZWTFVwbEhpTUpuNFZBalF6MERq?=
+ =?utf-8?B?OXFJa3JTc2hDVEQ3VlhuRDVxd21PaEZFSEtERkFiaUZtYzlPRHpNQWljQXlo?=
+ =?utf-8?B?aytUMlpLSE5NTXB3V3dOWG5EV3h1OEZlcU9XdWpKOTA3a05lKytJcUQzSE5V?=
+ =?utf-8?B?YktIbzh4OVdxOWUzYVFUQkxnZFR4TGFzN3BTN0JYSkd6MWlzY1JQTEh4WWdq?=
+ =?utf-8?B?MUFnY1kzZXFpVVhiWmFvMGUyWFBHdUkyamlIWjJtcEJOZWtYNXh4STZOQklH?=
+ =?utf-8?B?YU9zdjZwQmdDNmlXZnNHRDNxWFI5ck9pOHpiMU1zUUhxSG9DQmhiYmZaS21M?=
+ =?utf-8?B?U0doaHhDMnJZSTJpQTJQVEEzWXliWDh4ZXY5N2dTRk5jbmxDVEpXbTkraE1x?=
+ =?utf-8?B?L0wwMmpLSndwbjVPZEVtZjVjTXVIYnFOVTZkYTA4YTRONWtsQUZFeXBjRm1p?=
+ =?utf-8?B?cWFZbHVTdVBkdGJIOFNRYlh6T0o4U0t6K0Z3MlFPaTJqN1ZsK20vRmgwUDZN?=
+ =?utf-8?B?K1J5eVprU3RRYlN2K1gxazdUaGdvT01OT2IxVmZxalUwQ2d0Y0w3aTBOblpQ?=
+ =?utf-8?B?dDdtVnVrbXJ3eE44alBOTFFhSTJreTNHYmtUVy9iVVdVeEpDRXZvdWRMUUR1?=
+ =?utf-8?B?OVQ4SXBtSXlxY3JkZjkxcndNdjVDbnJIQUk0YTdqZHQwUXJ0OWVYM1dsdUx0?=
+ =?utf-8?B?a2c9PQ==?=
+MIME-Version: 1.0
+
+------=_Part_4155993_53443255.1662317088512
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Strickkreis Heilig Kreuz G=C3=BCdingen
+Irmgard + Karl-Heinz Lossen=20
+B=C3=BChler Str. 6666130 Saarbr=C3=BCckenkhlossen@aol.com
+
+Liebe Frau Hannelore de Kunder,
+
+=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0 vor 4 Jahren =C3=BCberraschten Sie uns mit a=
+bgeschriebener bzw. gespendeter Wolle aller Qualit=C3=A4ten. Wir waren dama=
+ls wie auch heute froh f=C3=BCr jede Wollspende. Auch nach 34 Jahren unter =
+meiner F=C3=BChrung sind wir eine rege Arbeitsgruppe, die schon viel Unters=
+t=C3=BCtzung, =C3=BCber 240.000,00 =E2=82=AC, im Rahmen der " Hilfe zur Sel=
+bsthilfe " leisten konnte.=20
+Sollten Sie auch in diesem Jahr einen Wolle " =C3=9Cberschuss " haben, der =
+entsorgt werden muss, wir w=C3=BCrden uns freuen diese " Entsorgung " f=C3=
+=BCr Sie zu =C3=BCbernehmen. Selbstverst=C3=A4ndlich k=C3=B6nnen wir Ihnen =
+f=C3=BCr Ihre Spende eine Spenden-Quittung =C3=BCber unser Pfarrb=C3=BCro z=
+ukommen lassen, da wir f=C3=BCr Projekte der kath. Kirche in der EINEN WELT=
+ arbeiten. Als Schwerpunkt in den vergangenen 3 Jahren steht die Sekundarsc=
+hule in ARU / ITURI dem.Rep. Kongo mit ~ 1.250 Sch=C3=BClerInnen und j=C3=
+=A4hrlich ~ 60 AbiturientInnen, der wir einen Brunnen f=C3=BCr frisches Tri=
+nkwasser, Solarzellen f=C3=BCr die Stromversorgung, Laptops und elektr. Mik=
+roskope f=C3=BCr den Biologie- und Chemie-unterricht finanzieren konnten.
+Wir w=C3=BCrden uns freuen von Ihnen zu h=C3=B6ren und hoffen, dass auch Si=
+e die Pandemiekrise gut und gesund =C3=BCberstanden haben.Mit freunlichen G=
+r=C3=BC=C3=9FenIrmgard + Karl-Heinz Lossen
+
+
+------=_Part_4155993_53443255.1662317088512
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><d=
+iv style=3D"color:black;font: 14pt Times New Roman, Times, serif;">
+<div style=3D"font-family:arial,helvetica;font-size:10pt;color:black">
+<div id=3D"yiv0933204978">
+
+<div style=3D"color:black;font:14pt Times New Roman, Times, serif;">
+
+<div><font size=3D"4">Strickkreis Heilig Kreuz G=C3=BCdingen<br>
+
+</font></div>
+
+
+
+<div><font size=3D"4">Irmgard + Karl-Heinz Lossen <br>
+</font></div>
+
+<div><font size=3D"4">B=C3=BChler Str. 66</font></div>
+
+
+
+<div><font size=3D"4">66130 Saarbr=C3=BCcken</font></div>
+
+
+
+<div><font size=3D"4">khlossen@aol.com<br>
+
+</font></div>
+
+
+
+<div><font size=3D"4"><br>
+
+</font></div>
+
+
+
+<div><font size=3D"4">Liebe Frau Hannelore de Kunder,<br>
+
+</font></div>
+
+
+
+<div><font size=3D"4"><br>
+
+</font></div>
+
+
+
+<div><font size=3D"4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; vor 4 Jahren =C3=BCber=
+raschten Sie uns mit abgeschriebener bzw. gespendeter Wolle aller Qualit=C3=
+=A4ten. Wir waren damals wie auch heute froh f=C3=BCr jede Wollspende. Auch=
+ nach 34 Jahren unter meiner F=C3=BChrung sind wir eine rege Arbeitsgruppe,=
+ die schon viel Unterst=C3=BCtzung, =C3=BCber 240.000,00 =E2=82=AC, im Rahm=
+en der &quot; Hilfe zur Selbsthilfe &quot; leisten konnte. <br>
+
+</font></div>
+
+
+
+<div><font size=3D"4">Sollten Sie auch in diesem Jahr einen Wolle &quot; =
+=C3=9Cberschuss &quot; haben, der entsorgt werden muss, wir w=C3=BCrden uns=
+ freuen diese &quot; Entsorgung &quot; f=C3=BCr Sie zu =C3=BCbernehmen. Sel=
+bstverst=C3=A4ndlich k=C3=B6nnen wir Ihnen f=C3=BCr Ihre Spende eine Spende=
+n-Quittung =C3=BCber unser Pfarrb=C3=BCro zukommen lassen, da wir f=C3=BCr =
+Projekte der kath. Kirche in der EINEN WELT arbeiten. Als Schwerpunkt in de=
+n vergangenen 3 Jahren steht die Sekundarschule in ARU / ITURI dem.Rep. Kon=
+go mit ~ 1.250 Sch=C3=BClerInnen und j=C3=A4hrlich ~ 60 AbiturientInnen, de=
+r wir einen Brunnen f=C3=BCr frisches Trinkwasser, Solarzellen f=C3=BCr die=
+ Stromversorgung, Laptops und elektr. Mikroskope f=C3=BCr den Biologie- und=
+ Chemie-unterricht finanzieren konnten.<br>
+
+</font></div>
+
+
+
+<div><font size=3D"4">Wir w=C3=BCrden uns freuen von Ihnen zu h=C3=B6ren un=
+d hoffen, dass auch Sie die Pandemiekrise gut und gesund =C3=BCberstanden h=
+aben.</font></div>
+
+
+
+<div><font size=3D"4">Mit freunlichen Gr=C3=BC=C3=9Fen</font></div>
+
+<div><font size=3D"4">Irmgard + Karl-Heinz Lossen<br>
+
+</font></div>
+
+
+
+<div><font size=3D"4"><br>
+
+</font></div>
+
+</div>
+
+</div>
+</div>
+</div>
+
+------=_Part_4155993_53443255.1662317088512--
