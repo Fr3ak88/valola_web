@@ -16,7 +16,7 @@ class TemplateSettingsController extends Controller
     {
         $tenant = auth()->user()->tenant;
         $invoice = Rechnung::where('tenant_id', $tenant->id)->with('positions')->latest('date')->first();
-        $order = RechnungAuftrag::where('tenant_id', $tenant->id)->with('positions')->latest('startdatum')->first();
+        $order = RechnungAuftrag::where('tenant_id', $tenant->id)->with('positions')->latest('start_date')->first();
         $invoicePreview = $this->previewData($invoice, false);
         if ($invoicePreview) {
             $zugferd = new ZugferdService($tenant);
