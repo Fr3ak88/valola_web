@@ -40,7 +40,7 @@ class TenantMiddleware
         // Named routes must remain on the tenant host instead of falling back
         // to APP_URL, which points at the central domain.
         URL::forceRootUrl($request->getSchemeAndHttpHost());
-        URL::useAssetOrigin(config('app.url'));
+        URL::useAssetOrigin($request->getSchemeAndHttpHost());
 
         // Tenant-scoped tables retain local foreign keys to the central tenant.
         DB::connection('tenant')->table('tenants')->updateOrInsert(
