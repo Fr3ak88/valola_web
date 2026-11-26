@@ -66,7 +66,7 @@
         .lp-theme-btn{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:var(--radius-md);color:var(--color-text-muted);background:none;border:none;cursor:pointer;transition:all var(--transition)}
         .lp-theme-btn:hover{background:var(--color-surface-dynamic);color:var(--color-text)}
         .lp-locale{width:4.25rem;padding:var(--space-2);font-size:var(--text-xs);font-weight:600}
-        @media(max-width:900px){.lp-features{grid-template-columns:1fr}.lp-steps{grid-template-columns:1fr 1fr}.lp-service-points{grid-template-columns:1fr}}@media(max-width:600px){.lp-nav{padding:var(--space-3) var(--space-4)}.lp-nav-links{gap:var(--space-1)}.lp-nav-links .lp-nav-link:not(:last-of-type){display:none}.lp-hero{padding:var(--space-10) var(--space-4) var(--space-8)}.lp-hero-stats{grid-template-columns:1fr 1fr;gap:var(--space-3)}.lp-section,.lp-service{padding-left:var(--space-4);padding-right:var(--space-4)}.lp-section{padding-top:var(--space-10);padding-bottom:var(--space-10)}.lp-steps{grid-template-columns:1fr}.lp-footer{flex-direction:column;gap:var(--space-3);text-align:center}}
+        @media(max-width:900px){.lp-features{grid-template-columns:1fr}.lp-steps{grid-template-columns:1fr 1fr}.lp-service-points{grid-template-columns:1fr}}@media(max-width:600px){.lp-nav{padding:var(--space-3) var(--space-4)}.lp-nav-links{gap:var(--space-1)}.lp-nav-links .lp-nav-link:not(.lp-login-link){display:none}.lp-hero{padding:var(--space-10) var(--space-4) var(--space-8)}.lp-hero-stats{grid-template-columns:1fr 1fr;gap:var(--space-3)}.lp-section,.lp-service{padding-left:var(--space-4);padding-right:var(--space-4)}.lp-section{padding-top:var(--space-10);padding-bottom:var(--space-10)}.lp-steps{grid-template-columns:1fr}.lp-footer{flex-direction:column;gap:var(--space-3);text-align:center}}
     </style>
 </head>
 <body>
@@ -89,7 +89,7 @@
             <button class="lp-theme-btn" onclick="toggleTheme()" aria-label="{{ __('shared.theme_switch') }}">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
             </button>
-            <a href="{{ route('login') }}" class="lp-nav-link">{{ __('shared.login') }}</a>
+            <a href="{{ route('login') }}" class="lp-nav-link lp-login-link">{{ __('shared.login') }}</a>
             <a href="{{ route('register') }}" class="btn btn-primary btn-sm">{{ __('shared.get_started') }}</a>
         </div>
     </nav>
