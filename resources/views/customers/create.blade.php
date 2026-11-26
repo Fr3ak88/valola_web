@@ -97,7 +97,7 @@
                 <input type="text" name="street" class="inp" placeholder="Musterstraße 1" value="{{ old('street') }}">
             </div>
 
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-4)">
+            <div class="mobile-stack" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-4)">
                 <div class="field" style="margin-bottom:0">
                     <label>{{ __('crm.zip') }}</label>
                     <input type="text" name="zip" class="inp" placeholder="12345" value="{{ old('zip') }}">
@@ -108,7 +108,7 @@
                 </div>
             </div>
 
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+            <div class="mobile-stack" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
                 <div class="field" style="margin-bottom:0">
                     <label>{{ __('crm.country') }}</label>
                     <select name="country" class="inp">

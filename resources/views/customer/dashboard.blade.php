@@ -31,7 +31,7 @@
     <div class="card-header"><div style="display:flex;align-items:center;justify-content:space-between;width:100%"><div class="card-title"><i data-lucide="file-check-2" width="16" height="16"></i> Aktuelle Angebote</div><a href="{{ route('customer.offers.index') }}" class="btn btn-sm btn-secondary">{{ __('crm.show_all') }}</a></div></div>
     <div class="card-body" style="padding:0">
         @if($recentOffers->isNotEmpty())
-        <table class="article-table"><thead><tr><th>Nummer</th><th>Gültig bis</th><th>Betrag</th><th>Status</th><th></th></tr></thead><tbody>@foreach($recentOffers as $offer)<tr><td><b>{{ $offer->angebotsnummer }}</b></td><td>{{ $offer->gueltig_bis->format('d.m.Y') }}</td><td>{{ number_format($offer->bruttobetrag(), 2, ',', '.') }} EUR</td><td>{{ str_replace('_', ' ', ucfirst($offer->status)) }}</td><td style="text-align:right"><a href="{{ route('customer.offers.show', $offer) }}" class="btn btn-sm btn-secondary">Details</a></td></tr>@endforeach</tbody></table>
+        <div class="table-scroll"><table class="article-table"><thead><tr><th>Nummer</th><th>Gültig bis</th><th>Betrag</th><th>Status</th><th></th></tr></thead><tbody>@foreach($recentOffers as $offer)<tr><td><b>{{ $offer->angebotsnummer }}</b></td><td>{{ $offer->gueltig_bis->format('d.m.Y') }}</td><td>{{ number_format($offer->bruttobetrag(), 2, ',', '.') }} EUR</td><td>{{ str_replace('_', ' ', ucfirst($offer->status)) }}</td><td style="text-align:right"><a href="{{ route('customer.offers.show', $offer) }}" class="btn btn-sm btn-secondary">Details</a></td></tr>@endforeach</tbody></table></div>
         @else <div style="text-align:center;padding:var(--space-8) 0;color:var(--color-text-faint)">Keine Angebote vorhanden.</div>@endif
     </div>
 </div>
@@ -45,7 +45,7 @@
     </div>
     <div class="card-body" style="padding:0">
         @if($recentInvoices->isNotEmpty())
-        <table class="article-table">
+        <div class="table-scroll"><table class="article-table">
             <thead><tr><th>Nummer</th><th>Datum</th><th>Betrag</th><th>Status</th><th></th></tr></thead>
             <tbody>
                 @foreach($recentInvoices as $invoice)
@@ -58,7 +58,7 @@
                 </tr>
                 @endforeach
             </tbody>
-        </table>
+        </table></div>
         @else
         <div style="text-align:center;padding:var(--space-8) 0;color:var(--color-text-faint)">{{ __('crm.no_invoices') }}</div>
         @endif
@@ -76,7 +76,7 @@
     </div>
     <div class="card-body" style="padding:0">
         @if($recentTickets->isNotEmpty())
-        <table class="article-table">
+        <div class="table-scroll"><table class="article-table">
             <thead>
                 <tr>
                     <th>ID</th>
@@ -114,7 +114,7 @@
                 </tr>
                 @endforeach
             </tbody>
-        </table>
+        </table></div>
         @else
         <div style="text-align:center;padding:var(--space-10) 0;color:var(--color-text-faint)">
             <i data-lucide="inbox" width="48" height="48" style="margin-bottom:var(--space-3);opacity:0.5"></i>

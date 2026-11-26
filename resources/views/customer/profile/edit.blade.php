@@ -60,7 +60,7 @@
                 <input type="text" name="street" class="inp" value="{{ old('street', $customer->street) }}" autocomplete="street-address">
             </div>
 
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-4)">
+            <div class="mobile-stack" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-bottom:var(--space-4)">
                 <div class="field" style="margin-bottom:0">
                     <label>PLZ</label>
                     <input type="text" name="zip" class="inp" value="{{ old('zip', $customer->zip) }}" autocomplete="postal-code">
@@ -71,7 +71,7 @@
                 </div>
             </div>
 
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+            <div class="mobile-stack" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
                 <div class="field" style="margin-bottom:0">
                     <label>Land</label>
                     <select name="country" class="inp">

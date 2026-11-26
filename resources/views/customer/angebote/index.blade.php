@@ -12,7 +12,7 @@
     @if($angebote->isEmpty())
         <div style="padding:var(--space-10);text-align:center;color:var(--color-text-muted)">Keine Angebote vorhanden.</div>
     @else
-        <table class="article-table">
+        <div class="table-scroll"><table class="article-table">
             <thead><tr><th>Nummer</th><th>Gültig bis</th><th>Betrag</th><th>Status</th><th></th></tr></thead>
             <tbody>
                 @foreach($angebote as $angebot)
@@ -33,7 +33,7 @@
                     </tr>
                 @endforeach
             </tbody>
-        </table>
+        </table></div>
         {{ $angebote->links() }}
     @endif
 </div>

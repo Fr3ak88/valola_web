@@ -14,7 +14,7 @@
 <div class="card">
 @forelse($secrets as $secret)
     @php($status = $secret->status())
-    <div class="document-row" style="align-items:center">
+    <div class="document-row mobile-stack" style="align-items:center">
         <div class="document-icon"><i data-lucide="{{ $kind === \App\Enums\OtlKind::Link ? 'lock-keyhole' : 'inbox' }}" width="18"></i></div>
         <div class="document-details"><strong>{{ $secret->label ?: 'Ohne Bezeichnung' }}</strong><span>@if($showCreator){{ $secret->user?->name ?? 'Unbekannt' }} · @endifErstellt <time datetime="{{ $secret->created_at->toIso8601String() }}" data-local-time>{{ $secret->created_at->format('d.m.Y H:i') }}</time> · gültig bis <time datetime="{{ $secret->expires_at->toIso8601String() }}" data-local-time>{{ $secret->expires_at->format('d.m.Y H:i') }}</time></span></div>
         <span class="status-badge {{ $status->isActive() ? 'status-ok' : 'status-pending' }}">{{ $status->label() }}</span>

@@ -109,7 +109,7 @@
         <div style="text-align:center;padding:var(--space-8) 0;color:var(--color-text-faint)">{{ request('search') ? 'Keine passenden Zeitbuchungen gefunden.' : __('time.no_entries') }}</div>
     @else
         <div class="overview-header">
-            <div class="overview-row" style="grid-template-columns:1fr 1fr 2fr 1.5fr 1fr auto">
+            <div class="overview-row mobile-stack" style="grid-template-columns:1fr 1fr 2fr 1.5fr 1fr auto">
                 <span>
                     <a href="{{ $sortLinks['entry_date']['url'] }}" class="sort-link {{ $sortLinks['entry_date']['active'] ? 'active' : '' }}">
                         Datum @if($sortLinks['entry_date']['active'])<span class="sort-arrow">{{ $sortLinks['entry_date']['direction'] === 'asc' ? '▲' : '▼' }}</span>@endif
@@ -139,7 +139,7 @@
             </div>
         </div>
         @foreach($entries as $entry)
-            <div class="overview-row" style="grid-template-columns:1fr 1fr 2fr 1.5fr 1fr auto">
+            <div class="overview-row mobile-stack" style="grid-template-columns:1fr 1fr 2fr 1.5fr 1fr auto">
                 <span>{{ $entry->entry_date->format('d.m.Y') }}</span>
                 <span>{{ intdiv($entry->minutes, 60) }}:{{ str_pad((string) ($entry->minutes % 60), 2, '0', STR_PAD_LEFT) }} Std.</span>
                 <span>

@@ -85,7 +85,7 @@
                         <i data-lucide="plus" width="14" height="14"></i> Hinzufügen
                     </button>
                 </div>
-                <div class="card-body" style="padding:0">
+                <div class="card-body table-scroll" style="padding:0">
                     <table class="article-table" id="positionsTable">
                         <thead>
                             <tr>

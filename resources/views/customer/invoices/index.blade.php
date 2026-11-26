@@ -14,7 +14,7 @@
             <p style="font-size:var(--text-lg)">{{ __('crm.no_invoices') }}</p>
         </div>
     @else
-        <table class="article-table">
+        <div class="table-scroll"><table class="article-table">
             <thead>
                 <tr>
                     <th>{{ __('crm.number') }}</th><th>{{ __('time.date') }}</th><th>{{ __('crm.due') }}</th><th>{{ __('crm.amount') }}</th><th>{{ __('support.status') }}</th>
@@ -33,7 +33,7 @@
                 </tr>
                 @endforeach
             </tbody>
-        </table>
+        </table></div>
         @if($invoices->hasPages())
             <div style="padding:var(--space-4)">{{ $invoices->links() }}</div>
         @endif

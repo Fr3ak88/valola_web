@@ -47,7 +47,7 @@
                     <div class="card-title" style="margin-bottom:0"><i data-lucide="list" width="16" height="16"></i> Positionen</div>
                     <button type="button" class="btn btn-secondary btn-sm" onclick="addRow()"><i data-lucide="plus" width="14" height="14"></i> Hinzufügen</button>
                 </div>
-                <div class="card-body" style="padding:0;overflow-x:auto">
+                <div class="card-body table-scroll" style="padding:0;overflow-x:auto">
                     <table class="article-table" id="positionsTable">
                         <thead><tr><th style="width:50px">#</th><th>Beschreibung</th><th style="width:70px">Menge</th><th style="width:60px">Einheit</th><th style="width:90px">Einzelpreis</th>@if(!$tenant->kleinunternehmer)<th style="width:70px">MwSt %</th>@endif<th style="width:70px">Rabatt %</th><th style="width:110px">Netto</th><th style="width:100px"></th></tr></thead>
                         <tbody id="positionsBody">

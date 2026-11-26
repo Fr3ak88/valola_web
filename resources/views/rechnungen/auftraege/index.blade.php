@@ -111,7 +111,7 @@
         </div>
     @else
         <div class="overview-header">
-            <div class="overview-row" style="grid-template-columns:1fr 1.5fr 1fr 1fr 1fr 1fr auto">
+            <div class="overview-row mobile-stack" style="grid-template-columns:1fr 1.5fr 1fr 1fr 1fr 1fr auto">
                 <span>
                     <a href="{{ $sortLinks['auftragsnummer']['url'] }}" class="sort-link {{ $sortLinks['auftragsnummer']['active'] ? 'active' : '' }}">
                         Auftragsnr. @if($sortLinks['auftragsnummer']['active'])<span class="sort-arrow">{{ $sortLinks['auftragsnummer']['direction'] === 'asc' ? '▲' : '▼' }}</span>@endif
@@ -139,7 +139,7 @@
         </div>
 
         @foreach($auftraege as $a)
-            <div class="overview-row" style="grid-template-columns:1fr 1.5fr 1fr 1fr 1fr 1fr auto;cursor:pointer" onclick="window.location='{{ route('auftraege.show', $a) }}'">
+            <div class="overview-row mobile-stack" style="grid-template-columns:1fr 1.5fr 1fr 1fr 1fr 1fr auto;cursor:pointer" onclick="window.location='{{ route('auftraege.show', $a) }}'">
                 <span style="font-family:var(--font-mono);font-weight:500;color:var(--color-primary)">{{ $a->auftragsnummer }}</span>
                 <span style="font-size:var(--text-sm)">{{ $a->kunde_firma ?? $a->kunde_name ?? '—' }}</span>
                 <span>

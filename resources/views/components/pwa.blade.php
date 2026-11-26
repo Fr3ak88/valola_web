@@ -5,7 +5,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="{{ asset('icon.svg') }}">
 <style>
-    .connection-status{position:fixed;z-index:9999;right:1rem;bottom:1rem;max-width:calc(100vw - 2rem);padding:.75rem 1rem;border-radius:.5rem;background:#92400e;color:#fff;font:500 .875rem/1.4 Inter,system-ui,sans-serif;box-shadow:0 8px 24px rgb(0 0 0 / 20%)}
+    .connection-status{position:fixed;z-index:9999;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));max-width:calc(100vw - max(2rem,calc(env(safe-area-inset-left) + env(safe-area-inset-right) + 2rem)));padding:.75rem 1rem;border-radius:.5rem;background:#92400e;color:#fff;font:500 .875rem/1.4 Inter,system-ui,sans-serif;box-shadow:0 8px 24px rgb(0 0 0 / 20%)}
     .connection-status[hidden]{display:none}
 </style>
 <script>

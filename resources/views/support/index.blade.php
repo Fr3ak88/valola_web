@@ -29,7 +29,7 @@
 @else
 <div class="card">
     <div class="card-body" style="padding:0">
-        <div style="overflow-x:auto">
+        <div class="table-scroll" style="overflow-x:auto">
             <table class="data-table" style="width:100%;border-collapse:collapse">
                 <thead>
                     <tr style="background:var(--color-surface-2);border-bottom:1px solid var(--color-border)">
@@ -100,11 +100,11 @@
 
 @if(auth()->user()->canManageUsers())
 <div id="deleteTicketModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="deleteTicketTitle" onclick="if(event.target===this)closeDeleteTicketModal()">
-    <div class="modal-card">
+    <div class="modal-card mobile-stack">
         <div id="deleteTicketTitle" class="card-title">{{ __('support.delete_ticket') }}</div>
         <p style="margin:var(--space-3) 0 0;color:var(--color-text-muted)">{{ __('support.confirm_delete') }}</p>
         <p id="deleteTicketSubject" style="margin:var(--space-3) 0 0;font-weight:600"></p>
-        <form id="deleteTicketForm" method="POST" action="" style="display:flex;justify-content:flex-end;gap:var(--space-3);margin-top:var(--space-6)">
+        <form id="deleteTicketForm" method="POST" action="" class="mobile-stack" style="display:flex;justify-content:flex-end;gap:var(--space-3);margin-top:var(--space-6)">
             @csrf
             @method('DELETE')
             <button type="button" class="btn btn-secondary" onclick="closeDeleteTicketModal()">{{ __('support.cancel') }}</button>

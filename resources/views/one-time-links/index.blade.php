@@ -8,7 +8,7 @@
     @if(session('share_url'))
         <div class="document-share-result">
             <strong>OneTimeLink erstellt</strong>
-            <div style="display:flex;align-items:flex-start;gap:var(--space-3);margin-top:var(--space-3)">
+            <div class="mobile-stack" style="display:flex;align-items:flex-start;gap:var(--space-3);margin-top:var(--space-3)">
                 <a href="{{ session('share_url') }}" style="min-width:0;overflow-wrap:anywhere;word-break:break-word" rel="noreferrer">{{ session('share_url') }}</a>
                 <button type="button" class="btn btn-sm btn-secondary" data-copy-url="{{ session('share_url') }}" onclick="copyOneTimeLink(this)">Kopieren</button>
             </div>
@@ -16,7 +16,7 @@
         </div>
     @endif
     @forelse($links as $link)
-        <div class="document-row"><div class="document-icon"><i data-lucide="key-round" width="20" height="20"></i></div><div class="document-details"><strong>{{ $link->title }}</strong><span>{{ \App\Models\OneTimeLink\OneTimeLink::CATEGORIES[$link->category] }} · {{ $link->guest_name ?: ($link->guest_email ?: 'Kein Gast hinterlegt') }} · gültig bis {{ $link->expires_at->format('d.m.Y H:i') }} · {{ $link->used_at ? 'Verwendet am '.$link->used_at->format('d.m.Y H:i') : ($link->revoked_at ? 'Widerrufen am '.$link->revoked_at->format('d.m.Y H:i') : ($link->expires_at->isPast() ? 'Abgelaufen' : 'Aktiv')) }}</span>@if($link->guest_email)<span>E-Mail: {{ $link->guest_email }}{{ $link->sent_at ? ' · versendet am '.$link->sent_at->format('d.m.Y H:i') : '' }}</span>@endif</div>@if($link->isAvailable())<form method="POST" action="{{ route('otl.revoke', $link) }}" onsubmit="return confirm('OneTimeLink wirklich widerrufen?')">@csrf<button class="btn btn-sm btn-secondary" type="submit">Widerrufen</button></form>@endif<form method="POST" action="{{ route('otl.destroy', $link) }}" onsubmit="return confirm('OneTimeLink wirklich löschen?')">@csrf @method('DELETE')<button class="btn btn-sm btn-ghost" type="submit">Löschen</button></form></div>
+        <div class="document-row mobile-stack"><div class="document-icon"><i data-lucide="key-round" width="20" height="20"></i></div><div class="document-details"><strong>{{ $link->title }}</strong><span>{{ \App\Models\OneTimeLink\OneTimeLink::CATEGORIES[$link->category] }} · {{ $link->guest_name ?: ($link->guest_email ?: 'Kein Gast hinterlegt') }} · gültig bis {{ $link->expires_at->format('d.m.Y H:i') }} · {{ $link->used_at ? 'Verwendet am '.$link->used_at->format('d.m.Y H:i') : ($link->revoked_at ? 'Widerrufen am '.$link->revoked_at->format('d.m.Y H:i') : ($link->expires_at->isPast() ? 'Abgelaufen' : 'Aktiv')) }}</span>@if($link->guest_email)<span>E-Mail: {{ $link->guest_email }}{{ $link->sent_at ? ' · versendet am '.$link->sent_at->format('d.m.Y H:i') : '' }}</span>@endif</div>@if($link->isAvailable())<form method="POST" action="{{ route('otl.revoke', $link) }}" onsubmit="return confirm('OneTimeLink wirklich widerrufen?')">@csrf<button class="btn btn-sm btn-secondary" type="submit">Widerrufen</button></form>@endif<form method="POST" action="{{ route('otl.destroy', $link) }}" onsubmit="return confirm('OneTimeLink wirklich löschen?')">@csrf @method('DELETE')<button class="btn btn-sm btn-ghost" type="submit">Löschen</button></form></div>
     @empty
         <div class="kb-empty">Noch keine OneTimeLinks erstellt.</div>
     @endforelse

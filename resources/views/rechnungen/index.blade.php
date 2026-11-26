@@ -98,7 +98,7 @@
         </div>
     @else
         <div class="overview-header">
-            <div class="overview-row" style="grid-template-columns:1.5fr 2fr 1fr 1fr 1fr 1fr">
+            <div class="overview-row mobile-stack" style="grid-template-columns:1.5fr 2fr 1fr 1fr 1fr 1fr">
                 <span>
                     <a href="{{ $sortLinks['rechnungsnummer']['url'] }}" class="sort-link {{ $sortLinks['rechnungsnummer']['active'] ? 'active' : '' }}">
                         {{ __('billing.number') }} @if($sortLinks['rechnungsnummer']['active'])<span class="sort-arrow">{{ $sortLinks['rechnungsnummer']['direction'] === 'asc' ? '▲' : '▼' }}</span>@endif
@@ -130,7 +130,7 @@
 
         @foreach($rechnungen as $r)
             <a href="{{ route('rechnungen.show', $r) }}" style="text-decoration:none;color:inherit">
-                <div class="overview-row" style="grid-template-columns:1.5fr 2fr 1fr 1fr 1fr 1fr">
+                <div class="overview-row mobile-stack" style="grid-template-columns:1.5fr 2fr 1fr 1fr 1fr 1fr">
                     <span>
                         <span style="font-family:var(--font-mono);font-weight:500;color:var(--color-primary)">{{ $r->rechnungsnummer ?? __('billing.draft') }}</span>
                         @if($r->intern_ref)

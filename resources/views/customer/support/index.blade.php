@@ -23,7 +23,7 @@
                 <a href="{{ route('customer.support.create') }}" class="btn btn-primary btn-sm" style="margin-left:var(--space-3)">{{ __('support.first_ticket') }}</a>
             </div>
         @else
-            <table class="article-table" style="width:100%">
+            <div class="table-scroll"><table class="article-table" style="width:100%">
                 <thead>
                     <tr style="background:var(--color-surface-2);border-bottom:1px solid var(--color-border)">
                         <th style="padding:var(--space-3) var(--space-4);text-align:left;font-size:var(--text-xs);font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--color-text-muted)">ID</th>
@@ -70,7 +70,7 @@
                     </tr>
                     @endforeach
                 </tbody>
-            </table>
+            </table></div>
 
             {{ $tickets->links() }}
         @endif

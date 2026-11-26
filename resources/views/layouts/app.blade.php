@@ -2,7 +2,7 @@
 <html lang="{{ app()->getLocale() }}" data-theme="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="icon" type="image/svg+xml" href="{{ asset('icon.svg') }}">
     @include('components.pwa')
@@ -16,7 +16,7 @@
         const saved = localStorage.getItem('theme');
         if (saved) document.documentElement.setAttribute('data-theme', saved);
     </script>
-    @vite(['resources/css/app-main.css', 'resources/js/app.js'])
+    @vite(['resources/css/app.css', 'resources/css/app-main.css', 'resources/js/app.js'])
     <style>
         .stats-row{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}.notification-menu{position:relative}.notification-badge{position:absolute;top:1px;right:1px;min-width:15px;height:15px;padding:0 3px;border:2px solid var(--color-surface);border-radius:var(--radius-full);background:var(--color-error);color:#fff;font-size:9px;font-family:var(--font-mono);font-weight:600;line-height:11px;text-align:center}.notification-popover{position:absolute;z-index:110;top:calc(100% + var(--space-3));right:0;width:min(22rem,calc(100vw - var(--space-8)));padding:var(--space-2);border:1px solid var(--color-border);border-radius:var(--radius-xl);background:var(--color-surface);box-shadow:var(--shadow-lg)}.notification-popover[hidden]{display:none}.notification-header{display:flex;align-items:center;justify-content:space-between;padding:var(--space-2) var(--space-3);font-size:var(--text-sm);font-weight:600}.notification-read-all{padding:var(--space-1) 0;color:var(--color-primary);font-size:var(--text-xs);font-weight:500}.notification-item{display:flex;align-items:flex-start;gap:var(--space-3);width:100%;padding:var(--space-3);border:0;border-radius:var(--radius-md);background:transparent;color:var(--color-text);text-align:left}.notification-item:hover{background:var(--color-surface-dynamic)}.notification-item-icon{display:grid;place-items:center;width:28px;height:28px;flex:0 0 auto;border-radius:var(--radius-full);background:var(--color-primary-highlight);color:var(--color-primary)}.notification-item-title{font-size:var(--text-xs);font-weight:600}.notification-item-message{margin-top:1px;color:var(--color-text-muted);font-size:var(--text-xs);line-height:1.4}.notification-empty{padding:var(--space-6) var(--space-3);color:var(--color-text-muted);font-size:var(--text-sm);text-align:center}
     </style>

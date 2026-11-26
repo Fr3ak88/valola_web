@@ -2,7 +2,7 @@
 <html lang="{{ app()->getLocale() }}" data-theme="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="icon" type="image/svg+xml" href="{{ asset('icon.svg') }}">
     @include('components.pwa')
@@ -15,7 +15,7 @@
         const saved = localStorage.getItem('theme');
         if (saved) document.documentElement.setAttribute('data-theme', saved);
     </script>
-    @vite(['resources/css/app-main.css'])
+    @vite(['resources/css/app.css', 'resources/css/app-main.css'])
 </head>
 <body>
 <div class="app">

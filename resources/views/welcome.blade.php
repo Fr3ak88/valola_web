@@ -103,6 +103,7 @@
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
                 {{ __('shared.start_now') }}
             </a>
+            <a href="{{ route('login') }}" class="btn btn-secondary">{{ __('shared.login') }}</a>
             <a href="#features" class="btn btn-secondary">{{ __('shared.learn_more') }}</a>
         </div>
 
@@ -132,6 +133,7 @@
                         <div class="stat-value success">6</div>
                     </div>
                 </div>
+                <div class="table-scroll">
                 <table class="lp-mock-table">
                     <thead><tr><th>{{ __('shared.landing_table_area') }}</th><th>{{ __('shared.landing_table_task') }}</th><th>{{ __('shared.landing_table_time') }}</th><th>{{ __('shared.landing_table_status') }}</th></tr></thead>
                     <tbody>
@@ -149,6 +151,7 @@
                         </tr>
                     </tbody>
                 </table>
+                </div>
                 <div class="lp-invoice-ready"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-success)" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m8 15 2 2 5-5"/></svg><div><strong>{{ __('shared.landing_invoice_ready_title') }}</strong><span>{{ __('shared.landing_invoice_ready_description') }}</span></div></div>
             </div>
         </div>

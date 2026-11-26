@@ -2,7 +2,7 @@
 <html lang="{{ app()->getLocale() }}" data-theme="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <link rel="icon" type="image/svg+xml" href="{{ asset('icon.svg') }}">
     @include('components.pwa')
@@ -15,7 +15,7 @@
         const saved = localStorage.getItem('theme');
         if (saved) document.documentElement.setAttribute('data-theme', saved);
     </script>
-    @vite(['resources/css/app-main.css', 'resources/js/app.js'])
+    @vite(['resources/css/app.css', 'resources/css/app-main.css', 'resources/js/app.js'])
     <style>
         .public-layout{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:var(--space-8);background:var(--color-bg)}
         .public-card{width:100%;max-width:720px}
