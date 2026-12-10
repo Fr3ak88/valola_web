@@ -37,11 +37,11 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: git diff --name-only "$BASE_SHA" "${{ github.sha }}" -- '*.php' | xargs -r vendor/bin/pint --test
 
-      - name: Run Laravel tests
-        run: php artisan test
-
       - name: Install JavaScript dependencies
         run: npm ci
 
       - name: Build frontend assets
         run: npm run build
+
+      - name: Run Laravel tests
+        run: php artisan test
