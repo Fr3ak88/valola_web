@@ -104,9 +104,9 @@ class TemplateSettingsController extends Controller
                 ? $position->menge * $position->einzelpreis * (1 - $position->rabatt / 100)
                 : $position->nettobetrag;
 
-            return '<tr><td>' . e($position->beschreibung) . '</td><td style="text-align:right">'
-                . number_format($position->menge, 2, ',', '.') . ' ' . e($position->einheit)
-                . '</td><td style="text-align:right">' . number_format($total, 2, ',', '.') . ' EUR</td></tr>';
+            return '<tr><td>'.e($position->beschreibung).'</td><td style="text-align:right">'
+                .number_format($position->menge, 2, ',', '.').' '.e($position->einheit)
+                .'</td><td style="text-align:right">'.number_format($total, 2, ',', '.').' EUR</td></tr>';
         })->implode('');
         $firstPosition = $document->positions->first();
 
@@ -116,11 +116,11 @@ class TemplateSettingsController extends Controller
             'dueDate' => $document->faelligkeitsdatum?->format('d.m.Y') ?? '',
             'serviceDate' => $document->leistungsdatum?->format('d.m.Y') ?? '',
             'recipient' => implode('<br>', array_map(e(...), $recipient)),
-            'items' => '<table><thead><tr><th>Beschreibung</th><th style="text-align:right">Menge</th><th style="text-align:right">Betrag</th></tr></thead><tbody>' . $items . '</tbody></table>',
-            'netTotal' => number_format($netTotal, 2, ',', '.') . ' EUR',
-            'grossTotal' => number_format($grossTotal, 2, ',', '.') . ' EUR',
-            'taxTotal' => number_format($taxTotal, 2, ',', '.') . ' EUR',
-            'taxRate' => number_format($document->steuersatz ?? $firstPosition?->steuersatz ?? 0, 0, ',', '.') . '%',
+            'items' => '<table><thead><tr><th>Beschreibung</th><th style="text-align:right">Menge</th><th style="text-align:right">Betrag</th></tr></thead><tbody>'.$items.'</tbody></table>',
+            'netTotal' => number_format($netTotal, 2, ',', '.').' EUR',
+            'grossTotal' => number_format($grossTotal, 2, ',', '.').' EUR',
+            'taxTotal' => number_format($taxTotal, 2, ',', '.').' EUR',
+            'taxRate' => number_format($document->steuersatz ?? $firstPosition?->steuersatz ?? 0, 0, ',', '.').'%',
             'note' => e($document->notizen ?? ''),
             'bankName' => e($document->bank_name ?? ''),
             'iban' => e($document->iban ?? ''),
@@ -132,11 +132,11 @@ class TemplateSettingsController extends Controller
             'recipientCity' => e($document->kunde_ort ?? ''),
             'itemDescription' => e($firstPosition?->beschreibung ?? ''),
             'itemPosition' => e($firstPosition?->position ?? ''),
-            'itemQuantity' => $firstPosition ? number_format($firstPosition->menge, 2, ',', '.') . ' ' . e($firstPosition->einheit) : '',
+            'itemQuantity' => $firstPosition ? number_format($firstPosition->menge, 2, ',', '.').' '.e($firstPosition->einheit) : '',
             'itemUnit' => e($firstPosition?->einheit ?? ''),
-            'itemUnitPrice' => $firstPosition ? number_format($firstPosition->einzelpreis, 2, ',', '.') . ' EUR' : '',
-            'itemTaxRate' => number_format($firstPosition?->steuersatz ?? 0, 0, ',', '.') . '%',
-            'itemDiscount' => number_format($firstPosition?->rabatt ?? 0, 0, ',', '.') . '%',
+            'itemUnitPrice' => $firstPosition ? number_format($firstPosition->einzelpreis, 2, ',', '.').' EUR' : '',
+            'itemTaxRate' => number_format($firstPosition?->steuersatz ?? 0, 0, ',', '.').'%',
+            'itemDiscount' => number_format($firstPosition?->rabatt ?? 0, 0, ',', '.').'%',
             'itemNote' => e($firstPosition?->notizen ?? ''),
         ];
     }

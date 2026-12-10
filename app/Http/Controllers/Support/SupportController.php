@@ -62,7 +62,7 @@ class SupportController extends Controller
             'attachments.*' => 'file|max:10240',
         ]);
 
-        $supportTenant = Tenant::on('central')->findOrFail(1);
+        $supportTenant = Tenant::findOrFail(1);
 
         $attachments = [];
         if ($request->hasFile('attachments')) {
@@ -77,7 +77,7 @@ class SupportController extends Controller
             }
         }
 
-        $ticket = $supportTenant->run(function () use ($tenant, $user, $data, $attachments, $supportTenant) {
+        $ticket = (function () use ($tenant, $user, $data, $attachments, $supportTenant) {
             $customer = Customer::where('company', $tenant->company)->firstOrFail();
 
             $ticket = SupportTicket::create([
@@ -102,9 +102,9 @@ class SupportController extends Controller
             }
 
             return $ticket;
-        });
+        })();
 
-        $supportUrl = 'https://' . $supportTenant->domain . '/support/' . $ticket->id;
+        $supportUrl = route('support.show', $ticket);
         User::where('tenant_id', $supportTenant->id)
             ->each(fn (User $supportUser) => $supportUser->notify(new SupportTicketActivity(
                 $ticket,
@@ -128,7 +128,7 @@ class SupportController extends Controller
 
         $ticket->load(['customer', 'documents', 'messages' => fn($q) => $q->with('user')->oldest()]);
         $timeEntries = $user->hasModule('time_tracking')
-            ? TimeEntry::on('tenant')->where('support_ticket_id', $ticket->id)->latest('entry_date')->latest()->get()
+            ? TimeEntry::where('support_ticket_id', $ticket->id)->latest('entry_date')->latest()->get()
             : collect();
         $trackedMinutes = $timeEntries->sum('minutes');
 
@@ -244,10 +244,10 @@ class SupportController extends Controller
 
     private function ticket(int $ticketId): SupportTicket
     {
-        return SupportTicket::on('tenant')
+        return SupportTicket::query()
             ->withoutGlobalScope('tenant')
             ->whereKey($ticketId)
-            ->where('tenant_id', tenancy()->tenant->id)
+            ->where('tenant_id', auth()->user()->tenant_id)
             ->firstOrFail();
     }
 

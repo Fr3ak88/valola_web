@@ -6,8 +6,6 @@ use Illuminate\Database\Eloquent\Model;
 
 class CronJobSetting extends Model
 {
-    protected $connection = 'central';
-
     protected $fillable = [
         'job',
         'enabled',

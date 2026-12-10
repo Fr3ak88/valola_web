@@ -12,14 +12,14 @@ trait BelongsToTenant
     public static function bootBelongsToTenant(): void
     {
         static::creating(function ($model) {
-            if (is_null($model->tenant_id) && tenancy()->initialized) {
-                $model->tenant_id = tenancy()->tenant->id;
+            if (is_null($model->tenant_id) && auth()->check()) {
+                $model->tenant_id = auth()->user()->tenant_id;
             }
         });
 
         static::addGlobalScope('tenant', function (Builder $builder) {
-            if (tenancy()->initialized) {
-                $builder->where('tenant_id', tenancy()->tenant->id);
+            if (auth()->check() && auth()->user()->tenant_id !== null) {
+                $builder->where($builder->getModel()->getTable().'.tenant_id', auth()->user()->tenant_id);
             }
         });
     }
@@ -31,8 +31,8 @@ trait BelongsToTenant
 
     public function scopeForCurrentTenant(Builder $query): Builder
     {
-        if (tenancy()->initialized) {
-            return $query->where('tenant_id', tenancy()->tenant->id);
+        if (auth()->check() && auth()->user()->tenant_id !== null) {
+            return $query->where($query->getModel()->getTable().'.tenant_id', auth()->user()->tenant_id);
         }
 
         return $query;

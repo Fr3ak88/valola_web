@@ -4,11 +4,12 @@ use App\Http\Controllers\Customer\Auth\InviteController;
 use App\Http\Controllers\Customer\Auth\LoginController;
 use App\Http\Controllers\Customer\Auth\RegisterController;
 use App\Http\Controllers\Customer\InvoiceController;
+use App\Http\Controllers\Customer\InvoicePaymentController;
 use App\Http\Controllers\Customer\AngebotController;
 use App\Http\Controllers\PublicAngebotController;
 use Illuminate\Support\Facades\Route;
 
-Route::prefix('customer')->name('customer.')->middleware('tenant')->group(function () {
+Route::prefix('customer')->name('customer.')->group(function () {
     Route::get('/einladung/{token}', [InviteController::class, 'show'])->name('invite.show');
     Route::post('/einladung/{token}', [InviteController::class, 'accept'])->name('invite.accept');
     Route::get('/angebot/{token}', [PublicAngebotController::class, 'show'])->middleware('throttle:30,1')->name('offers.public.show');
@@ -43,6 +44,7 @@ Route::prefix('customer')->name('customer.')->middleware('tenant')->group(functi
         Route::get('/rechnungen', [InvoiceController::class, 'index'])->name('invoices.index');
         Route::get('/rechnungen/{rechnung}', [InvoiceController::class, 'show'])->name('invoices.show');
         Route::get('/rechnungen/{rechnung}/pdf', [InvoiceController::class, 'pdf'])->name('invoices.pdf');
+        Route::post('/rechnungen/{rechnung}/zahlung', [InvoicePaymentController::class, 'checkout'])->name('invoices.payment.checkout');
         Route::get('/angebote', [AngebotController::class, 'index'])->name('offers.index');
         Route::get('/angebote/{angebot}', [AngebotController::class, 'show'])->name('offers.show');
         Route::post('/angebote/{angebot}/annahme', [AngebotController::class, 'requestAcceptance'])->name('offers.accept');

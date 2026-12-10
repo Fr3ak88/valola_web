@@ -65,7 +65,7 @@ class OneTimeLinkController extends Controller
         $shareUrl = route('otl.share.show', $token);
 
         if ($request->boolean('send_to_guest')) {
-            $tenant = tenancy()->tenant;
+            $tenant = $request->user()->tenant;
 
             try {
                 $mail = new OneTimeLinkGuestMail($link, $tenant, $shareUrl);

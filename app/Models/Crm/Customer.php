@@ -27,15 +27,6 @@ class Customer extends Authenticatable
         return ['kundennummer' => 'customer_number'];
     }
 
-    protected static function bootHasTenant(): void
-    {
-        static::creating(function (self $customer) {
-            if (empty($customer->tenant_id) && tenancy()->initialized) {
-                $customer->tenant_id = tenancy()->tenant->id;
-            }
-        });
-    }
-
     protected $fillable = [
         'tenant_id',
         'external_id',
@@ -85,9 +76,7 @@ class Customer extends Authenticatable
 
     public function resolveRouteBinding($value, $field = null)
     {
-        // Customers reside in the active tenant database already. Do not hide
-        // legacy records whose tenant_id was not persisted correctly.
-        return $this->withoutGlobalScope('tenant')
+        return $this
             ->where($field ?? $this->getRouteKeyName(), $value)
             ->first();
     }
@@ -109,7 +98,7 @@ class Customer extends Authenticatable
             $next = 1;
         }
 
-        return 'KD' . str_pad($next, 4, '0', STR_PAD_LEFT);
+        return 'KD'.str_pad($next, 4, '0', STR_PAD_LEFT);
     }
 
     public static function generateInviteToken(): string

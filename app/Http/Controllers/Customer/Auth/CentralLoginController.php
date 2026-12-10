@@ -4,11 +4,9 @@ namespace App\Http\Controllers\Customer\Auth;
 
 use App\Models\Crm\Customer;
 use App\Http\Controllers\Controller;
-use App\Models\Tenant;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
-use Throwable;
 
 class CentralLoginController extends Controller
 {
@@ -24,26 +22,9 @@ class CentralLoginController extends Controller
             'password' => 'required',
         ]);
 
-        $tenant = null;
-        $customer = null;
+        $customer = Customer::where('email', $credentials['email'])->first();
 
-        // Customer records are stored per tenant, so resolve the matching tenant first.
-        foreach (Tenant::whereNotNull('domain')->get() as $candidate) {
-            try {
-                tenancy()->initialize($candidate);
-                $customer = Customer::where('email', $credentials['email'])->first();
-
-                if ($customer && Hash::check($credentials['password'], $customer->password)) {
-                    $tenant = $candidate;
-                    break;
-                }
-            } catch (Throwable) {
-                continue;
-            }
-        }
-
-        if (! $tenant || ! $customer) {
-            tenancy()->end();
+        if (! $customer || ! Hash::check($credentials['password'], $customer->password)) {
 
             return back()->withErrors([
                 'email' => __('shared.customer_invalid_credentials'),
@@ -54,11 +35,6 @@ class CentralLoginController extends Controller
         $request->session()->regenerate();
         $request->session()->save();
 
-        $domain = $tenant->domain;
-        if (! str_contains($domain, '.')) {
-            $domain .= '.' . parse_url(config('app.url'), PHP_URL_HOST);
-        }
-
-        return redirect()->away($request->getScheme() . '://' . $domain . '/customer/dashboard');
+        return redirect()->route('customer.dashboard');
     }
 }

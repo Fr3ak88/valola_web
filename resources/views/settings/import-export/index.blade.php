@@ -29,11 +29,27 @@
 
 <div class="card" style="width:100%;max-width:none;margin-top:var(--space-6)">
     <div class="card-title"><i data-lucide="download" width="16" height="16"></i> Daten exportieren</div>
-    <p class="field-hint">Die CSV-Exporte verwenden dieselben Feldnamen wie der Import. DATEV exportiert bestätigte, versendete und bezahlte Rechnungen mit den Standardkonten SKR03 8400/1400.</p>
+    <p class="field-hint">Die CSV-Exporte verwenden dieselben Feldnamen wie der Import.</p>
     <div style="display:flex;gap:var(--space-3);flex-wrap:wrap;margin-top:var(--space-5)">
-        @foreach(['customers' => 'Kunden', 'products' => 'Produkte', 'orders' => 'Aufträge', 'invoices' => 'Rechnungen', 'datev' => 'DATEV'] as $type => $label)
+        @foreach(['customers' => 'Kunden', 'products' => 'Produkte', 'orders' => 'Aufträge', 'invoices' => 'Rechnungen'] as $type => $label)
         <a href="{{ route('import-export.export', $type) }}" class="btn btn-secondary"><i data-lucide="download" width="16" height="16"></i> {{ $label }}</a>
         @endforeach
     </div>
+    <form method="POST" action="{{ route('import-export.export.datev') }}" style="margin-top:var(--space-5)">
+        @csrf
+        <div class="card-title"><i data-lucide="file-spreadsheet" width="16" height="16"></i> DATEV EXTF</div>
+        <p class="field-hint">Exportiert bestätigte, versendete, bezahlte und überfällige Rechnungen. Konten und BU-Schlüssel werden nicht aus Steuerregeln abgeleitet, sondern müssen vor jedem Export ausdrücklich angegeben werden.</p>
+        @if($errors->any())<div class="alert alert-error" style="margin-top:var(--space-4)">@foreach($errors->all() as $error)<div>{{ $error }}</div>@endforeach</div>@endif
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--space-4);margin-top:var(--space-4)">
+            <div class="field" style="margin:0"><label for="chart_of_accounts">Kontenrahmen</label><select class="inp" id="chart_of_accounts" name="chart_of_accounts" required><option value="">Bitte wählen</option><option value="SKR03">SKR03</option><option value="SKR04">SKR04</option></select></div>
+            <div class="field" style="margin:0"><label for="advisor_number">Beraternummer</label><input class="inp" id="advisor_number" name="advisor_number" inputmode="numeric" maxlength="7" required></div>
+            <div class="field" style="margin:0"><label for="client_number">Mandantennummer</label><input class="inp" id="client_number" name="client_number" inputmode="numeric" maxlength="5" required></div>
+            <div class="field" style="margin:0"><label for="account_length">Sachkontenlänge</label><input class="inp" id="account_length" name="account_length" type="number" min="4" max="8" required></div>
+            <div class="field" style="margin:0"><label for="receivable_account">Forderungskonto</label><input class="inp" id="receivable_account" name="receivable_account" inputmode="numeric" maxlength="8" required></div>
+            <div class="field" style="margin:0"><label for="revenue_account">Erlöskonto</label><input class="inp" id="revenue_account" name="revenue_account" inputmode="numeric" maxlength="8" required></div>
+            <div class="field" style="margin:0"><label for="tax_key">BU-Schlüssel</label><input class="inp" id="tax_key" name="tax_key" inputmode="numeric" maxlength="2" required></div>
+        </div>
+        <button class="btn btn-secondary" style="margin-top:var(--space-4)"><i data-lucide="download" width="16" height="16"></i> DATEV EXTF herunterladen</button>
+    </form>
 </div>
 @endsection

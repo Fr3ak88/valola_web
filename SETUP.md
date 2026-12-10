@@ -4,6 +4,15 @@
 - Laravel Herd (Windows)
 - DBngin mit MySQL auf Port 3307
 - PHP 8.4 (über Herd)
+- Für die JTL-Wawi-Anbindung: Microsoft ODBC Driver for SQL Server sowie die PHP-Erweiterungen `sqlsrv` und `pdo_sqlsrv`
+
+Prüfen:
+
+```bash
+php -m | grep -E "pdo_sqlsrv|sqlsrv"
+```
+
+Beide Erweiterungen müssen in der PHP-Konfiguration aktiviert sein, die auch der Webserver verwendet. Nach einer Änderung an der `php.ini` den PHP-Webserver neu starten.
 
 ---
 
@@ -62,11 +71,15 @@ In `bootstrap/app.php`:
 
 ---
 
-## 5. Datenbank migrieren
+## 5. Central-Datenbank migrieren
 
 ```bash
 php artisan migrate
 ```
+
+Dieser Befehl führt ausschließlich die Migrationen aus `database/migrations/`
+für die Central-Datenbank aus. Fachliche Daten werden beim Anlegen eines
+Tenants automatisch aus `database/migrations/tenant/` migriert.
 
 ---
 

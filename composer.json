@@ -4,7 +4,7 @@
     "type": "project",
     "description": "The skeleton application for the Laravel framework.",
     "keywords": ["laravel", "framework"],
-    "license": "MIT",
+    "license": "AGPL-3.0-or-later",
     "require": {
         "php": "^8.3",
         "barryvdh/laravel-dompdf": "*",
@@ -18,8 +18,7 @@
         "laravel/tinker": "^3.0",
         "minishlink/web-push": "^10.0",
         "mollie/laravel-mollie": "*",
-        "php-imap/php-imap": "^2.0",
-        "stancl/tenancy": "*"
+        "php-imap/php-imap": "^2.0"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
@@ -80,7 +79,9 @@
     },
     "extra": {
         "laravel": {
-            "dont-discover": []
+            "dont-discover": [
+                "stancl/tenancy"
+            ]
         }
     },
     "config": {

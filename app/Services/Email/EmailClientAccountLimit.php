@@ -11,12 +11,12 @@ class EmailClientAccountLimit
     {
         $limit = $this->forCurrentTenant();
 
-        return $limit !== null && EmailClientAccount::on('tenant')->count() >= $limit;
+        return $limit !== null && EmailClientAccount::count() >= $limit;
     }
 
     public function forCurrentTenant(): ?int
     {
-        $tenant = Tenant::with('billingUser')->find(tenant('id'));
+        $tenant = Tenant::with('billingUser')->find(auth()->user()?->tenant_id);
 
         $billingUser = $tenant?->billingUser;
 

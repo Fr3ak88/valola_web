@@ -12,7 +12,7 @@ Artisan::command('inspire', function () {
 
 // Use persisted admin settings when available; definitions supply safe defaults before migration or during a database outage.
 try {
-    $cronJobSettings = Schema::connection('central')->hasTable('cron_job_settings')
+    $cronJobSettings = Schema::hasTable('cron_job_settings')
         ? CronJobSetting::query()->get()->keyBy('job')
         : collect();
 } catch (Throwable) {

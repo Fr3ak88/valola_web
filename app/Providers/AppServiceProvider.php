@@ -29,7 +29,6 @@ class AppServiceProvider extends ServiceProvider
         foreach ([
             'App\\Administration\\Http\\Controllers\\FirmenadminController' => 'App\\Http\\Controllers\\Administration\\FirmenadminController',
             'App\\Billing\\Http\\Controllers\\BuchhaltungSettingsController' => 'App\\Http\\Controllers\\Billing\\BuchhaltungSettingsController',
-            'App\\Billing\\Http\\Controllers\\PaymentController' => 'App\\Http\\Controllers\\Billing\\PaymentController',
             'App\\Billing\\Http\\Controllers\\RechnungAuftragController' => 'App\\Http\\Controllers\\Billing\\RechnungAuftragController',
             'App\\Billing\\Http\\Controllers\\RechnungController' => 'App\\Http\\Controllers\\Billing\\RechnungController',
             'App\\Catalog\\Http\\Controllers\\ProduktController' => 'App\\Http\\Controllers\\Catalog\\ProduktController',
@@ -39,7 +38,6 @@ class AppServiceProvider extends ServiceProvider
             'App\\Email\\Http\\Controllers\\EmailClientOAuthController' => 'App\\Http\\Controllers\\Email\\EmailClientOAuthController',
             'App\\Email\\Http\\Controllers\\EmailClientSettingsController' => 'App\\Http\\Controllers\\Email\\EmailClientSettingsController',
             'App\\Email\\Http\\Controllers\\EmailSettingsController' => 'App\\Http\\Controllers\\Email\\EmailSettingsController',
-            'App\\Email\\Http\\Controllers\\EmailStorageAddOnController' => 'App\\Http\\Controllers\\Email\\EmailStorageAddOnController',
             'App\\Email\\Http\\Controllers\\SupportEmailSettingsController' => 'App\\Http\\Controllers\\Email\\SupportEmailSettingsController',
             'App\\Identity\\Http\\Controllers\\ProfileController' => 'App\\Http\\Controllers\\Identity\\ProfileController',
             'App\\ImportExport\\Http\\Controllers\\ImportExportController' => 'App\\Http\\Controllers\\ImportExport\\ImportExportController',
@@ -53,23 +51,11 @@ class AppServiceProvider extends ServiceProvider
         }
 
         Route::bind('ticket', function ($value) {
-            $query = SupportTicket::on(tenancy()->initialized ? 'tenant' : 'central')
-                ->whereKey($value);
-
-            if (tenancy()->initialized) {
-                $query->withoutGlobalScope('tenant')
-                    ->where('tenant_id', tenancy()->tenant->id);
-            }
-
-            return $query->firstOrFail();
+            return SupportTicket::query()->whereKey($value)->firstOrFail();
         });
 
         Route::bind('auftrag', function ($value) {
-            $query = RechnungAuftrag::on(tenancy()->initialized ? 'tenant' : 'central')
-                ->withoutGlobalScope('tenant')
-                ->whereKey($value);
-
-            return $query->firstOrFail();
+            return RechnungAuftrag::query()->whereKey($value)->firstOrFail();
         });
     }
 }

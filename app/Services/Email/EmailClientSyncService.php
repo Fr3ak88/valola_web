@@ -15,7 +15,7 @@ class EmailClientSyncService
 
     public function sync(EmailClientAccount $account, ?string $folderId = null): array
     {
-        $storage = EmailClientStorage::on('tenant')->firstOrCreate(['account_id' => $account->id]);
+        $storage = EmailClientStorage::firstOrCreate(['account_id' => $account->id]);
         $limit = $this->limitForCurrentTenant($account->id);
         $mailbox = app(EmailClientMailboxService::class);
         $token = $account->oauth_provider ? $mailbox->accessToken($account) : null;
@@ -28,7 +28,7 @@ class EmailClientSyncService
         $quotaReached = false;
 
         foreach ($messages as $message) {
-            if (EmailClientMessage::on('tenant')->where('account_id', $account->id)->where('provider_message_id', $message['id'])->exists()) {
+            if (EmailClientMessage::where('account_id', $account->id)->where('provider_message_id', $message['id'])->exists()) {
                 continue;
             }
 
@@ -47,11 +47,11 @@ class EmailClientSyncService
             $providerMessageId = $message['id'];
             unset($message['id']);
 
-            $path = 'email-client/'.tenant('id').'/'.$account->id.'/'.$providerMessageId.'.eml';
+            $path = 'email-client/'.$account->tenant_id.'/'.$account->id.'/'.$providerMessageId.'.eml';
             Storage::disk('local')->put($path, $mime);
             $message += $this->mimeMetadata($mime);
             $now = now();
-            $created = EmailClientMessage::on('tenant')->insertOrIgnore($message + [
+            $created = EmailClientMessage::insertOrIgnore($message + [
                 'account_id' => $account->id,
                 'provider' => $account->oauth_provider ?: 'manual',
                 'provider_message_id' => $providerMessageId,
@@ -76,7 +76,7 @@ class EmailClientSyncService
 
     public function limitForCurrentTenant(?int $accountId = null): int
     {
-        $gigabytes = 1 + EmailStorageAddOn::where('tenant_id', tenant('id'))
+        $gigabytes = 1 + EmailStorageAddOn::where('tenant_id', $accountId ? EmailClientAccount::find($accountId)?->tenant_id : auth()->user()?->tenant_id)
             ->where('status', 'active')
             ->when($accountId !== null, fn ($query) => $query->where(fn ($query) => $query->where('email_client_account_id', $accountId)->orWhereNull('email_client_account_id')))
             ->sum('gigabytes');

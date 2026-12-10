@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Customer;
 use App\Http\Controllers\Controller;
 use App\Models\Billing\Rechnung;
 use App\Services\Billing\ZugferdService;
+use App\Services\Billing\MollieConfiguration;
 use Illuminate\Http\Request;
 
 class InvoiceController extends Controller
@@ -18,12 +19,15 @@ class InvoiceController extends Controller
         return view('customer.invoices.index', compact('invoices'));
     }
 
-    public function show(Request $request, Rechnung $rechnung)
+    public function show(Request $request, Rechnung $rechnung, MollieConfiguration $mollieConfiguration)
     {
         $invoice = $this->invoiceForCustomer($request, $rechnung);
         $invoice->load('positions');
 
-        return view('customer.invoices.show', compact('invoice'));
+        return view('customer.invoices.show', [
+            'invoice' => $invoice,
+            'mollieEnabled' => $mollieConfiguration->isEnabled(),
+        ]);
     }
 
     public function pdf(Request $request, Rechnung $rechnung)

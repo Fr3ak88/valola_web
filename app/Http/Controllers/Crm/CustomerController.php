@@ -33,7 +33,7 @@ class CustomerController extends Controller
 
     public function store(Request $request)
     {
-        $tenant = tenancy()->tenant;
+        $tenant = $request->user()->tenant;
 
         $validated = $request->validate([
             'kundennummer' => 'nullable|string|max:50|unique:customers,customer_number,NULL,id,tenant_id,' . $tenant->id,
@@ -127,7 +127,7 @@ class CustomerController extends Controller
     {
         $customer = Customer::withoutGlobalScope('tenant')->findOrFail($customerId);
         $user = auth()->user();
-        $tenantId = tenancy()->tenant->id;
+        $tenantId = $user->tenant_id;
 
         abort_if(
             ! $user->isSuperadmin() && filled($customer->tenant_id) && $customer->tenant_id !== $tenantId,

@@ -95,7 +95,7 @@ class OtlFileStore
             $targets[] = [
                 'chunk' => $chunk,
                 'method' => 'PUT',
-                'url' => tenant()->url(URL::temporarySignedRoute('otl.chunk.put', $expires, ['file' => $file->getKey(), 'chunk' => $chunk], absolute: false)),
+                'url' => URL::temporarySignedRoute('otl.chunk.put', $expires, ['file' => $file->getKey(), 'chunk' => $chunk]),
                 'headers' => [],
             ];
         }
@@ -114,7 +114,7 @@ class OtlFileStore
                 'chunk' => $chunk,
                 'url' => $this->direct()
                     ? $this->disk()->temporaryUrl($this->path($file, $chunk), $expires)
-                    : tenant()->url(URL::temporarySignedRoute('otl.chunk.get', $expires, ['file' => $file->getKey(), 'chunk' => $chunk], absolute: false)),
+                    : URL::temporarySignedRoute('otl.chunk.get', $expires, ['file' => $file->getKey(), 'chunk' => $chunk]),
             ];
         }
 
@@ -197,7 +197,7 @@ class OtlFileStore
 
     private function directory(OtlSecret $secret): string
     {
-        return 'otl/'.tenant()->getTenantKey().'/'.$secret->getKey();
+        return 'otl/'.$secret->user->tenant_id.'/'.$secret->getKey();
     }
 
     private function path(OtlFile $file, int $chunk): string

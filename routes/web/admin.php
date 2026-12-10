@@ -12,7 +12,6 @@ Route::put('/system/email-oauth', [Admin\EmailOAuthProviderController::class, 'u
 Route::get('/backups', [Admin\BackupController::class, 'index'])->name('backups.index');
 Route::post('/backups/system', [Admin\BackupController::class, 'system'])->name('backups.system');
 Route::post('/backups/code', [Admin\BackupController::class, 'code'])->name('backups.code');
-Route::post('/backups/tenants/{tenant}', [Admin\BackupController::class, 'tenant'])->name('backups.tenant');
 Route::get('/users', [Admin\AdminUserController::class, 'index'])->name('users.index');
 Route::get('/users/{user}', [Admin\AdminUserController::class, 'show'])->name('users.show');
 Route::get('/users/{user}/edit', [Admin\AdminUserController::class, 'edit'])->name('users.edit');

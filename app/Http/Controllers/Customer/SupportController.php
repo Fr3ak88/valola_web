@@ -27,7 +27,7 @@ class SupportController extends Controller
     public function store(Request $request)
     {
         $customer = auth('customer')->user();
-        $tenantId = tenancy()->tenant->id;
+        $tenantId = $customer->tenant_id;
 
         $data = $request->validate([
             'subject' => 'required|string|max:255',
@@ -91,7 +91,7 @@ class SupportController extends Controller
     public function reply(Request $request, int $ticketId)
     {
         $customer = auth('customer')->user();
-        $tenantId = tenancy()->tenant->id;
+        $tenantId = $customer->tenant_id;
         $ticket = $this->ticket($ticketId, $customer->id);
         abort_if($ticket->status === 'closed', 403, __('support.ticket_closed'));
 
@@ -133,10 +133,10 @@ class SupportController extends Controller
 
     private function ticket(int $ticketId, int $customerId): SupportTicket
     {
-        return SupportTicket::on('tenant')
+        return SupportTicket::query()
             ->withoutGlobalScope('tenant')
             ->whereKey($ticketId)
-            ->where('tenant_id', tenancy()->tenant->id)
+            ->where('tenant_id', auth('customer')->user()->tenant_id)
             ->where('customer_id', $customerId)
             ->firstOrFail();
     }

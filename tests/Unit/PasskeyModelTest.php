@@ -11,9 +11,9 @@ use PHPUnit\Framework\TestCase;
 
 class PasskeyModelTest extends TestCase
 {
-    public function test_credentials_use_the_central_connection(): void
+    public function test_credentials_use_the_default_connection(): void
     {
-        self::assertSame('central', (new Passkey)->getConnectionName());
+        self::assertNull((new Passkey)->getConnectionName());
     }
 
     public function test_user_supports_passkeys(): void

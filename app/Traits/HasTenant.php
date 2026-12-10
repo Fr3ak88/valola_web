@@ -9,25 +9,23 @@ trait HasTenant
 {
     protected static function bootHasTenant(): void
     {
-        // Automatisch tenant_id beim Erstellen setzen
         static::creating(function ($model) {
-            if (empty($model->tenant_id) && tenancy()->initialized) {
-                $model->tenant_id = tenancy()->tenant->id;
+            if (empty($model->tenant_id) && auth()->check()) {
+                $model->tenant_id = auth()->user()->tenant_id;
             }
         });
 
-        // Alle Queries auf aktuellen Tenant einschränken
         static::addGlobalScope('tenant', function (Builder $builder) {
-            if (tenancy()->initialized) {
+            if (auth()->check() && auth()->user()->tenant_id !== null) {
                 $builder->where(
                     $builder->getModel()->getTable() . '.tenant_id',
-                    tenancy()->tenant->id
+                    auth()->user()->tenant_id
                 );
             }
         });
     }
 
-    public function tenant()
+    public function tenant(): \Illuminate\Database\Eloquent\Relations\BelongsTo
     {
         return $this->belongsTo(Tenant::class);
     }

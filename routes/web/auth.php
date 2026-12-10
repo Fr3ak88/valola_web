@@ -26,7 +26,7 @@ Route::post('/logout', function () {
     return redirect()->route('home');
 })->name('logout');
 
-Route::middleware(['auth', 'tenant'])->group(function () {
+Route::middleware('auth')->group(function () {
     Route::get('/two-factor/setup', [TwoFactorController::class, 'setup'])->name('two-factor.setup');
     Route::post('/two-factor/setup', [TwoFactorController::class, 'confirmSetup'])->name('two-factor.setup.confirm');
     Route::get('/two-factor/recovery-codes', [TwoFactorController::class, 'recoveryCodes'])->name('two-factor.recovery-codes');

@@ -7,8 +7,6 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class PushSubscription extends Model
 {
-    protected $connection = 'central';
-
     protected $fillable = [
         'user_id',
         'endpoint',

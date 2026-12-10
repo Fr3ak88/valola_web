@@ -53,7 +53,7 @@ class FetchSupportEmails extends Command
         $summary = ['found' => 0, 'imported' => 0, 'skipped' => 0, 'failed' => 0];
 
         foreach ($tenants as $tenant) {
-            $result = $tenant->run(fn () => $this->processTenant($tenant, $fromDate));
+            $result = $this->processTenant($tenant, $fromDate);
 
             foreach ($summary as $key => $value) {
                 $summary[$key] += $result[$key];

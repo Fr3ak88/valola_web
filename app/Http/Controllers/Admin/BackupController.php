@@ -14,29 +14,12 @@ class BackupController extends Controller
 {
     public function index()
     {
-        $tenants = Tenant::query()
-            ->orderBy('company')
-            ->get(['id', 'company', 'database_name']);
-
-        return view('admin.backups.index', compact('tenants'));
+        return view('admin.backups.index');
     }
 
     public function system()
     {
-        $databases = [DB::connection('central')->getDatabaseName()];
-
-        foreach (Tenant::query()->get(['company', 'database_name']) as $tenant) {
-            $databases[] = $tenant->database_name ?: Str::slug($tenant->company);
-        }
-
-        return $this->createBackup(array_unique($databases), 'system-backup');
-    }
-
-    public function tenant(Tenant $tenant)
-    {
-        $database = $tenant->database_name ?: Str::slug($tenant->company);
-
-        return $this->createBackup([$database], 'tenant-' . $tenant->id . '-backup');
+        return $this->createBackup([DB::getDatabaseName()], 'system-backup');
     }
 
     public function code()
@@ -130,7 +113,7 @@ class BackupController extends Controller
 
     private function dumpDatabase(string $database, string $path): void
     {
-        $connection = config('database.connections.central');
+        $connection = config('database.connections.'.config('database.default'));
         $command = [
             env('MYSQLDUMP_BINARY', 'mysqldump'),
             '--host=' . $connection['host'],

@@ -3,7 +3,6 @@
 declare(strict_types=1);
 
 $relyingPartyId = env('PASSKEYS_RELYING_PARTY_ID')
-    ?: env('TENANT_DOMAIN')
     ?: preg_replace('/^www\./', '', parse_url(config('app.url'), PHP_URL_HOST) ?: 'localhost');
 
 return [

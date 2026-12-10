@@ -10,7 +10,7 @@ class PublicOneTimeLinkController extends Controller
 {
     public function show(string $token)
     {
-        $link = OneTimeLink::on('tenant')->where('token_hash', hash('sha256', $token))->first();
+        $link = OneTimeLink::withoutGlobalScope('tenant')->where('token_hash', hash('sha256', $token))->first();
 
         if (! $link?->isAvailable()) {
             return $this->goneResponse();
@@ -21,8 +21,8 @@ class PublicOneTimeLinkController extends Controller
 
     public function consume(string $token)
     {
-        $link = DB::connection('tenant')->transaction(function () use ($token) {
-            $link = OneTimeLink::on('tenant')->where('token_hash', hash('sha256', $token))->lockForUpdate()->first();
+        $link = DB::transaction(function () use ($token) {
+            $link = OneTimeLink::withoutGlobalScope('tenant')->where('token_hash', hash('sha256', $token))->lockForUpdate()->first();
 
             if (! $link?->isAvailable()) {
                 return null;

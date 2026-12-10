@@ -8,7 +8,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::connection('central')->create('cron_job_settings', function (Blueprint $table) {
+        Schema::create('cron_job_settings', function (Blueprint $table) {
             $table->id();
             $table->string('job')->unique();
             $table->boolean('enabled')->default(true);
@@ -19,6 +19,6 @@ return new class extends Migration
 
     public function down(): void
     {
-        Schema::connection('central')->dropIfExists('cron_job_settings');
+        Schema::dropIfExists('cron_job_settings');
     }
 };

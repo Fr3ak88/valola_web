@@ -1,8 +1,34 @@
+# Environment files and local credentials. Commit only documented templates.
+.env*
+!.env.example
+!.env.*.example
+/.env.local.example
+
+# Runtime data. Keep tracked placeholder files so required directories exist.
+/storage/*
+!/storage/**/
+/storage/**/*
+!/storage/**/.gitignore
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Logs, database dumps, and local SQLite databases.
 *.log
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite-*
+*.sqlite3
+
+# Private keys, certificates, and credential bundles.
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
+*.pfx
+
 .DS_Store
-.env
-.env.backup
-.env.production
 .phpactor.json
 .phpunit.result.cache
 /.codex
@@ -15,12 +41,14 @@
 /auth.json
 /node_modules
 /public/build
+/public/build/
 /public/fonts-manifest.dev.json
 /public/hot
 /public/storage
-/storage/*.key
 /storage/pail
 /vendor
+/otl/
+/screen/
 _ide_helper.php
 Homestead.json
 Homestead.yaml

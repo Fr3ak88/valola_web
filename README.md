@@ -11,22 +11,6 @@
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-## Tenant-Betrieb
-
-Beim Anlegen einer Firma wird synchron eine eigene MySQL-Datenbank erstellt und mit allen Anwendungs- und Tenant-Migrationen befüllt. Die zentrale Datenbank enthält nur die Tenant-Verwaltung und Benutzerkonten.
-
-Die Tenant-URL wird ausschließlich aus `Str::slug(company)` gebildet, zum Beispiel `Muster GmbH` zu `muster-gmbh.valola.de`. Bei einer Kollision wird die Anlage abgelehnt; es wird kein Zufallssuffix angehängt.
-
-Für den Betrieb müssen DNS und der Webserver einen Wildcard-Eintrag auf die Anwendung leiten: `*.valola.de`. Die zentrale Website verwendet `APP_URL=https://www.valola.de`; `TENANT_DOMAIN=valola.de` ist die Basisdomain für Tenant-Subdomains. Der MySQL-Benutzer benötigt außerdem das Recht `CREATE DATABASE` und `DROP DATABASE`.
-
-Bestands-Tenants werden einmalig inklusive ihrer vorhandenen Daten mit folgendem Befehl in eigene Datenbanken überführt:
-
-```bash
-php artisan tenants:provision-existing
-```
-
-Einzelne Tenants lassen sich gezielt über `php artisan tenants:provision-existing --tenant=12` übertragen. Vor dem produktiven Lauf ist ein Backup der zentralen Datenbank erforderlich.
-
 - [Simple, fast routing engine](https://laravel.com/docs/routing).
 - [Powerful dependency injection container](https://laravel.com/docs/container).
 - Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
@@ -71,4 +55,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Valola is licensed under the [GNU Affero General Public License, version 3 or
+later](LICENSE). Betreiber einer veränderten Version, die über ein Netzwerk
+genutzt wird, müssen den vollständigen Quellcode dieser Version unter
+derselben Lizenz zugänglich machen.

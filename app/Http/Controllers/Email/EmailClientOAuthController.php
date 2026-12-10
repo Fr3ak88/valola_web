@@ -107,19 +107,13 @@ class EmailClientOAuthController extends Controller
                 ->with('error', __('email.microsoft_offline_access_missing'));
         }
 
-        tenancy()->initialize($tenant);
-
-        Log::info('Email OAuth tenant initialized', [
-            'provider' => $provider,
-            'tenant_id' => $tenant->id,
-        ]);
-
-        if (app(EmailClientAccountLimit::class)->reached()) {
+        if ($this->accountLimitReached($tenant)) {
             return redirect($this->tenantUrl($tenant).'/settings/email-client')->with('error', __('settings.account_limit_reached'));
         }
 
         $email = $this->emailAddress($provider, $token['access_token']);
-        $account = EmailClientAccount::on('tenant')->updateOrCreate([
+        $account = EmailClientAccount::withoutGlobalScope('tenant')->updateOrCreate([
+            'tenant_id' => $tenant->id,
             'type' => 'oauth',
             'oauth_provider' => $provider,
             'oauth_email' => $email,
@@ -140,7 +134,7 @@ class EmailClientOAuthController extends Controller
 
     public function disconnect(int $account)
     {
-        $account = EmailClientAccount::on('tenant')->where('type', 'oauth')->findOrFail($account);
+        $account = EmailClientAccount::where('type', 'oauth')->findOrFail($account);
         $provider = $account->oauth_provider;
         $refreshToken = $account->oauth_refresh_token;
 
@@ -239,6 +233,14 @@ class EmailClientOAuthController extends Controller
 
     private function tenantUrl(Tenant $tenant): string
     {
-        return (request()->secure() ? 'https' : 'http').'://'.$tenant->domain;
+        return rtrim(config('app.url'), '/');
+    }
+
+    private function accountLimitReached(Tenant $tenant): bool
+    {
+        $billingUser = $tenant->billingUser;
+        $limit = $billingUser?->plan === 'free' ? null : max(1, $billingUser?->licensed_users ?? 1);
+
+        return $limit !== null && EmailClientAccount::withoutGlobalScope('tenant')->where('tenant_id', $tenant->id)->count() >= $limit;
     }
 }

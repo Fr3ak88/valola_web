@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\ImportExport;
 
+use App\Http\Requests\ImportExport\ExportDatevRequest;
 use App\Models\Billing\Rechnung;
 use App\Models\Billing\RechnungAuftrag;
 use App\Models\Catalog\Produkt;
@@ -9,6 +10,7 @@ use App\Models\Crm\Customer;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use App\Services\Datev\DatevExtfExporter;
 
 class ImportExportController extends Controller
 {
@@ -98,18 +100,16 @@ class ImportExportController extends Controller
 
     public function export(string $type)
     {
-        abort_unless(in_array($type, ['customers', 'products', 'orders', 'invoices', 'datev'], true), 404);
+        abort_unless(in_array($type, ['customers', 'products', 'orders', 'invoices'], true), 404);
         $rows = match ($type) {
             'customers' => Customer::on('tenant')->orderBy('id')->get()->map(fn ($item) => [$item->external_id, $item->kundennummer, $item->name, $item->email, $item->phone, $item->company, $item->street, $item->zip, $item->city, $item->country]),
             'products' => Produkt::on('tenant')->orderBy('id')->get()->map(fn ($item) => [$item->external_id, $item->artikelnummer, $item->name, $item->beschreibung, $item->ean, $item->einzelpreis, $item->steuersatz, $item->einheit, $item->status]),
             'orders' => RechnungAuftrag::on('tenant')->with('positions.produkt')->get()->flatMap(fn ($order) => $order->positions->map(fn ($position) => [$order->external_id, $order->auftragsnummer, $order->kunde_email, $order->bezeichnung, $order->typ, $order->intervall, $order->faelligkeit_tage, $order->startdatum?->format('Y-m-d'), $position->produkt?->artikelnummer, $position->beschreibung, $position->menge, $position->einzelpreis, $position->steuersatz])),
             'invoices' => Rechnung::on('tenant')->orderByDesc('date')->get()->map(fn ($item) => [$item->rechnungsnummer, $item->datum?->format('Y-m-d'), $item->kunde_name, $item->kunde_firma, $item->kunde_email, $item->nettobetrag, $item->steuerbetrag, $item->bruttobetrag, $item->status]),
-            'datev' => Rechnung::on('tenant')->whereNotIn('status', ['draft'])->orderBy('date')->get()->map(fn ($item) => [$item->bruttobetrag, 'S', '8400', '1400', $item->datum?->format('dmy'), $item->rechnungsnummer, $item->kunde_name]),
         };
         $headers = match ($type) {
             'customers' => self::FIELDS['customers'], 'products' => self::FIELDS['products'], 'orders' => array_merge(['external_id', 'auftragsnummer'], array_slice(self::FIELDS['orders'], 1)),
             'invoices' => ['rechnungsnummer', 'datum', 'kunde_name', 'kunde_firma', 'kunde_email', 'nettobetrag', 'steuerbetrag', 'bruttobetrag', 'status'],
-            'datev' => ['Umsatz', 'Soll_Haben', 'Konto', 'Gegenkonto', 'Belegdatum', 'Belegfeld_1', 'Buchungstext'],
         };
 
         return response()->streamDownload(function () use ($headers, $rows) {
@@ -118,6 +118,20 @@ class ImportExportController extends Controller
             foreach ($rows as $row) fputcsv($output, $row, ';');
             fclose($output);
         }, "{$type}-" . now()->format('Ymd-His') . '.csv', ['Content-Type' => 'text/csv; charset=UTF-8']);
+    }
+
+    public function exportDatev(ExportDatevRequest $request, DatevExtfExporter $exporter)
+    {
+        $invoices = Rechnung::on('tenant')
+            ->whereIn('status', [Rechnung::STATUS_BESTAETIGT, Rechnung::STATUS_VERSENDET, Rechnung::STATUS_BEZAHLT, Rechnung::STATUS_UEBERFAELLIG])
+            ->orderBy('date')
+            ->get();
+        $csv = $exporter->export($invoices, $request->validated());
+
+        return response($csv, 200, [
+            'Content-Type' => 'text/csv; charset=UTF-8',
+            'Content-Disposition' => 'attachment; filename="datev-'.now()->format('Ymd-His').'.csv"',
+        ]);
     }
 
     private function mappedRows(array $preview, array $mapping): array

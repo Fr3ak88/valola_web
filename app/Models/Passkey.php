@@ -8,5 +8,4 @@ use Laravel\Passkeys\Passkey as BasePasskey;
 
 class Passkey extends BasePasskey
 {
-    protected $connection = 'central';
 }

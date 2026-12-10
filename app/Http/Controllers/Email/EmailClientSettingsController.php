@@ -17,8 +17,8 @@ class EmailClientSettingsController extends Controller
 
     public function edit()
     {
-        $accounts = EmailClientAccount::on('tenant')->orderBy('account_name')->get();
-        $storageAddOns = EmailStorageAddOn::where('tenant_id', tenant('id'))->where('status', 'active')->get();
+        $accounts = EmailClientAccount::orderBy('account_name')->get();
+        $storageAddOns = EmailStorageAddOn::where('tenant_id', auth()->user()->tenant_id)->where('status', 'active')->get();
 
         return view('settings.email-client.edit', compact('accounts', 'storageAddOns'));
     }
@@ -34,7 +34,7 @@ class EmailClientSettingsController extends Controller
 
     public function update(Request $request, int $account)
     {
-        return $this->save($request, EmailClientAccount::on('tenant')->findOrFail($account));
+        return $this->save($request, EmailClientAccount::findOrFail($account));
     }
 
     private function save(Request $request, EmailClientAccount $account)
@@ -61,7 +61,7 @@ class EmailClientSettingsController extends Controller
     public function test(Request $request)
     {
         $data = $this->validatedData($request);
-        $account = $request->integer('account_id') ? EmailClientAccount::on('tenant')->find($request->integer('account_id')) : null;
+        $account = $request->integer('account_id') ? EmailClientAccount::find($request->integer('account_id')) : null;
         $imapPassword = $data['imap_password'] ?: $this->decryptIfPresent($account?->imap_password);
         $smtpPassword = $data['smtp_password'] ?: $this->decryptIfPresent($account?->smtp_password);
 
@@ -93,7 +93,7 @@ class EmailClientSettingsController extends Controller
 
     public function destroy(int $account)
     {
-        EmailClientAccount::on('tenant')->where('type', 'manual')->findOrFail($account)->delete();
+        EmailClientAccount::where('type', 'manual')->findOrFail($account)->delete();
 
         return back()->with('success', __('settings.manual_account_deleted'));
     }

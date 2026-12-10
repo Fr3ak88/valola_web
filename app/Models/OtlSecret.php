@@ -24,7 +24,7 @@ class OtlSecret extends Model
     public const REASON_LOCKED = 'failed_attempts';
 
     protected $fillable = [
-        'kind', 'token', 'user_id', 'label', 'guest_message', 'payload', 'bytes', 'auth_hash', 'public_key',
+        'tenant_id', 'kind', 'token', 'user_id', 'label', 'guest_message', 'payload', 'bytes', 'auth_hash', 'public_key',
         'has_password', 'notify', 'failed_attempts', 'expires_at', 'valid_minutes', 'upload_completed_at',
         'upload_started_at', 'upload_token_hash', 'download_token_hash', 'download_until', 'submitted_at',
         'opened_at', 'destroyed_at', 'destroyed_reason',
@@ -106,11 +106,10 @@ class OtlSecret extends Model
 
     public function publicUrl(): string
     {
-        return tenant()->url(route(
+        return route(
             $this->kind === OtlKind::Link ? 'otl.public.link' : 'otl.public.request',
             $this->token,
-            absolute: false,
-        ));
+        );
     }
 
     /** @param Builder<self> $query */

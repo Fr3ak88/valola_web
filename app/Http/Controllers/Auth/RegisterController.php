@@ -37,16 +37,10 @@ class RegisterController extends Controller
         ]);
 
         $slug = Str::slug($data['company']);
-        $domain = $slug . '.' . config('tenancy.tenant_domain');
-
-        validator(['domain' => $domain], [
-            'domain' => ['unique:tenants,domain'],
-        ])->validate();
-
         $tenant = Tenant::create([
             'name' => $data['name'],
             'slug' => $slug,
-            'domain' => $domain,
+            'domain' => null,
             'company' => $data['company'],
             'street' => $data['street'],
             'zip' => $data['zip'],
@@ -71,9 +65,6 @@ class RegisterController extends Controller
 
         Auth::login($user);
 
-        $scheme = $request->secure() ? 'https' : 'http';
-        $tenantUrl = $scheme . '://' . $domain;
-
-        return redirect($tenantUrl . '/payment');
+        return redirect()->route('payment.show');
     }
 }

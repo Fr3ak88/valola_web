@@ -30,7 +30,7 @@ class DocumentStorageService
 
     private function disk(): FilesystemAdapter
     {
-        $tenantKey = tenancy()->tenant->getTenantKey();
+        $tenantKey = (string) auth()->user()->tenant_id;
         $disk = config('documents.disk');
 
         if ($disk === 's3') {

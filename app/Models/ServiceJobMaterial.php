@@ -10,8 +10,6 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class ServiceJobMaterial extends Model
 {
-    protected $connection = 'tenant';
-
     protected $fillable = ['offline_sync_id', 'maintenance_request_id', 'field_service_job_id', 'product_id', 'description', 'quantity', 'unit', 'unit_price', 'tax_rate', 'discount'];
 
     protected function casts(): array

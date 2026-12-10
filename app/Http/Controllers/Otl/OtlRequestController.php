@@ -34,7 +34,7 @@ class OtlRequestController extends Controller
 
         return response()->json([
             'id' => $secret->getKey(), 'guest_url' => $secret->publicUrl(),
-            'pickup_url' => tenant()->url(route('otl.encrypted.requests.show', $secret, absolute: false)),
+            'pickup_url' => route('otl.encrypted.requests.show', $secret),
             'expires_at' => $secret->expires_at->timezone(config('app.timezone'))->format('d.m.Y H:i'),
         ], 201);
     }

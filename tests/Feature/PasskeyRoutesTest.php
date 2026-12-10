@@ -21,7 +21,7 @@ class PasskeyRoutesTest extends TestCase
 
         self::assertNotNull($route);
         self::assertContains('auth', $route->middleware());
-        self::assertContains('tenant', $route->middleware());
+        self::assertNotContains('tenant', $route->middleware());
     }
 
     public function test_passkey_registration_requires_authentication(): void
@@ -30,6 +30,6 @@ class PasskeyRoutesTest extends TestCase
 
         self::assertNotNull($route);
         self::assertContains('auth', $route->middleware());
-        self::assertContains('tenant', $route->middleware());
+        self::assertNotContains('tenant', $route->middleware());
     }
 }

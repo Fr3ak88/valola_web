@@ -19,6 +19,13 @@
     <div class="stat-card"><div class="stat-label">{{ __('crm.due_on') }}</div><div class="stat-value">{{ $invoice->faelligkeitsdatum?->format('d.m.Y') ?? '—' }}</div></div>
 </div>
 
+@if($mollieEnabled && !in_array($invoice->status, [\App\Models\Billing\Rechnung::STATUS_DRAFT, \App\Models\Billing\Rechnung::STATUS_BEZAHLT, \App\Models\Billing\Rechnung::STATUS_STORNIERT], true) && (float) $invoice->bruttobetrag > 0)
+<form method="POST" action="{{ route('customer.invoices.payment.checkout', $invoice) }}" style="margin-top:var(--space-6)">
+    @csrf
+    <button class="btn btn-primary" type="submit"><i data-lucide="credit-card" width="16" height="16"></i> Jetzt online bezahlen</button>
+</form>
+@endif
+
 <div class="card" style="margin-top:var(--space-6)">
     <div class="card-title"><i data-lucide="list" width="16" height="16"></i> {{ __('crm.positions') }}</div>
     <table class="article-table">

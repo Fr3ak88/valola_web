@@ -25,10 +25,10 @@ class GenerateJobInvoices extends Command
         $processed = 0;
 
         Tenant::query()->each(function (Tenant $tenant) use (&$processed) {
-            $tenant->run(function () use ($tenant, &$processed) {
+            (function () use ($tenant, &$processed) {
                 $this->retryPendingDeliveries($tenant, $processed);
 
-                $invoices = DB::transaction(fn () => $this->reserveInvoices());
+                $invoices = DB::transaction(fn () => $this->reserveInvoices($tenant));
                 foreach ($invoices as $invoice) {
                     $this->deliver($tenant, $invoice, $processed);
                 }
@@ -40,21 +40,22 @@ class GenerateJobInvoices extends Command
         return self::SUCCESS;
     }
 
-    private function reserveInvoices(): Collection
+    private function reserveInvoices(Tenant $tenant): Collection
     {
-        $maintenance = MaintenanceRequest::on('tenant')->where('status', 'done')->whereNull('billing_invoice_id')->whereNotNull('customer_id')->lockForUpdate()->get();
-        $fieldService = FieldServiceJob::on('tenant')->where('status', 'done')->whereNull('billing_invoice_id')->whereNotNull('customer_id')->lockForUpdate()->get();
+        $maintenance = MaintenanceRequest::on('tenant')->where('tenant_id', $tenant->id)->where('status', 'done')->whereNull('billing_invoice_id')->whereNotNull('customer_id')->lockForUpdate()->get();
+        $fieldService = FieldServiceJob::on('tenant')->where('tenant_id', $tenant->id)->where('status', 'done')->whereNull('billing_invoice_id')->whereNotNull('customer_id')->lockForUpdate()->get();
 
         return $maintenance->concat($fieldService)
             ->groupBy('customer_id')
-            ->map(fn (Collection $jobs, $customerId) => $this->createInvoice((int) $customerId, $jobs))
+            ->map(fn (Collection $jobs, $customerId) => $this->createInvoice($tenant, (int) $customerId, $jobs))
             ->values();
     }
 
-    private function createInvoice(int $customerId, Collection $jobs): Rechnung
+    private function createInvoice(Tenant $tenant, int $customerId, Collection $jobs): Rechnung
     {
-        $customer = Customer::on('tenant')->findOrFail($customerId);
+        $customer = Customer::on('tenant')->where('tenant_id', $tenant->id)->findOrFail($customerId);
         $invoice = Rechnung::on('tenant')->create([
+            'tenant_id' => $tenant->id,
             'customer_id' => $customer->id,
             'kunde_name' => $customer->name,
             'kunde_firma' => $customer->company,

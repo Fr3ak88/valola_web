@@ -5,7 +5,6 @@ use App\Http\Controllers\Email\EmailClientController;
 use App\Http\Controllers\Email\EmailClientOAuthController;
 use App\Http\Controllers\Email\EmailClientSettingsController;
 use App\Http\Controllers\Email\EmailSettingsController;
-use App\Http\Controllers\Email\EmailStorageAddOnController;
 use App\Http\Controllers\Email\SupportEmailSettingsController;
 use Illuminate\Support\Facades\Route;
 
@@ -14,8 +13,6 @@ Route::post('email/sync', [EmailClientController::class, 'sync'])->name('email.s
 Route::get('email/messages/{message}', [EmailClientController::class, 'show'])->name('email.messages.show');
 Route::delete('email/messages/{message}', [EmailClientController::class, 'destroy'])->name('email.messages.destroy');
 Route::post('email/messages/{message}/send', [EmailClientController::class, 'send'])->name('email.messages.send');
-Route::post('email/storage/checkout', [EmailStorageAddOnController::class, 'checkout'])->name('email-storage.checkout');
-Route::get('email/storage/{addOn}/callback', [EmailStorageAddOnController::class, 'callback'])->name('email-storage.callback');
 Route::get('/settings/email', [EmailSettingsController::class, 'edit'])->name('email-settings.edit');
 Route::put('/settings/email', [EmailSettingsController::class, 'update'])->name('email-settings.update');
 Route::post('/settings/email/test', [EmailSettingsController::class, 'test'])->name('email-settings.test');

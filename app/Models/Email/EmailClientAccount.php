@@ -8,8 +8,6 @@ use Illuminate\Support\Facades\Storage;
 
 class EmailClientAccount extends Model
 {
-    protected $connection = 'tenant';
-
     protected $fillable = [
         'account_name', 'type', 'imap_host', 'imap_port', 'imap_username', 'imap_password', 'imap_encryption', 'imap_folder',
         'smtp_host', 'smtp_port', 'smtp_username', 'smtp_password', 'smtp_encryption', 'smtp_from_address', 'smtp_from_name',
@@ -30,7 +28,7 @@ class EmailClientAccount extends Model
     protected static function booted(): void
     {
         static::deleting(function (self $account): void {
-            EmailClientMessage::on('tenant')->where('account_id', $account->id)
+            EmailClientMessage::where('account_id', $account->id)
                 ->pluck('mime_path')
                 ->each(fn (string $path) => Storage::disk('local')->delete($path));
         });

@@ -60,6 +60,7 @@ class Rechnung extends Model
         'leistungsdatum',
         'status',
         'bezahldatum',
+        'mollie_payment_id',
         'mahnungen_count',
         'last_mahnung_at',
         'mahnung_notizen',

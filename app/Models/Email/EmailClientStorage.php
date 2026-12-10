@@ -6,8 +6,6 @@ use Illuminate\Database\Eloquent\Model;
 
 class EmailClientStorage extends Model
 {
-    protected $connection = 'tenant';
-
     protected $table = 'email_client_storage';
 
     protected $fillable = ['account_id', 'used_bytes', 'last_synced_at'];

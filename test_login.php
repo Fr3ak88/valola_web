@@ -6,7 +6,7 @@ $kernel = $app->make(Illuminate\Contracts\Console\Kernel::class);
 $kernel->bootstrap();
 
 // Test login
-$customer = App\Crm\Models\Customer::where('email', 'eugen@fritzler.fr')->first();
+$customer = App\Models\Crm\Customer::where('email', 'eugen@fritzler.fr')->first();
 echo "Customer: {$customer->name} | ID: {$customer->id} | tenant_id: {$customer->tenant_id}" . PHP_EOL;
 
 // Test guard

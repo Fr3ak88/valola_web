@@ -17,9 +17,9 @@ class GenerateRecurringInvoices extends Command
         $created = 0;
 
         Tenant::query()->each(function (Tenant $tenant) use (&$created) {
-            $tenant->run(function () use (&$created) {
-                DB::transaction(function () use (&$created) {
-                    $orders = RechnungAuftrag::on('tenant')->with('positions.produkt')
+            DB::transaction(function () use ($tenant, &$created) {
+                    $orders = RechnungAuftrag::withoutGlobalScope('tenant')->with('positions.produkt')
+                        ->where('tenant_id', $tenant->id)
                         ->where('type', RechnungAuftrag::TYP_WIEDERKEHREND)
                         ->where('active', true)
                         ->where('next_generation', '<=', today())
@@ -32,7 +32,6 @@ class GenerateRecurringInvoices extends Command
                             $created++;
                         }
                     }
-                });
             });
         });
 

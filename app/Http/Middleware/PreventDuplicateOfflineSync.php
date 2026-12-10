@@ -17,7 +17,7 @@ class PreventDuplicateOfflineSync
             return $next($request);
         }
 
-        $query = DB::connection('tenant')->table('offline_sync_requests')->where('id', $syncId);
+        $query = DB::table('offline_sync_requests')->where('id', $syncId);
         $existing = $query->first();
 
         if ($existing?->status === 'completed') {
@@ -28,7 +28,7 @@ class PreventDuplicateOfflineSync
             return response()->json(['message' => 'Offline synchronization is already in progress.'], 409);
         }
 
-        DB::connection('tenant')->table('offline_sync_requests')->insert([
+        DB::table('offline_sync_requests')->insert([
             'id' => $syncId,
             'status' => 'processing',
             'created_at' => now(),

@@ -18,10 +18,6 @@ class User extends Authenticatable implements PasskeyUser
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable, PasskeyAuthenticatable;
 
-    // Authentication and tenant assignment must remain available before a
-    // request switches the default connection to a tenant database.
-    protected $connection = 'central';
-
     const ROLE_USER = 'user';
 
     const ROLE_FIRMENADMIN = 'firmenadmin';

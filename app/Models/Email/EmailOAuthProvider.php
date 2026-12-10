@@ -6,8 +6,6 @@ use Illuminate\Database\Eloquent\Model;
 
 class EmailOAuthProvider extends Model
 {
-    protected $connection = 'central';
-
     protected $table = 'email_oauth_providers';
 
     protected $fillable = [

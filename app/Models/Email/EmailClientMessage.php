@@ -7,8 +7,6 @@ use Illuminate\Support\Facades\Storage;
 
 class EmailClientMessage extends Model
 {
-    protected $connection = 'tenant';
-
     protected $fillable = [
         'account_id', 'provider', 'provider_message_id', 'thread_id', 'folder_id', 'folder_name',
         'from_address', 'from_name', 'to_addresses', 'subject', 'received_at', 'size_bytes', 'mime_path',
