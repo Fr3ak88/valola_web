@@ -4,7 +4,7 @@ Diese Variante laeuft als einzelne Valola-Installation auf klassischem Shared Ho
 
 ## Voraussetzungen
 
-- PHP 8.3 oder neuer mit den fuer Laravel, MySQL, IMAP und GD benoetigten Extensions.
+- PHP 8.4 oder neuer mit den fuer Laravel, MySQL, IMAP und GD benoetigten Extensions.
 - MySQL oder MariaDB und eine eigene Datenbank fuer diese Installation.
 - SSH mit Composer ist empfohlen. Ohne SSH muessen die Composer-Abhaengigkeiten lokal erzeugt und zusammen mit dem Projekt hochgeladen werden.
 - Der Webroot der Domain muss direkt auf `public/` zeigen.

@@ -6,7 +6,7 @@
     "keywords": ["laravel", "framework"],
     "license": "AGPL-3.0-or-later",
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
         "barryvdh/laravel-dompdf": "*",
         "endroid/qr-code": "6.1",
         "horstoeko/zugferd": "*",
@@ -85,6 +85,9 @@
         }
     },
     "config": {
+        "platform": {
+            "php": "8.4.0"
+        },
         "optimize-autoloader": true,
         "preferred-install": "dist",
         "sort-packages": true,
