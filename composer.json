@@ -16,7 +16,7 @@
         "laravel/sanctum": "^4.3",
         "laravel/scout": "^11.9",
         "laravel/tinker": "^3.0",
-        "minishlink/web-push": "^10.0",
+        "minishlink/web-push": "^11.0",
         "mollie/laravel-mollie": "*",
         "php-imap/php-imap": "^2.0"
     },
