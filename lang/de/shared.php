@@ -65,7 +65,7 @@ return [
     'assigned_users' => 'Zugeordnete Benutzer', 'no_users_assigned' => 'Keine Benutzer zugeordnet.',
     'modules_label' => 'Module',
     'confirm_delete_company' => 'Firma wirklich löschen?', 'delete_company_warning' => 'Diese Aktion kann nicht rückgängig gemacht werden.',
-    'delete_company_description' => 'Alle Daten der Firma <b>:company</b> einschließlich Benutzer, Amazon-Accounts und Umlagerungen werden dauerhaft gelöscht.',
+    'delete_company_description' => 'Alle Daten der Firma <b>:company</b> einschließlich Benutzer werden dauerhaft gelöscht.',
     'cancel' => 'Abbrechen', 'delete' => 'Löschen', 'delete_for_real' => 'Wirklich löschen', 'save' => 'Speichern',
     'language' => 'Sprache', 'landing_hero_badge' => 'Kunden, Aufträge und Teamarbeit an einem Ort', 'landing_hero_title' => 'Dein Arbeitsalltag.', 'landing_hero_title_accent' => 'Klar organisiert.', 'landing_hero_description' => 'Verwalte Kunden und Produkte, erstelle Aufträge und Rechnungen, bearbeite Anfragen und plane die Arbeit deines Teams in einer Plattform.',
     'landing_stat_customers' => 'Kunden', 'landing_stat_products' => 'Produkte', 'landing_stat_open_orders' => 'Offene Aufträge', 'landing_stat_today_tracked' => 'Heute erfasst', 'landing_table_area' => 'Bereich', 'landing_table_task' => 'Vorgang', 'landing_table_time' => 'Stand', 'landing_table_status' => 'Status', 'landing_support' => 'Support', 'landing_today' => 'Heute', 'landing_task_reply' => 'Rückfrage beantworten', 'landing_done' => 'Erledigt', 'landing_task_send_offer' => 'Angebot versenden', 'landing_open' => 'Offen',

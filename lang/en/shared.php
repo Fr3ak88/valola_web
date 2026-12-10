@@ -50,7 +50,7 @@ return [
     'assigned_users' => 'Assigned users', 'no_users_assigned' => 'No users assigned.',
     'modules_label' => 'Modules',
     'confirm_delete_company' => 'Really delete company?', 'delete_company_warning' => 'This action cannot be undone.',
-    'delete_company_description' => 'All data for company <b>:company</b> including users, Amazon accounts and transfers will be permanently deleted.',
+    'delete_company_description' => 'All data for company <b>:company</b> including users will be permanently deleted.',
     'cancel' => 'Cancel', 'delete' => 'Delete', 'delete_for_real' => 'Delete permanently', 'save' => 'Save',
     'language' => 'Language', 'landing_hero_badge' => 'Customers, orders and teamwork in one place', 'landing_hero_title' => 'Your workday.', 'landing_hero_title_accent' => 'Clearly organized.', 'landing_hero_description' => 'Manage customers and products, create orders and invoices, handle requests and plan your team work on one platform.',
     'landing_stat_customers' => 'Customers', 'landing_stat_products' => 'Products', 'landing_stat_open_orders' => 'Open orders', 'landing_stat_today_tracked' => 'Tracked today', 'landing_table_area' => 'Area', 'landing_table_task' => 'Task', 'landing_table_time' => 'Time', 'landing_table_status' => 'Status', 'landing_support' => 'Support', 'landing_today' => 'Today', 'landing_task_reply' => 'Answer inquiry', 'landing_done' => 'Done', 'landing_task_send_offer' => 'Send offer', 'landing_open' => 'Open',

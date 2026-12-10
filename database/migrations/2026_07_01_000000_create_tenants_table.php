@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('tenants', function (Blueprint $table) {
             $table->id();
             $table->string('name');
-            $table->string('slug')->unique();        // subdomain: acme.fbatool.de
+            $table->string('slug')->unique();
             $table->string('plan')->default('basic'); // basic | pro | enterprise
             $table->timestamps();
         });

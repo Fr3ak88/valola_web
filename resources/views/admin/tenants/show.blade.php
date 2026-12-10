@@ -94,7 +94,7 @@
             </div>
         </div>
         <p style="font-size:var(--text-sm);color:var(--color-text-muted);margin-bottom:var(--space-6);line-height:1.6">
-            Alle Daten der Firma <b>{{ $tenant->company }}</b> einschließlich Benutzer, Amazon-Accounts und Umlagerungen werden dauerhaft gelöscht.
+            Alle Daten der Firma <b>{{ $tenant->company }}</b> einschließlich Benutzer werden dauerhaft gelöscht.
         </p>
         <div style="display:flex;gap:var(--space-3);justify-content:flex-end">
             <button type="button" class="btn btn-secondary" onclick="document.getElementById('deleteModal').classList.remove('open')">{{ __('shared.cancel') }}</button>

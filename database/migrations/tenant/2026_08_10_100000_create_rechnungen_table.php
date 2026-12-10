@@ -36,7 +36,6 @@ return new class extends Migration
             $table->text('notizen')->nullable();
             $table->string('intern_ref')->nullable();
             $table->string('jtl_ref')->nullable();
-            $table->string('amazon_order_id')->nullable();
             $table->timestamps();
         });
     }
