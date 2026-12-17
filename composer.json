@@ -18,7 +18,7 @@
         "laravel/tinker": "^3.0",
         "minishlink/web-push": "^10.0",
         "mollie/laravel-mollie": "*",
-        "php-imap/php-imap": "^2.0"
+        "php-imap/php-imap": "^6.0"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
