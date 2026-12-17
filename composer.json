@@ -11,7 +11,7 @@
         "endroid/qr-code": "6.1",
         "horstoeko/zugferd": "*",
         "laravel/framework": "^13.8",
-        "laravel/passkeys": "0.2.1",
+        "laravel/passkeys": "0.3.0",
         "laravel/reverb": "^1.10",
         "laravel/sanctum": "^4.3",
         "laravel/scout": "^11.9",
